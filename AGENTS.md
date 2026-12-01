@@ -121,6 +121,9 @@ to the orphan `data` branch, which external apps consume. Fork of
 - Temp file naming: `{eventID}_generic.json` or `{eventID}.json`.
 - Always fall back to backup data in `.catch()` so a single failed page doesn't drop existing data.
 - Normalize CDN image URLs to `cdn.leekduck.com/assets/`.
+- LeekDuck names Clone Pokémon like the normal form ("Pikachu") and marks them only by a
+  `_copy2019` sprite. Raid boss parsers run names through [pages/clone.js](pages/clone.js), which
+  prefixes `Clone ` when the sprite is a clone, so name-based sprite lookups don't pick the normal form.
 - Run every event type slug through [pages/eventtype.js](pages/eventtype.js) (`é`→`e`, and maps
   slugs LeekDuck has renamed, e.g. `ticketed`→`ticketed-event`). Add new aliases there.
 - Derive `eventID` from the event URL: `.split("/events/")[1]`.

@@ -2,6 +2,7 @@ const fs = require('fs');
 const jsd = require('jsdom');
 const { JSDOM } = jsd;
 const https = require('https');
+const clone = require('../clone');
 
 function get(url, id, bkp)
 {
@@ -32,8 +33,8 @@ function get(url, id, bkp)
                     bosses.forEach(s =>
                     {
                         var temp = {};
-                        temp.name = s.querySelector(":scope > .pkmn-name").innerHTML;
                         temp.image = s.querySelector(":scope > .pkmn-list-img > img").src;
+                        temp.name = clone.name(s.querySelector(":scope > .pkmn-name").innerHTML, temp.image);
                         temp.canBeShiny = s.querySelector(":scope > .shiny-icon") != null;
                         raidboss.bosses.push(temp);
                     });
@@ -45,8 +46,8 @@ function get(url, id, bkp)
                     shinies.forEach(f =>
                     {
                         var poke = {};
-                        poke.name = f.querySelector(":scope > .pkmn-name").innerHTML;
                         poke.image = f.querySelector(":scope > .pkmn-list-img > img").src;
+                        poke.name = clone.name(f.querySelector(":scope > .pkmn-name").innerHTML, poke.image);
 
                         raidboss.shinies.push(poke);
                     });

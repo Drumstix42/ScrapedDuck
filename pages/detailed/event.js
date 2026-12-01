@@ -2,6 +2,7 @@ const fs = require('fs');
 const jsd = require('jsdom');
 const { JSDOM } = jsd;
 const raidtype = require('../raidtype');
+const clone = require('../clone');
 const schedule = require('../schedule');
 
 /**
@@ -385,7 +386,7 @@ function parseBossFromElement(bossElement, raidType) {
 
   if (!nameElement || !imageElement) return null;
 
-  var baseName = nameElement.innerHTML.trim();
+  var baseName = clone.name(nameElement.innerHTML.trim(), imageElement.src);
   var finalName = baseName;
   
   // Prepend Shadow/Mega/Primal prefix if the raid type indicates it but the name doesn't already have it
@@ -479,6 +480,7 @@ function parseBossesFromSimpleList(listElement, raidType) {
       var looksLikePokemonImage = /pokemon_icons|poke_capture|pm\d+/i.test(imageSrc);
       if (!looksLikePokemonImage) return null;
 
+      name = clone.name(name, imageSrc);
       var typeAndTier = raidtype.parse(raidType, name);
       return {
         name: name,

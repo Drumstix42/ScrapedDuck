@@ -3,6 +3,7 @@ const jsd = require('jsdom');
 const { JSDOM } = jsd;
 const https = require('https');
 const raidtype = require('./raidtype');
+const clone = require('./clone');
 
 function get() {
     return new Promise(resolve => {
@@ -52,6 +53,7 @@ function get() {
 
                             // Image
                         boss.image = card.querySelector('div.boss-img img')?.src || "";
+                        boss.name = clone.name(boss.name, boss.image);
 
                             // Shiny
                         boss.canBeShiny = !!card.querySelector('div.boss-img .shiny-icon');
