@@ -16,8 +16,10 @@ const INTRO = /following|:$/i;
  * title/subtitle. Otherwise schedule holds the time windows stated in the description, or else
  * the notes ("Minior encounters are more likely from 5:00 p.m. to 9:00 p.m. local time each
  * day."). Windows stated under the group's own sub-heading win over a parent heading's summary
- * ("rotate hourly from 10:00 a.m. to 6:00 p.m." above each habitat's hours). [] means the spawns
- * run for the whole event.
+ * ("rotate hourly from 10:00 a.m. to 6:00 p.m." above each habitat's hours), and a window on a
+ * named day ("featured on Saturday, December 12, 2026, from 2:00 p.m. to 5:00 p.m.") wins over an
+ * overview's every-day ones. A follow-up list with no window of its own ("You might even
+ * encounter Piplup!") gets the one of the list above it. [] means the spawns run for the whole event.
  *
  * @param {Document} document event page document.
  * @return {Array} spawn groups: { title, subtitle, description, schedule, pokemon: [{ name, image, canBeShiny }], notes }
@@ -26,6 +28,7 @@ function parse(document)
 {
     var groups = [];
     var headingSchedules = [];  // date-heading windows for each group, applied once its notes are known
+    var followUps = [];         // for each group, the group listed right above it in the same block (or null)
     var elements = section.elements(document, "spawns");
 
     var title = null;
@@ -41,16 +44,17 @@ function parse(document)
     {
         if (el.classList.contains("pkmn-list-flex"))
         {
+            var previous = current;
             current = {
                 title: title,
                 subtitle: subtitle,
                 description: pending.join("\n") || null,
-                schedule: pending.slice(titleAt).flatMap(schedule.parse),
+                schedule: introSchedule(pending.slice(titleAt)),
                 pokemon: [],
                 notes: []
             };
             if (current.schedule.length == 0 && headingSchedule.length == 0)
-                current.schedule = pending.flatMap(schedule.parse);
+                current.schedule = introSchedule(pending);
             pending = [];
             titleAt = 0;
 
@@ -70,11 +74,20 @@ function parse(document)
             {
                 groups.push(current);
                 headingSchedules.push(headingSchedule);
+                // a follow-up list in the same block ("You might even encounter Piplup!") shares the
+                // day/time of the list above it unless its own text says otherwise
+                followUps.push(previous && groups.includes(previous) ? previous : null);
             }
         }
         else if (el.tagName == "HR")
         {
-            // an HR ends the nested part (a habitat hour, a day); the topic heading still applies
+            // an HR ends the nested part (a habitat hour, a day); the topic heading still applies.
+            // Text left before it (a "Note: ... depending on your region:" line) belongs to the list above
+            if (current)
+            {
+                current.notes = current.notes.concat(pending);
+                pending = [];
+            }
             current = null;
             subtitle = null;
             headingSchedule = [];
@@ -125,11 +138,25 @@ function parse(document)
     {
         // time windows are sometimes stated after the list instead of before it
         if (g.schedule.length == 0)
-            g.schedule = g.notes.filter(n => !n.startsWith("*")).flatMap(schedule.parse);
-        g.schedule = withHeading(g.schedule, headingSchedules[i]);
+            g.schedule = introSchedule(g.notes.filter(n => !n.startsWith("*")));
+        if (g.schedule.length == 0 && followUps[i])
+            g.schedule = followUps[i].schedule;
+        else
+            g.schedule = withHeading(g.schedule, headingSchedules[i]);
     });
 
     return merge(groups);
+}
+
+// Time windows stated in a group's text. A window pinned to a date ("featured on Saturday,
+// December 12, 2026, from 2:00 p.m. to 5:00 p.m.") is more specific than the every-day windows of
+// an overview above it ("A different set of Pokémon will be featured on each event day ... Outside
+// of these times, ... from 9:00 a.m. to 9:00 p.m."), so only the dated ones are kept then.
+function introSchedule(lines)
+{
+    var windows = lines.flatMap(schedule.parse);
+    var dated = windows.filter(w => w.startDate !== null);
+    return dated.length > 0 ? dated : windows;
 }
 
 // Follow-up lists ("You might also encounter Skarmory!") under the same heading and schedule

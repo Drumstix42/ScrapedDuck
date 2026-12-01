@@ -64,9 +64,14 @@ to the orphan `data` branch, which external apps consume. Fork of
   "Spawns" section (one group per `.pkmn-list-flex`; `[]` when there is none). `title` is the
   outermost sub-heading (the topic, e.g. "Mighty Pokémon"); a label heading nested under it
   ("Solid as Steel Hour") is the `subtitle`, while a nested date heading ("Saturday, November 14")
-  goes into `schedule`. Consecutive lists with the same `title`, `subtitle` and `schedule` (e.g. a
-  "You might also encounter Skarmory!" follow-up) are merged into one group, joining their
-  descriptions/notes. `communityday.spawns` is kept as-is for compatibility.
+  goes into `schedule`. A sentence naming a single day right before a window ("featured on
+  Saturday, December 12, 2026, from 2:00 p.m. to 5:00 p.m.") pins it to that day the same way, and
+  wins over an overview's every-day windows, so December Community Day's per-day Pokémon land in
+  one group per day. A follow-up list with no window of its own ("You might even encounter
+  Piplup!") takes the window of the list above it in the same block. Consecutive lists with the
+  same `title`, `subtitle` and `schedule` (e.g. a "You might also encounter Skarmory!" follow-up)
+  are merged into one group, joining their descriptions/notes. `communityday.spawns` is kept as-is
+  for compatibility.
 - `maxbattles.description` and `spawnsDescription` hold pools the page describes in words instead of
   listing ("All Dynamax Pokémon that have previously appeared … may appear in Max Battles"). Also
   parsed by [pages/detailed/generic.js](pages/detailed/generic.js): the `<p>`s right under
@@ -80,8 +85,12 @@ to the orphan `data` branch, which external apps consume. Fork of
   endTime: "9:00 p.m.", allDay: false, everyDay: true }` (`everyDay` is set on every undated window:
   it repeats on each event day); a "Saturday, November 14" heading → that date with null times,
   `allDay: true`, `everyDay: false`. `[]` means the whole event.
-  A bonus item only gets a schedule when its own text states one; a group-wide window stays in the
-  group's `startTime` / `endTime`.
+  A window spanning days ("from Saturday, December 12, at 9:00 a.m. to Sunday, December 13, at
+  9:00 p.m.") is kept as one window with both dates.
+  A bonus item only gets a schedule when its own text, or its `*` footnote, states one ("1-hour
+  Lures*"); a group-wide window stays in the group's `startTime` / `endTime`, including one a
+  footnote gives for "most bonuses" ("While most bonuses are only active … from 2:00 p.m. to
+  5:00 p.m., these bonuses will be active from …").
 - Dedicated detail scrapers: `research-breakthrough`, `pokemon-spotlight-hour`, `community-day`,
   `raid-battles`, `research`, `season`. `event`, `raid-day`, `raid-hour`, `pokemon-go-fest`,
   `pokemon-go-tour`, `wild-area` and `max-battles` use the event-style scraper
