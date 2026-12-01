@@ -1,23 +1,52 @@
 [
     {
-        "name": "Druddigon",
+        "name": "Staryu",
         "raidType": "Raid",
-        "tier": 3,
+        "tier": 1,
         "canBeShiny": true,
         "types": [
             {
-                "name": "dragon",
-                "image": "https://leekduck.com/assets/img/types/dragon.png"
+                "name": "water",
+                "image": "https://leekduck.com/assets/img/types/water.png"
             }
         ],
         "combatPower": {
             "normal": {
-                "min": 1487,
-                "max": 1561
+                "min": 613,
+                "max": 661
             },
             "boosted": {
-                "min": 1859,
-                "max": 1951
+                "min": 766,
+                "max": 826
+            }
+        },
+        "boostedWeather": [
+            {
+                "name": "rainy",
+                "image": "https://leekduck.com/assets/img/weather/rainy.png"
+            }
+        ],
+        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm120.icon.png"
+    },
+    {
+        "name": "Munna",
+        "raidType": "Raid",
+        "tier": 1,
+        "canBeShiny": true,
+        "types": [
+            {
+                "name": "psychic",
+                "image": "https://leekduck.com/assets/img/types/psychic.png"
+            }
+        ],
+        "combatPower": {
+            "normal": {
+                "min": 605,
+                "max": 654
+            },
+            "boosted": {
+                "min": 757,
+                "max": 818
             }
         },
         "boostedWeather": [
@@ -26,110 +55,321 @@
                 "image": "https://leekduck.com/assets/img/weather/windy.png"
             }
         ],
-        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm621.icon.png"
+        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm517.icon.png"
     },
     {
-        "name": "Orthworm",
+        "name": "Gothita",
         "raidType": "Raid",
-        "tier": 3,
-        "canBeShiny": false,
+        "tier": 1,
+        "canBeShiny": true,
         "types": [
             {
-                "name": "steel",
-                "image": "https://leekduck.com/assets/img/types/steel.png"
+                "name": "psychic",
+                "image": "https://leekduck.com/assets/img/types/psychic.png"
             }
         ],
         "combatPower": {
             "normal": {
-                "min": 1245,
-                "max": 1313
+                "min": 500,
+                "max": 543
             },
             "boosted": {
-                "min": 1557,
-                "max": 1642
+                "min": 625,
+                "max": 679
             }
         },
         "boostedWeather": [
             {
-                "name": "snow",
-                "image": "https://leekduck.com/assets/img/weather/snowy.png"
+                "name": "windy",
+                "image": "https://leekduck.com/assets/img/weather/windy.png"
             }
         ],
-        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm968.icon.png"
+        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm574.icon.png"
     },
     {
-        "name": "Zacian (Crowned Sword)",
+        "name": "Komala",
         "raidType": "Raid",
-        "tier": 5,
+        "tier": 1,
+        "canBeShiny": true,
+        "types": [
+            {
+                "name": "normal",
+                "image": "https://leekduck.com/assets/img/types/normal.png"
+            }
+        ],
+        "combatPower": {
+            "normal": {
+                "min": 1403,
+                "max": 1475
+            },
+            "boosted": {
+                "min": 1754,
+                "max": 1844
+            }
+        },
+        "boostedWeather": [
+            {
+                "name": "partly cloudy",
+                "image": "https://leekduck.com/assets/img/weather/partlycloudy.png"
+            }
+        ],
+        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm775.icon.png"
+    },
+    {
+        "name": "Clefable",
+        "raidType": "Raid",
+        "tier": 3,
         "canBeShiny": true,
         "types": [
             {
                 "name": "fairy",
                 "image": "https://leekduck.com/assets/img/types/fairy.png"
-            },
-            {
-                "name": "steel",
-                "image": "https://leekduck.com/assets/img/types/steel.png"
             }
         ],
         "combatPower": {
             "normal": {
-                "min": 2100,
-                "max": 2188
+                "min": 1322,
+                "max": 1392
             },
             "boosted": {
-                "min": 2625,
-                "max": 2735
+                "min": 1653,
+                "max": 1741
             }
         },
         "boostedWeather": [
             {
                 "name": "cloudy",
                 "image": "https://leekduck.com/assets/img/weather/cloudy.png"
-            },
-            {
-                "name": "snow",
-                "image": "https://leekduck.com/assets/img/weather/snowy.png"
             }
         ],
-        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm888.fCROWNED_SWORD.icon.png"
+        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm36.icon.png"
     },
     {
-        "name": "Zamazenta (Crowned Shield)",
+        "name": "Drampa",
+        "raidType": "Raid",
+        "tier": 3,
+        "canBeShiny": true,
+        "types": [
+            {
+                "name": "normal",
+                "image": "https://leekduck.com/assets/img/types/normal.png"
+            },
+            {
+                "name": "dragon",
+                "image": "https://leekduck.com/assets/img/types/dragon.png"
+            }
+        ],
+        "combatPower": {
+            "normal": {
+                "min": 1588,
+                "max": 1665
+            },
+            "boosted": {
+                "min": 1985,
+                "max": 2081
+            }
+        },
+        "boostedWeather": [
+            {
+                "name": "partly cloudy",
+                "image": "https://leekduck.com/assets/img/weather/partlycloudy.png"
+            },
+            {
+                "name": "windy",
+                "image": "https://leekduck.com/assets/img/weather/windy.png"
+            }
+        ],
+        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm780.icon.png"
+    },
+    {
+        "name": "Wyrdeer",
+        "raidType": "Raid",
+        "tier": 3,
+        "canBeShiny": true,
+        "types": [
+            {
+                "name": "normal",
+                "image": "https://leekduck.com/assets/img/types/normal.png"
+            },
+            {
+                "name": "psychic",
+                "image": "https://leekduck.com/assets/img/types/psychic.png"
+            }
+        ],
+        "combatPower": {
+            "normal": {
+                "min": 1486,
+                "max": 1561
+            },
+            "boosted": {
+                "min": 1858,
+                "max": 1952
+            }
+        },
+        "boostedWeather": [
+            {
+                "name": "partly cloudy",
+                "image": "https://leekduck.com/assets/img/weather/partlycloudy.png"
+            },
+            {
+                "name": "windy",
+                "image": "https://leekduck.com/assets/img/weather/windy.png"
+            }
+        ],
+        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm899.icon.png"
+    },
+    {
+        "name": "Deoxys (Normal)",
         "raidType": "Raid",
         "tier": 5,
         "canBeShiny": true,
         "types": [
             {
-                "name": "fighting",
-                "image": "https://leekduck.com/assets/img/types/fighting.png"
-            },
-            {
-                "name": "steel",
-                "image": "https://leekduck.com/assets/img/types/steel.png"
+                "name": "psychic",
+                "image": "https://leekduck.com/assets/img/types/psychic.png"
             }
         ],
         "combatPower": {
             "normal": {
-                "min": 2100,
-                "max": 2188
+                "min": 1717,
+                "max": 1806
             },
             "boosted": {
-                "min": 2625,
-                "max": 2735
+                "min": 2146,
+                "max": 2257
             }
         },
         "boostedWeather": [
             {
-                "name": "cloudy",
-                "image": "https://leekduck.com/assets/img/weather/cloudy.png"
+                "name": "windy",
+                "image": "https://leekduck.com/assets/img/weather/windy.png"
+            }
+        ],
+        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm386.icon.png"
+    },
+    {
+        "name": "Deoxys (Defense)",
+        "raidType": "Raid",
+        "tier": 5,
+        "canBeShiny": true,
+        "types": [
+            {
+                "name": "psychic",
+                "image": "https://leekduck.com/assets/img/types/psychic.png"
+            }
+        ],
+        "combatPower": {
+            "normal": {
+                "min": 1228,
+                "max": 1299
             },
+            "boosted": {
+                "min": 1535,
+                "max": 1624
+            }
+        },
+        "boostedWeather": [
+            {
+                "name": "windy",
+                "image": "https://leekduck.com/assets/img/weather/windy.png"
+            }
+        ],
+        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm386.fDEFENSE.icon.png"
+    },
+    {
+        "name": "Deoxys (Attack)",
+        "raidType": "Raid",
+        "tier": 5,
+        "canBeShiny": true,
+        "types": [
+            {
+                "name": "psychic",
+                "image": "https://leekduck.com/assets/img/types/psychic.png"
+            }
+        ],
+        "combatPower": {
+            "normal": {
+                "min": 1372,
+                "max": 1474
+            },
+            "boosted": {
+                "min": 1716,
+                "max": 1842
+            }
+        },
+        "boostedWeather": [
+            {
+                "name": "windy",
+                "image": "https://leekduck.com/assets/img/weather/windy.png"
+            }
+        ],
+        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm386.fATTACK.icon.png"
+    },
+    {
+        "name": "Deoxys (Speed)",
+        "raidType": "Raid",
+        "tier": 5,
+        "canBeShiny": true,
+        "types": [
+            {
+                "name": "psychic",
+                "image": "https://leekduck.com/assets/img/types/psychic.png"
+            }
+        ],
+        "combatPower": {
+            "normal": {
+                "min": 1568,
+                "max": 1645
+            },
+            "boosted": {
+                "min": 1960,
+                "max": 2056
+            }
+        },
+        "boostedWeather": [
+            {
+                "name": "windy",
+                "image": "https://leekduck.com/assets/img/weather/windy.png"
+            }
+        ],
+        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm386.fSPEED.icon.png"
+    },
+    {
+        "name": "Mega Metagross",
+        "raidType": "Mega",
+        "tier": null,
+        "canBeShiny": true,
+        "types": [
+            {
+                "name": "steel",
+                "image": "https://leekduck.com/assets/img/types/steel.png"
+            },
+            {
+                "name": "psychic",
+                "image": "https://leekduck.com/assets/img/types/psychic.png"
+            }
+        ],
+        "combatPower": {
+            "normal": {
+                "min": 2078,
+                "max": 2166
+            },
+            "boosted": {
+                "min": 2598,
+                "max": 2708
+            }
+        },
+        "boostedWeather": [
             {
                 "name": "snow",
                 "image": "https://leekduck.com/assets/img/weather/snowy.png"
+            },
+            {
+                "name": "windy",
+                "image": "https://leekduck.com/assets/img/weather/windy.png"
             }
         ],
-        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm889.fCROWNED_SHIELD.icon.png"
+        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm376.fMEGA.icon.png"
     },
     {
         "name": "Shadow Larvitar",
