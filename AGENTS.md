@@ -111,8 +111,14 @@ to the orphan `data` branch, which external apps consume. Fork of
   "featured in Max Battles from …" paragraph) fill that day's `bosses` and `raidHours`. A Raid
   Hour boss also in an all-event tier list (e.g. "Five-Star Raids") keeps that list's tier, goes
   only in that day's `raidHours` (not its `bosses`, since it isn't limited to that day), and
-  still counts as event-wide for the `"Raids"` bonus group. All other types still receive
-  `generic` extraData.
+  still counts as event-wide for the `"Raids"` bonus group. When a Raids sub-section's
+  paragraph gives a raid window narrower than the event's hours (from the page header's schedule
+  JSON), its boss lists go in timed `raidSchedule` entries `{ date, time, label, bosses, raidHours,
+  bonuses }` instead of the day's untimed entry, the same shape habitat raid slots use: `time` is
+  `"2:00 p.m. to 5:00 p.m."`, `label` the sub-section's H2. An `except` window is cut out, so Clone
+  Special Raid Day's "6:00 a.m. to 9:00 p.m. …, except during 2:00 p.m. to 5:00 p.m." gives two
+  "Clone Pokémon" entries around the "Armored Mewtwo" one. Each day's entries are ordered untimed
+  first, then by start time. All other types still receive `generic` extraData.
 
 ## Adding a new event-type scraper
 

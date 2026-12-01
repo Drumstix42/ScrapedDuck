@@ -31,7 +31,8 @@ function get(url, id, bkp) {
           raidHourSectionId: null, // Track which section had raid hour text
           raidTypesWithRaidHour: [],
           specialNotes: [],
-          eventWideBossNames: [] // Raid Hour bosses also listed in an all-event tier list
+          eventWideBossNames: [], // Raid Hour bosses also listed in an all-event tier list
+          eventWindows: getEventWindowMinutes(dom) // The event's own hours, to tell a narrower raid window apart
         };
 
         // On single-day events, raid-type headers like "Super Mega Raids" or "1-Star Raids"
@@ -156,6 +157,12 @@ function get(url, id, bkp) {
             notes: []
           };
         }
+
+        // A day header can open an entry whose lists all ended up in timed entries
+        // (see raidWindowsFromText) -- drop it, then order each day's timed entries
+        eventData.raidSchedule = sortRaidSchedule(
+          eventData.raidSchedule.filter(entry => entry.bosses.length > 0 || entry.raidHours.length > 0)
+        );
 
         fs.writeFile(`files/temp/${id}.json`, JSON.stringify({ id: id, type: 'event', data: eventData }), err => {
           if (err) {
@@ -960,6 +967,116 @@ function parseTimeWindowsFromText(text) {
 }
 
 /**
+ * Minutes past midnight for a "2:00 p.m." style time; null when it doesn't parse.
+ */
+function timeToMinutes(text) {
+  var match = (text || '').match(/(\d{1,2})(?::(\d{2}))?\s*([ap])\.?m\.?/i);
+  if (!match) return null;
+  return (Number(match[1]) % 12 + (match[3].toLowerCase() === 'p' ? 12 : 0)) * 60 + Number(match[2] || 0);
+}
+
+/**
+ * The event's own hours ({ start, end } in minutes past midnight) from the page
+ * header's schedule JSON, one per listed window.
+ */
+function getEventWindowMinutes(dom) {
+  var scriptEl = dom.window.document.querySelector('script[data-event-schedule-json]');
+  if (!scriptEl) return [];
+
+  try {
+    var json = JSON.parse(scriptEl.textContent);
+    var windows = (json.windows || []).concat(json.envelope ? [json.envelope] : []);
+    var minutes = iso => {
+      var match = (iso || '').match(/T(\d{2}):(\d{2})/);
+      return match ? Number(match[1]) * 60 + Number(match[2]) : null;
+    };
+    return windows
+      .map(window => ({ start: minutes(window.start_local || window.start), end: minutes(window.end_local || window.end) }))
+      .filter(window => window.start !== null && window.end !== null);
+  } catch (err) {
+    return [];
+  }
+}
+
+/**
+ * The raid windows a paragraph gives for the boss lists below it, as "X to Y"
+ * strings, when they're narrower than the event's own hours: "Clone Pokémon appear
+ * in raids ... from approximately 6:00 a.m. to 9:00 p.m. local time, except during
+ * 2:00 p.m. to 5:00 p.m." -> ["6:00 a.m. to 2:00 p.m.", "5:00 p.m. to 9:00 p.m."].
+ * [] when the paragraph has no window, or only repeats the event's hours.
+ */
+function raidWindowsFromText(text, eventWindows) {
+  var windowRegex = /([\d:]+\s+[ap]\.m\.)\s+to\s+([\d:]+\s+[ap]\.m\.)/gi;
+  var toRanges = part => Array.from(part.matchAll(windowRegex)).map(match => ({
+    startText: match[1],
+    endText: match[2],
+    start: timeToMinutes(match[1]),
+    end: timeToMinutes(match[2])
+  }));
+
+  var parts = (text || '').split(/\bexcept\b/i);
+  var windows = toRanges(parts[0]);
+  var cuts = toRanges(parts.slice(1).join(' '));
+
+  if (cuts.length === 0) {
+    windows = windows.filter(window =>
+      !(eventWindows || []).some(event => event.start === window.start && event.end === window.end)
+    );
+  }
+
+  cuts.forEach(cut => {
+    windows = windows.flatMap(window => {
+      if (cut.end <= window.start || cut.start >= window.end) return [window];
+      var pieces = [];
+      if (cut.start > window.start) {
+        pieces.push({ startText: window.startText, endText: cut.startText, start: window.start, end: cut.start });
+      }
+      if (cut.end < window.end) {
+        pieces.push({ startText: cut.endText, endText: window.endText, start: cut.end, end: window.end });
+      }
+      return pieces;
+    });
+  });
+
+  return windows.map(window => window.startText + ' to ' + window.endText);
+}
+
+/**
+ * Find the raidSchedule entry for a day + time window, creating it if needed (the
+ * same shape habitat raid slots use).
+ */
+function findOrCreateTimedEntry(eventData, day, time, label) {
+  var entry = eventData.raidSchedule.find(existing => existing.date === day && existing.time === time);
+  if (!entry) {
+    entry = { date: day, time: time, label: label || null, bosses: [], raidHours: [], bonuses: [] };
+    eventData.raidSchedule.push(entry);
+  } else if (!entry.label && label) {
+    entry.label = label;
+  }
+  return entry;
+}
+
+/**
+ * Order raidSchedule so each day's entries sit together (days keep page order),
+ * with the day's untimed entry first and timed entries by start time.
+ */
+function sortRaidSchedule(entries) {
+  var days = [];
+  entries.forEach(entry => {
+    if (!days.includes(entry.date)) days.push(entry.date);
+  });
+  var startOf = entry => (entry.time ? timeToMinutes(entry.time) : -1);
+  return entries
+    .map((entry, index) => ({ entry, index }))
+    .sort((a, b) =>
+      days.indexOf(a.entry.date) - days.indexOf(b.entry.date) ||
+      startOf(a.entry) - startOf(b.entry) ||
+      a.index - b.index
+    )
+    .map(item => item.entry);
+}
+
+/**
  * Process habitat raid sections that are grouped by day and time windows.
  * Two header layouts are supported:
  *  - Inline: "Stormfire Peaks (Saturday, 10:00 a.m. to 1:00 p.m.)", with an H4
@@ -1111,8 +1228,18 @@ function processRaidsSection(elements, sectionId, eventData, globalInfo, fallbac
   var maxBattleHourTime = null;
   var currentIsRaidHour = false;
   var currentHourTime = null;
+  // Raid windows a sub-section's intro paragraph gives its boss lists, narrower than
+  // the event's hours (e.g. "Armored Mewtwo" from 2:00 p.m. to 5:00 p.m. on an
+  // all-day event); those lists go in timed raidSchedule entries labeled by the H2.
+  var sectionLabel = null;
+  var sectionWindows = [];
 
   elements.forEach(element => {
+    if (element.tagName === 'H2') {
+      sectionLabel = element.textContent.trim() || null;
+      sectionWindows = [];
+    }
+
     // Handle raid sub-section headers. LeekDuck uses H3 on some pages and H2 on
     // others (e.g. <h2 id="one-star-raids">). Top-level section H2s are filtered
     // out by collectSectionElementsThroughSubheadings, so any H2 here is a subheader.
@@ -1238,7 +1365,23 @@ function processRaidsSection(elements, sectionId, eventData, globalInfo, fallbac
     
     // Handle Pokemon lists
     if (element.classList.contains('pkmn-list-flex')) {
-      if (currentDate && currentDateEntry) {
+      if (currentDate && currentDateEntry && sectionWindows.length > 0 && !currentIsRaidHour) {
+        // This day's list only runs during the sub-section's window(s)
+        var timedBosses = parseBossesFromList(element, currentRaidType);
+        sectionWindows.forEach(time => {
+          var timedEntry = findOrCreateTimedEntry(eventData, currentDate, time, sectionLabel);
+          timedBosses.forEach(boss => {
+            if (!timedEntry.bosses.some(existing => existing.name === boss.name)) {
+              timedEntry.bosses.push(boss);
+            }
+          });
+        });
+        timedBosses.forEach(boss => {
+          if (!eventData.raidbattles.bosses.some(existing => existing.name === boss.name)) {
+            eventData.raidbattles.bosses.push(boss);
+          }
+        });
+      } else if (currentDate && currentDateEntry) {
         // This list is part of a daily schedule
         var bossData = parseBossesFromList(element, currentRaidType);
         bossData.forEach(boss => {
@@ -1289,6 +1432,17 @@ function processRaidsSection(elements, sectionId, eventData, globalInfo, fallbac
         // Mewtwo appearing in five-star raids "on both Saturday and Sunday".
         if (pendingStaticDays.length > 0) {
           pendingStaticDays.forEach(day => {
+            if (sectionWindows.length > 0) {
+              sectionWindows.forEach(time => {
+                var timedEntry = findOrCreateTimedEntry(eventData, day, time, sectionLabel);
+                bosses.forEach(bossData => {
+                  if (!timedEntry.bosses.some(existing => existing.name === bossData.name)) {
+                    timedEntry.bosses.push(bossData);
+                  }
+                });
+              });
+              return;
+            }
             var dayEntry = findOrCreateDayEntry(eventData, day);
             bosses.forEach(bossData => {
               if (!dayEntry.bosses.some(existing => existing.name === bossData.name)) {
@@ -1347,6 +1501,15 @@ function processRaidsSection(elements, sectionId, eventData, globalInfo, fallbac
       var maxHourMatch = element.textContent.match(/max battles\s+from\s+([\d:]+\s+[ap]\.m\.\s+to\s+[\d:]+\s+[ap]\.m\.)/i);
       if (maxHourMatch) {
         maxBattleHourTime = maxHourMatch[1] + ' local time';
+      }
+      // A sub-section's raid window ("Armored Mewtwo appears in five-star raids on
+      // December 19, 2026 from 2:00 p.m. to 5:00 p.m. local time"); Raid Hour and
+      // Max Battle hour paragraphs are handled above
+      else if (!/raid hour/i.test(element.textContent) && /\braids?\b|\bmax battles?\b/i.test(element.textContent)) {
+        var raidWindows = raidWindowsFromText(element.textContent, globalInfo.eventWindows);
+        if (raidWindows.length > 0) {
+          sectionWindows = raidWindows;
+        }
       }
     }
 
