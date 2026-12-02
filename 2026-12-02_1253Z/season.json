@@ -3,8 +3,8 @@
         "name": "Twilight Trails",
         "eventID": "season-24-twilight-trails",
         "link": "https://leekduck.com/events/season-24-twilight-trails/",
-        "start": "2026-09-08T10:00:00.000",
-        "end": "2026-12-01T10:00:00.000",
+        "start": null,
+        "end": null,
         "note": "Throughout Twilight Trails, different days of the week will include a Daily Discovery experience. These will be active between 12:00 a.m. and 11:59 p.m. local time unless otherwise stated. Daily Discoveries may change as Scopely Explore experiments with how to make the best experience. Please note: Daily Discoveries will not be available during the week of global GO Fest, GO Wild Area, and GO Tour events. Daily Discoveries will not take place from November 9 through November 15, 2026.",
         "dailyBonuses": [
             {
@@ -108,6 +108,42 @@
                 "milestone": "Rank 1",
                 "text": "One additional Candy for trading Pokémon",
                 "image": "https://cdn.leekduck.com/assets/img/events/bonuses/candy.png"
+            },
+            {
+                "milestone": "Rank 25",
+                "text": "Increased limits on opening Gifts, receiving Gifts from PokéStop and Gym Photo Discs, and storing Gifts",
+                "image": "https://cdn.leekduck.com/assets/img/events/bonuses/friendgift.png"
+            },
+            {
+                "milestone": "Rank 50",
+                "text": "2× Daily Adventure Incense duration",
+                "image": "https://cdn.leekduck.com/assets/img/events/bonuses/dailyincense.png"
+            },
+            {
+                "milestone": "Rank 75",
+                "text": "Increased XP and Stardust from hatching Eggs",
+                "image": "https://cdn.leekduck.com/assets/img/events/bonuses/stardust2xhatch.png"
+            }
+        ]
+    },
+    {
+        "name": "Daydream Destinations",
+        "eventID": "season-25-daydream-destinations",
+        "link": "https://leekduck.com/events/season-25-daydream-destinations/",
+        "start": "2026-12-01T10:00:00.000",
+        "end": "2027-03-01T10:00:00.000",
+        "note": null,
+        "dailyBonuses": [],
+        "seasonBonuses": [
+            {
+                "milestone": "Rank 1",
+                "text": "Increased XP from going up a Friendship level",
+                "image": "https://cdn.leekduck.com/assets/img/events/bonuses/friendship.png"
+            },
+            {
+                "milestone": "Rank 1",
+                "text": "2× Friendship bonus damage in raids",
+                "image": "https://cdn.leekduck.com/assets/img/events/bonuses/friendship.png"
             },
             {
                 "milestone": "Rank 25",
