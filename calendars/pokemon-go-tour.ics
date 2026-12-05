@@ -1,0 +1,156 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ScrapedDuck//Scraped LeekDuck Events//EN
+NAME:Pokémon Go — Pokémon GO Tour
+X-WR-CALNAME:Pokémon Go — Pokémon GO Tour
+X-WR-CALDESC:All PogoCalendar.com events sourced from LeekDuck.com.
+BEGIN:VEVENT
+UID:scraped-duck-pokemon-go-tour-alola-kaohsiung-2027
+SEQUENCE:0
+DTSTAMP:20261205T113218Z
+DTSTART:20270219T010000Z
+DTEND:20270221T090000Z
+SUMMARY:Pokémon GO Tour — Pokémon GO Tour: Alola - Kaohsiung 2027
+DESCRIPTION:Event: Pokémon GO Tour: Alola - Kaohsiung 2027\nhttps://leekd
+ uck.com/events/pokemon-go-tour-alola-kaohsiung-2027/
+X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body>Event: <a href="ht
+ tps://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/">Pokémon 
+ GO Tour: Alola - Kaohsiung 2027</a></body></html>
+CATEGORIES:Pokémon GO Tour
+URL;VALUE=URI:https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-
+ 2027/
+CONTACT:PogoCalendar.com c/o LeekDuck
+IMAGE:https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-
+ 02-19-pokemon-go-tour-alola-kaohsiung-2027/pokemon-go-tour-alola-kaohsiung
+ -2027.jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Pokémon GO Tour — Pokémon GO Tour: Alo
+ la - Kaohsiung 2027
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/a
+ rticle-images/2027/2027-02-19-pokemon-go-tour-alola-kaohsiung-2027/pokemon
+ -go-tour-alola-kaohsiung-2027.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-ultra-night-pokemon-go-tour-alola-kaohsiung-2027
+SEQUENCE:0
+DTSTAMP:20261205T113218Z
+DTSTART:20270219T090000Z
+DTEND:20270221T110000Z
+SUMMARY:Pokémon GO Tour — Ultra Night at Pokémon GO Tour: Alola - Kaoh
+ siung 2027
+DESCRIPTION:Event: Ultra Night at Pokémon GO Tour: Alola - Kaohsiung 2027
+ \nhttps://leekduck.com/events/ultra-night-pokemon-go-tour-alola-kaohsiung-
+ 2027/
+X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body>Event: <a href="ht
+ tps://leekduck.com/events/ultra-night-pokemon-go-tour-alola-kaohsiung-2027
+ /">Ultra Night at Pokémon GO Tour: Alola - Kaohsiung 2027</a></body></htm
+ l>
+CATEGORIES:Pokémon GO Tour
+URL;VALUE=URI:https://leekduck.com/events/ultra-night-pokemon-go-tour-alol
+ a-kaohsiung-2027/
+CONTACT:PogoCalendar.com c/o LeekDuck
+IMAGE:https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-
+ 02-19-ultra-night-pokemon-go-tour-alola-kaohsiung-2027/ultra-night-pokemon
+ -go-tour-alola-kaohsiung-2027.jpg?v=1
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Pokémon GO Tour — Ultra Night at Pokém
+ on GO Tour: Alola - Kaohsiung 2027
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/a
+ rticle-images/2027/2027-02-19-ultra-night-pokemon-go-tour-alola-kaohsiung-
+ 2027/ultra-night-pokemon-go-tour-alola-kaohsiung-2027.jpg?v=1
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-pokemon-go-tour-alola-los-angeles-2027
+SEQUENCE:0
+DTSTAMP:20261205T113218Z
+DTSTART:20270219T170000Z
+DTEND:20270222T010000Z
+SUMMARY:Pokémon GO Tour — Pokémon GO Tour: Alola - Los Angeles 2027
+DESCRIPTION:Event: Pokémon GO Tour: Alola - Los Angeles 2027\nhttps://lee
+ kduck.com/events/pokemon-go-tour-alola-los-angeles-2027/
+X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body>Event: <a href="ht
+ tps://leekduck.com/events/pokemon-go-tour-alola-los-angeles-2027/">Pokémo
+ n GO Tour: Alola - Los Angeles 2027</a></body></html>
+CATEGORIES:Pokémon GO Tour
+URL;VALUE=URI:https://leekduck.com/events/pokemon-go-tour-alola-los-angele
+ s-2027/
+CONTACT:PogoCalendar.com c/o LeekDuck
+IMAGE:https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-
+ 02-19-pokemon-go-tour-alola-los-angeles-2027/pokemon-go-tour-alola-los-ang
+ eles-2027.jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Pokémon GO Tour — Pokémon GO Tour: Alo
+ la - Los Angeles 2027
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/a
+ rticle-images/2027/2027-02-19-pokemon-go-tour-alola-los-angeles-2027/pokem
+ on-go-tour-alola-los-angeles-2027.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-ultra-night-pokemon-go-tour-alola-los-angeles-2027
+SEQUENCE:0
+DTSTAMP:20261205T113218Z
+DTSTART:20270220T020000Z
+DTEND:20270222T040000Z
+SUMMARY:Pokémon GO Tour — Ultra Night at Pokémon GO Tour: Alola - Los 
+ Angeles 2027
+DESCRIPTION:Event: Ultra Night at Pokémon GO Tour: Alola - Los Angeles 20
+ 27\nhttps://leekduck.com/events/ultra-night-pokemon-go-tour-alola-los-ange
+ les-2027/
+X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body>Event: <a href="ht
+ tps://leekduck.com/events/ultra-night-pokemon-go-tour-alola-los-angeles-20
+ 27/">Ultra Night at Pokémon GO Tour: Alola - Los Angeles 2027</a></body><
+ /html>
+CATEGORIES:Pokémon GO Tour
+URL;VALUE=URI:https://leekduck.com/events/ultra-night-pokemon-go-tour-alol
+ a-los-angeles-2027/
+CONTACT:PogoCalendar.com c/o LeekDuck
+IMAGE:https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-
+ 02-19-ultra-night-pokemon-go-tour-alola-los-angeles-2027/ultra-night-pokem
+ on-go-tour-alola-los-angeles-2027.jpg?v=1
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Pokémon GO Tour — Ultra Night at Pokém
+ on GO Tour: Alola - Los Angeles 2027
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/a
+ rticle-images/2027/2027-02-19-ultra-night-pokemon-go-tour-alola-los-angele
+ s-2027/ultra-night-pokemon-go-tour-alola-los-angeles-2027.jpg?v=1
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-pokemon-go-tour-alola-global-2027
+SEQUENCE:0
+DTSTAMP:20261205T113218Z
+DTSTART:20270227T100000
+DTEND:20270228T180000
+SUMMARY:Pokémon GO Tour — Pokémon GO Tour: Alola - Global 2027
+DESCRIPTION:Event: Pokémon GO Tour: Alola - Global 2027\nhttps://leekduck
+ .com/events/pokemon-go-tour-alola-global-2027/
+X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body>Event: <a href="ht
+ tps://leekduck.com/events/pokemon-go-tour-alola-global-2027/">Pokémon GO 
+ Tour: Alola - Global 2027</a></body></html>
+CATEGORIES:Pokémon GO Tour
+URL;VALUE=URI:https://leekduck.com/events/pokemon-go-tour-alola-global-202
+ 7/
+CONTACT:PogoCalendar.com c/o LeekDuck
+IMAGE:https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-
+ 02-27-pokemon-go-tour-alola-global-2027/pokemon-go-tour-alola-global-2027.
+ jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Pokémon GO Tour — Pokémon GO Tour: Alo
+ la - Global 2027
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/a
+ rticle-images/2027/2027-02-27-pokemon-go-tour-alola-global-2027/pokemon-go
+ -tour-alola-global-2027.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+X-ORIGIN:https://leekduck.com/events/
+X-GENERATOR:ScrapedDuck
+X-GENERATOR-URL:https://github.com/bigfoott/ScrapedDuck
+END:VCALENDAR
