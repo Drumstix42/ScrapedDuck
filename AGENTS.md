@@ -8,7 +8,7 @@ to the orphan `data` branch, which external apps consume. Fork of
 ## Tech stack
 
 - Plain Node.js (no build step, no framework, no TypeScript).
-- Node version is pinned in [.nvmrc](.nvmrc) (current LTS); CI reads it too. jsdom 30 needs Node
+- Node version is pinned in [.nvmrc](.nvmrc) (current LTS); CI reads it too. jsdom 31 needs Node
   `^22.22.2 || ^24.15.0 || >=26`.
 - `jsdom` for DOM parsing (`JSDOM.fromURL()`), `moment` for dates, `ical-generator` for calendars.
 - No test suite and no linter are configured — verify changes by running the pipeline locally.
