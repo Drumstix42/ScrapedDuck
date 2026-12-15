@@ -70,8 +70,11 @@ to the orphan `data` branch, which external apps consume. Fork of
   one group per day. A follow-up list with no window of its own ("You might even encounter
   Piplup!") takes the window of the list above it in the same block. Consecutive lists with the
   same `title`, `subtitle` and `schedule` (e.g. a "You might also encounter Skarmory!" follow-up)
-  are merged into one group, joining their descriptions/notes. `communityday.spawns` is kept as-is
-  for compatibility.
+  are merged into one group, joining their descriptions/notes. A wild-only form ("Minior (Meteor
+  Form)", which turns into a core once caught) is replaced by the same species' forms in the
+  page's "Pokémon Debut" list ("Minior (Red Core)", "Minior (Blue Core)"); without a debut list
+  it's kept, since a list of every core ("Minior Cores") doesn't say which ones the event has.
+  `communityday.spawns` is kept as-is for compatibility.
 - `maxbattles.description` and `spawnsDescription` hold pools the page describes in words instead of
   listing ("All Dynamax Pokémon that have previously appeared … may appear in Max Battles"). Also
   parsed by [pages/detailed/generic.js](pages/detailed/generic.js): the `<p>`s right under

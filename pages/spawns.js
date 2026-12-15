@@ -58,17 +58,7 @@ function parse(document)
             pending = [];
             titleAt = 0;
 
-            el.querySelectorAll(':scope > .pkmn-list-item').forEach(item =>
-            {
-                var name = item.querySelector(':scope > .pkmn-name');
-                var image = item.querySelector(':scope > .pkmn-list-img > img');
-                if (name)
-                    current.pokemon.push({
-                        name: name.textContent.trim(),
-                        image: image ? normalizeImage(image.src) : "",
-                        canBeShiny: item.querySelector(':scope > .shiny-icon, :scope > .pkmn-list-img > .pokemon-cutout-shiny') !== null
-                    });
-            });
+            current.pokemon = listPokemon(el);
 
             if (current.pokemon.length > 0)
             {
@@ -145,7 +135,52 @@ function parse(document)
             g.schedule = withHeading(g.schedule, headingSchedules[i]);
     });
 
-    return merge(groups);
+    return revealForms(document, merge(groups));
+}
+
+// Pokémon of a .pkmn-list-flex list
+function listPokemon(list)
+{
+    var pokemon = [];
+    list.querySelectorAll(':scope > .pkmn-list-item').forEach(item =>
+    {
+        var name = item.querySelector(':scope > .pkmn-name');
+        var image = item.querySelector(':scope > .pkmn-list-img > img');
+        if (name)
+            pokemon.push({
+                name: name.textContent.trim(),
+                image: image ? normalizeImage(image.src) : "",
+                canBeShiny: item.querySelector(':scope > .shiny-icon, :scope > .pkmn-list-img > .pokemon-cutout-shiny') !== null
+            });
+    });
+    return pokemon;
+}
+
+// Forms a Pokémon only has in the wild: once caught it turns into one of its other forms
+const WILD_FORMS = ["Meteor Form"];
+
+// Minior spawns in its Meteor Form, which Wild Encounters lists, but is caught as one of its
+// cores. The cores a shower actually has are the ones in its "Pokémon Debut" list ("Minior (Red
+// Core)", "Minior (Blue Core)"), so those replace the Meteor Form. A generic list of every form
+// elsewhere ("Minior Cores") says nothing about the event, so without a debut list it's kept.
+function revealForms(document, groups)
+{
+    var debut = ["pokémon-debut", "pokemon-debut"].flatMap(id => section.subsection(document, id))
+        .filter(el => el.classList.contains("pkmn-list-flex"))
+        .flatMap(listPokemon);
+
+    groups.forEach(g =>
+    {
+        g.pokemon = g.pokemon.flatMap(p =>
+        {
+            var match = p.name.match(/^(.+?) \((.+)\)$/);
+            if (!match || !WILD_FORMS.includes(match[2]))
+                return [p];
+            var forms = debut.filter(d => d.name.startsWith(match[1] + " (") && d.name != p.name);
+            return forms.length > 0 ? forms : [p];
+        });
+    });
+    return groups;
 }
 
 // Time windows stated in a group's text. A window pinned to a date ("featured on Saturday,
