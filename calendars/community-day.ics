@@ -1,0 +1,84 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ScrapedDuck//Scraped LeekDuck Events//EN
+NAME:Pokémon Go — Community Day
+X-WR-CALNAME:Pokémon Go — Community Day
+X-WR-CALDESC:All PogoCalendar.com events sourced from LeekDuck.com.
+BEGIN:VEVENT
+UID:scraped-duck-january-communitydayclassic2027
+SEQUENCE:0
+DTSTAMP:20261219T085512Z
+DTSTART:20270102T140000
+DTEND:20270102T170000
+SUMMARY:Community Day — Treecko Community Day Classic
+DESCRIPTION:Event: Treecko Community Day Classic\nhttps://leekduck.com/eve
+ nts/january-communitydayclassic2027/
+X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body>Event: <a href="ht
+ tps://leekduck.com/events/january-communitydayclassic2027/">Treecko Commun
+ ity Day Classic</a></body></html>
+CATEGORIES:Community Day
+URL;VALUE=URI:https://leekduck.com/events/january-communitydayclassic2027/
+CONTACT:PogoCalendar.com c/o LeekDuck
+IMAGE:https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-
+ 01-02-january-communitydayclassic2027/treecko-community-day-classic.jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Community Day — Treecko Community Day Cl
+ assic
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/a
+ rticle-images/2027/2027-01-02-january-communitydayclassic2027/treecko-comm
+ unity-day-classic.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-january-communityday2027
+SEQUENCE:0
+DTSTAMP:20261219T085512Z
+DTSTART:20270116T140000
+DTEND:20270116T170000
+SUMMARY:Community Day — Charcadet Community Day
+DESCRIPTION:Event: Charcadet Community Day\nhttps://leekduck.com/events/ja
+ nuary-communityday2027/
+X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body>Event: <a href="ht
+ tps://leekduck.com/events/january-communityday2027/">Charcadet Community D
+ ay</a></body></html>
+CATEGORIES:Community Day
+URL;VALUE=URI:https://leekduck.com/events/january-communityday2027/
+CONTACT:PogoCalendar.com c/o LeekDuck
+IMAGE:https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-
+ 01-16-january-communityday2027/charcadet-community-day.jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Community Day — Charcadet Community Day
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/a
+ rticle-images/2027/2027-01-16-january-communityday2027/charcadet-community
+ -day.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-february-communityday2027
+SEQUENCE:0
+DTSTAMP:20261219T085512Z
+DTSTART:20270206T140000
+DTEND:20270206T170000
+SUMMARY:Community Day — February Community Day
+DESCRIPTION:Event: February Community Day\nhttps://leekduck.com/events/feb
+ ruary-communityday2027/
+X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body>Event: <a href="ht
+ tps://leekduck.com/events/february-communityday2027/">February Community D
+ ay</a></body></html>
+CATEGORIES:Community Day
+URL;VALUE=URI:https://leekduck.com/events/february-communityday2027/
+CONTACT:PogoCalendar.com c/o LeekDuck
+IMAGE:https://cdn.leekduck.com/assets/img/events/cd-default.jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Community Day — February Community Day
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/c
+ d-default.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+X-ORIGIN:https://leekduck.com/events/
+X-GENERATOR:ScrapedDuck
+X-GENERATOR-URL:https://github.com/bigfoott/ScrapedDuck
+END:VCALENDAR

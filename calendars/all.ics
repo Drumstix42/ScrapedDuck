@@ -1,0 +1,2003 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ScrapedDuck//Scraped LeekDuck Events//EN
+NAME:Pokémon Go — All Events
+X-WR-CALNAME:Pokémon Go — All Events
+X-WR-CALDESC:All PogoCalendar.com events sourced from LeekDuck.com.
+BEGIN:VEVENT
+UID:scraped-duck-clone-special-raid-day-2026
+SEQUENCE:0
+DTSTAMP:20261219T085512Z
+DTSTART:20261219T000000
+DTEND:20261219T235900
+SUMMARY:Raid Day — Clone Special Raid Day
+DESCRIPTION:Event: Clone Special Raid Day\nhttps://leekduck.com/events/clo
+ ne-special-raid-day-2026/
+X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body>Event: <a href="ht
+ tps://leekduck.com/events/clone-special-raid-day-2026/">Clone Special Raid
+  Day</a></body></html>
+CATEGORIES:Raid Day
+URL;VALUE=URI:https://leekduck.com/events/clone-special-raid-day-2026/
+CONTACT:PogoCalendar.com c/o LeekDuck
+IMAGE:https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-
+ 12-19-clone-special-raid-day-2026/clone-special-raid-day-2026.jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Raid Day — Clone Special Raid Day
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/a
+ rticle-images/2026/2026-12-19-clone-special-raid-day-2026/clone-special-ra
+ id-day-2026.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-choose-your-path-daydream-destinations-2026-12-15
+SEQUENCE:0
+DTSTAMP:20261219T085512Z
+DTSTART:20261215T100000
+DTEND:20261221T200000
+SUMMARY:Choose Your Path — Choose Your Path: Daydream Destinations (Dece
+ mber 15\, 2026)
+DESCRIPTION:Event: Choose Your Path: Daydream Destinations (December 15\, 
+ 2026)\nhttps://leekduck.com/events/choose-your-path-daydream-destinations-
+ 2026-12-15/
+X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body>Event: <a href="ht
+ tps://leekduck.com/events/choose-your-path-daydream-destinations-2026-12-1
+ 5/">Choose Your Path: Daydream Destinations (December 15\, 2026)</a></body
+ ></html>
+CATEGORIES:Choose Your Path
+URL;VALUE=URI:https://leekduck.com/events/choose-your-path-daydream-destin
+ ations-2026-12-15/
+CONTACT:PogoCalendar.com c/o LeekDuck
+IMAGE:https://cdn.leekduck.com/assets/img/events/choose-your-path-daydream
+ -destinations-2026.jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Choose Your Path — Choose Your Path: Day
+ dream Destinations (December 15\, 2026)
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/c
+ hoose-your-path-daydream-destinations-2026.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-max-mondays-2026-12-21
+SEQUENCE:0
+DTSTAMP:20261219T085512Z
+DTSTART:20261221T060000
+DTEND:20261221T210000
+SUMMARY:Max Mondays — Dynamax Alolan Sandshrew during Max Monday
+DESCRIPTION:Event: Dynamax Alolan Sandshrew during Max Monday\nhttps://lee
+ kduck.com/events/max-mondays-2026-12-21/
+X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body>Event: <a href="ht
+ tps://leekduck.com/events/max-mondays-2026-12-21/">Dynamax Alolan Sandshre
+ w during Max Monday</a></body></html>
+CATEGORIES:Max Mondays
+URL;VALUE=URI:https://leekduck.com/events/max-mondays-2026-12-21/
+CONTACT:PogoCalendar.com c/o LeekDuck
+IMAGE:https://cdn.leekduck.com/assets/img/events/max-battles-kanto.jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Max Mondays — Dynamax Alolan Sandshrew d
+ uring Max Monday
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/m
+ ax-battles-kanto.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-gbl-daydream-destinations_ultra-league-mega-edition_holid
+ ay-cup-great-league-edition
+SEQUENCE:0
+DTSTAMP:20261219T085512Z
+DTSTART:20261215T210000Z
+DTEND:20261222T210000Z
+SUMMARY:GO Battle League — Ultra League: Mega Edition and Holiday Cup: G
+ reat League Edition | Daydream Destinations
+DESCRIPTION:Event: Ultra League: Mega Edition and Holiday Cup: Great Leagu
+ e Edition | Daydream Destinations\nhttps://leekduck.com/events/gbl-daydrea
+ m-destinations_ultra-league-mega-edition_holiday-cup-great-league-edition/
+X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body>Event: <a href="ht
+ tps://leekduck.com/events/gbl-daydream-destinations_ultra-league-mega-edit
+ ion_holiday-cup-great-league-edition/">Ultra League: Mega Edition and Holi
+ day Cup: Great League Edition | Daydream Destinations</a></body></html>
+CATEGORIES:GO Battle League
+URL;VALUE=URI:https://leekduck.com/events/gbl-daydream-destinations_ultra-
+ league-mega-edition_holiday-cup-great-league-edition/
+CONTACT:PogoCalendar.com c/o LeekDuck
+IMAGE:https://cdn.leekduck.com/assets/img/events/go-battle-league-ultra-le
+ ague-machamp-swampert.jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:GO Battle League — Ultra League: Mega Ed
+ ition and Holiday Cup: Great League Edition | Daydream Destinations
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/g
+ o-battle-league-ultra-league-machamp-swampert.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-ho-oh-in-5-star-raid-battles-december-2026
+SEQUENCE:0
+DTSTAMP:20261219T085512Z
+DTSTART:20261216T060000
+DTEND:20261222T220000
+SUMMARY:Raid Battles — Ho-Oh in 5-star Raid Battles
+DESCRIPTION:Event: Ho-Oh in 5-star Raid Battles\nhttps://leekduck.com/even
+ ts/ho-oh-in-5-star-raid-battles-december-2026/
+X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body>Event: <a href="ht
+ tps://leekduck.com/events/ho-oh-in-5-star-raid-battles-december-2026/">Ho-
+ Oh in 5-star Raid Battles</a></body></html>
+CATEGORIES:Raid Battles
+URL;VALUE=URI:https://leekduck.com/events/ho-oh-in-5-star-raid-battles-dec
+ ember-2026/
+CONTACT:PogoCalendar.com c/o LeekDuck
+IMAGE:https://cdn.leekduck.com/assets/img/events/hooh.jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Raid Battles — Ho-Oh in 5-star Raid Batt
+ les
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/h
+ ooh.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-mega-skarmory-in-mega-raids-december-2026
+SEQUENCE:0
+DTSTAMP:20261219T085512Z
+DTSTART:20261216T060000
+DTEND:20261222T220000
+SUMMARY:Raid Battles — Mega Skarmory in Mega Raids
+DESCRIPTION:Event: Mega Skarmory in Mega Raids\nhttps://leekduck.com/event
+ s/mega-skarmory-in-mega-raids-december-2026/
+X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body>Event: <a href="ht
+ tps://leekduck.com/events/mega-skarmory-in-mega-raids-december-2026/">Mega
+  Skarmory in Mega Raids</a></body></html>
+CATEGORIES:Raid Battles
+URL;VALUE=URI:https://leekduck.com/events/mega-skarmory-in-mega-raids-dece
+ mber-2026/
+CONTACT:PogoCalendar.com c/o LeekDuck
+IMAGE:https://cdn.leekduck.com/assets/img/events/mega-default.jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Raid Battles — Mega Skarmory in Mega Rai
+ ds
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/m
+ ega-default.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-raidhour20261223
+SEQUENCE:0
+DTSTAMP:20261219T085512Z
+DTSTART:20261223T180000
+DTEND:20261223T190000
+SUMMARY:Raid Hour — Lugia Raid Hour
+DESCRIPTION:Event: Lugia Raid Hour\nhttps://leekduck.com/events/raidhour20
+ 261223/
+X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body>Event: <a href="ht
+ tps://leekduck.com/events/raidhour20261223/">Lugia Raid Hour</a></body></h
+ tml>
+CATEGORIES:Raid Hour
+URL;VALUE=URI:https://leekduck.com/events/raidhour20261223/
+CONTACT:PogoCalendar.com c/o LeekDuck
+IMAGE:https://cdn.leekduck.com/assets/img/events/raidhour.jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Raid Hour — Lugia Raid Hour
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/r
+ aidhour.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-pokemonspotlighthour2026-12-24
+SEQUENCE:0
+DTSTAMP:20261219T085512Z
+DTSTART:20261224T180000
+DTEND:20261224T190000
+SUMMARY:Pokémon Spotlight Hour — Delibird Spotlight Hour
+DESCRIPTION:Event: Delibird Spotlight Hour\nhttps://leekduck.com/events/po
+ kemonspotlighthour2026-12-24/
+X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body>Event: <a href="ht
+ tps://leekduck.com/events/pokemonspotlighthour2026-12-24/">Delibird Spotli
+ ght Hour</a></body></html>
+CATEGORIES:Pokémon Spotlight Hour
+URL;VALUE=URI:https://leekduck.com/events/pokemonspotlighthour2026-12-24/
+CONTACT:PogoCalendar.com c/o LeekDuck
+IMAGE:https://cdn.leekduck.com/assets/img/events/pokemonspotlighthour.jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Pokémon Spotlight Hour — Delibird Spotl
+ ight Hour
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/p
+ okemonspotlighthour.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-chingling-hatch-day-2026
+SEQUENCE:0
+DTSTAMP:20261219T085512Z
+DTSTART:20261226T110000
+DTEND:20261226T170000
+SUMMARY:Event — Chingling Hatch Day
+DESCRIPTION:Event: Chingling Hatch Day\nhttps://leekduck.com/events/chingl
+ ing-hatch-day-2026/
+X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body>Event: <a href="ht
+ tps://leekduck.com/events/chingling-hatch-day-2026/">Chingling Hatch Day</
+ a></body></html>
+CATEGORIES:Event
+URL;VALUE=URI:https://leekduck.com/events/chingling-hatch-day-2026/
+CONTACT:PogoCalendar.com c/o LeekDuck
+IMAGE:https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-
+ 12-26-chingling-hatch-day-2026/chingling-hatch-day-2026.jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Event — Chingling Hatch Day
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/a
+ rticle-images/2026/2026-12-26-chingling-hatch-day-2026/chingling-hatch-day
+ -2026.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-winter-holiday-2026
+SEQUENCE:0
+DTSTAMP:20261219T085512Z
+DTSTART:20261222T100000
+DTEND:20261228T200000
+SUMMARY:Event — Winter Holiday 2026
+DESCRIPTION:Event: Winter Holiday 2026\nhttps://leekduck.com/events/winter
+ -holiday-2026/
+X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body>Event: <a href="ht
+ tps://leekduck.com/events/winter-holiday-2026/">Winter Holiday 2026</a></b
+ ody></html>
+CATEGORIES:Event
+URL;VALUE=URI:https://leekduck.com/events/winter-holiday-2026/
+CONTACT:PogoCalendar.com c/o LeekDuck
+IMAGE:https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-
+ 12-22-winter-holiday-2026/winter-holiday-2026.jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Event — Winter Holiday 2026
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/a
+ rticle-images/2026/2026-12-22-winter-holiday-2026/winter-holiday-2026.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-holiday-gift-timed-research
+SEQUENCE:0
+DTSTAMP:20261219T085512Z
+DTSTART:20261225T000000
+DTEND:20261228T200000
+SUMMARY:Timed Research — Holiday Gift Timed Research
+DESCRIPTION:Event: Holiday Gift Timed Research\nhttps://leekduck.com/event
+ s/holiday-gift-timed-research/
+X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body>Event: <a href="ht
+ tps://leekduck.com/events/holiday-gift-timed-research/">Holiday Gift Timed
+  Research</a></body></html>
+CATEGORIES:Timed Research
+URL;VALUE=URI:https://leekduck.com/events/holiday-gift-timed-research/
+CONTACT:PogoCalendar.com c/o LeekDuck
+IMAGE:https://cdn.leekduck.com/assets/img/events/winter-timed-research.jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Timed Research — Holiday Gift Timed Rese
+ arch
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/w
+ inter-timed-research.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-max-mondays-2026-12-28
+SEQUENCE:0
+DTSTAMP:20261219T085512Z
+DTSTART:20261228T060000
+DTEND:20261228T210000
+SUMMARY:Max Mondays — Dynamax Magikarp during Max Monday
+DESCRIPTION:Event: Dynamax Magikarp during Max Monday\nhttps://leekduck.co
+ m/events/max-mondays-2026-12-28/
+X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body>Event: <a href="ht
+ tps://leekduck.com/events/max-mondays-2026-12-28/">Dynamax Magikarp during
+  Max Monday</a></body></html>
+CATEGORIES:Max Mondays
+URL;VALUE=URI:https://leekduck.com/events/max-mondays-2026-12-28/
+CONTACT:PogoCalendar.com c/o LeekDuck
+IMAGE:https://cdn.leekduck.com/assets/img/events/max-battles-kanto.jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Max Mondays — Dynamax Magikarp during Ma
+ x Monday
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/m
+ ax-battles-kanto.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-gbl-daydream-destinations_master-league-mega-edition_holi
+ day-cup-great-league-edition
+SEQUENCE:0
+DTSTAMP:20261219T085512Z
+DTSTART:20261222T210000Z
+DTEND:20261229T210000Z
+SUMMARY:GO Battle League — Master League: Mega Edition and Holiday Cup: 
+ Great League Edition | Daydream Destinations
+DESCRIPTION:Event: Master League: Mega Edition and Holiday Cup: Great Leag
+ ue Edition | Daydream Destinations\nhttps://leekduck.com/events/gbl-daydre
+ am-destinations_master-league-mega-edition_holiday-cup-great-league-editio
+ n/
+X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body>Event: <a href="ht
+ tps://leekduck.com/events/gbl-daydream-destinations_master-league-mega-edi
+ tion_holiday-cup-great-league-edition/">Master League: Mega Edition and Ho
+ liday Cup: Great League Edition | Daydream Destinations</a></body></html>
+CATEGORIES:GO Battle League
+URL;VALUE=URI:https://leekduck.com/events/gbl-daydream-destinations_master
+ -league-mega-edition_holiday-cup-great-league-edition/
+CONTACT:PogoCalendar.com c/o LeekDuck
+IMAGE:https://cdn.leekduck.com/assets/img/events/gobattleleague-master-key
+ .jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:GO Battle League — Master League: Mega E
+ dition and Holiday Cup: Great League Edition | Daydream Destinations
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/g
+ obattleleague-master-key.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-lugia-in-5-star-raid-battles-december-2026
+SEQUENCE:0
+DTSTAMP:20261219T085512Z
+DTSTART:20261223T060000
+DTEND:20261229T220000
+SUMMARY:Raid Battles — Lugia in 5-star Raid Battles
+DESCRIPTION:Event: Lugia in 5-star Raid Battles\nhttps://leekduck.com/even
+ ts/lugia-in-5-star-raid-battles-december-2026/
+X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body>Event: <a href="ht
+ tps://leekduck.com/events/lugia-in-5-star-raid-battles-december-2026/">Lug
+ ia in 5-star Raid Battles</a></body></html>
+CATEGORIES:Raid Battles
+URL;VALUE=URI:https://leekduck.com/events/lugia-in-5-star-raid-battles-dec
+ ember-2026/
+CONTACT:PogoCalendar.com c/o LeekDuck
+IMAGE:https://cdn.leekduck.com/assets/img/events/lugia-raids.jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Raid Battles — Lugia in 5-star Raid Batt
+ les
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/l
+ ugia-raids.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-mega-glalie-in-mega-raids-december-2026
+SEQUENCE:0
+DTSTAMP:20261219T085512Z
+DTSTART:20261223T060000
+DTEND:20261229T220000
+SUMMARY:Raid Battles — Mega Glalie in Mega Raids
+DESCRIPTION:Event: Mega Glalie in Mega Raids\nhttps://leekduck.com/events/
+ mega-glalie-in-mega-raids-december-2026/
+X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body>Event: <a href="ht
+ tps://leekduck.com/events/mega-glalie-in-mega-raids-december-2026/">Mega G
+ lalie in Mega Raids</a></body></html>
+CATEGORIES:Raid Battles
+URL;VALUE=URI:https://leekduck.com/events/mega-glalie-in-mega-raids-decemb
+ er-2026/
+CONTACT:PogoCalendar.com c/o LeekDuck
+IMAGE:https://cdn.leekduck.com/assets/img/events/mega-default.jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Raid Battles — Mega Glalie in Mega Raids
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/m
+ ega-default.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-raidhour20261230
+SEQUENCE:0
+DTSTAMP:20261219T085512Z
+DTSTART:20261230T180000
+DTEND:20261230T190000
+SUMMARY:Raid Hour — Tornadus (Therian Forme)\, Thundurus (Therian Forme)
+ \, and Landorus (Therian Forme) Raid Hour
+DESCRIPTION:Event: Tornadus (Therian Forme)\, Thundurus (Therian Forme)\, 
+ and Landorus (Therian Forme) Raid Hour\nhttps://leekduck.com/events/raidho
+ ur20261230/
+X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body>Event: <a href="ht
+ tps://leekduck.com/events/raidhour20261230/">Tornadus (Therian Forme)\, Th
+ undurus (Therian Forme)\, and Landorus (Therian Forme) Raid Hour</a></body
+ ></html>
+CATEGORIES:Raid Hour
+URL;VALUE=URI:https://leekduck.com/events/raidhour20261230/
+CONTACT:PogoCalendar.com c/o LeekDuck
+IMAGE:https://cdn.leekduck.com/assets/img/events/raidhour.jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Raid Hour — Tornadus (Therian Forme)\, T
+ hundurus (Therian Forme)\, and Landorus (Therian Forme) Raid Hour
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/r
+ aidhour.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-pokemonspotlighthour2026-12-31
+SEQUENCE:0
+DTSTAMP:20261219T085512Z
+DTSTART:20261231T180000
+DTEND:20261231T190000
+SUMMARY:Pokémon Spotlight Hour — Plusle and Minun Spotlight Hour
+DESCRIPTION:Event: Plusle and Minun Spotlight Hour\nhttps://leekduck.com/e
+ vents/pokemonspotlighthour2026-12-31/
+X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body>Event: <a href="ht
+ tps://leekduck.com/events/pokemonspotlighthour2026-12-31/">Plusle and Minu
+ n Spotlight Hour</a></body></html>
+CATEGORIES:Pokémon Spotlight Hour
+URL;VALUE=URI:https://leekduck.com/events/pokemonspotlighthour2026-12-31/
+CONTACT:PogoCalendar.com c/o LeekDuck
+IMAGE:https://cdn.leekduck.com/assets/img/events/pokemonspotlighthour.jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Pokémon Spotlight Hour — Plusle and Min
+ un Spotlight Hour
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/p
+ okemonspotlighthour.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-duolingo-timed-research-2026
+SEQUENCE:0
+DTSTAMP:20261219T085512Z
+DTSTART:20261117T010000Z
+DTEND:20261231T235900Z
+SUMMARY:Timed Research — Pokémon GO and Duolingo Timed Research
+DESCRIPTION:Event: Pokémon GO and Duolingo Timed Research\nhttps://leekdu
+ ck.com/events/duolingo-timed-research-2026/
+X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body>Event: <a href="ht
+ tps://leekduck.com/events/duolingo-timed-research-2026/">Pokémon GO and D
+ uolingo Timed Research</a></body></html>
+CATEGORIES:Timed Research
+URL;VALUE=URI:https://leekduck.com/events/duolingo-timed-research-2026/
+CONTACT:PogoCalendar.com c/o LeekDuck
+IMAGE:https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-
+ 11-17-duolingo-timed-research-2026/duolingo-timed-research-2026.jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Timed Research — Pokémon GO and Duoling
+ o Timed Research
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/a
+ rticle-images/2026/2026-11-17-duolingo-timed-research-2026/duolingo-timed-
+ research-2026.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-january-communitydayclassic2027
+SEQUENCE:0
+DTSTAMP:20261219T085512Z
+DTSTART:20270102T140000
+DTEND:20270102T170000
+SUMMARY:Community Day — Treecko Community Day Classic
+DESCRIPTION:Event: Treecko Community Day Classic\nhttps://leekduck.com/eve
+ nts/january-communitydayclassic2027/
+X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body>Event: <a href="ht
+ tps://leekduck.com/events/january-communitydayclassic2027/">Treecko Commun
+ ity Day Classic</a></body></html>
+CATEGORIES:Community Day
+URL;VALUE=URI:https://leekduck.com/events/january-communitydayclassic2027/
+CONTACT:PogoCalendar.com c/o LeekDuck
+IMAGE:https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-
+ 01-02-january-communitydayclassic2027/treecko-community-day-classic.jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Community Day — Treecko Community Day Cl
+ assic
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/a
+ rticle-images/2027/2027-01-02-january-communitydayclassic2027/treecko-comm
+ unity-day-classic.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-earn-xp-every-day
+SEQUENCE:0
+DTSTAMP:20261219T085512Z
+DTSTART:20261215T100000
+DTEND:20270103T100000
+SUMMARY:Timed Research — Earn XP Every Day
+DESCRIPTION:Event: Earn XP Every Day\nhttps://leekduck.com/events/earn-xp-
+ every-day/
+X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body>Event: <a href="ht
+ tps://leekduck.com/events/earn-xp-every-day/">Earn XP Every Day</a></body>
+ </html>
+CATEGORIES:Timed Research
+URL;VALUE=URI:https://leekduck.com/events/earn-xp-every-day/
+CONTACT:PogoCalendar.com c/o LeekDuck
+IMAGE:https://cdn.leekduck.com/assets/img/events/winter-timed-research.jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Timed Research — Earn XP Every Day
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/w
+ inter-timed-research.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-new-years-2027
+SEQUENCE:0
+DTSTAMP:20261219T085512Z
+DTSTART:20261229T100000
+DTEND:20270104T200000
+SUMMARY:Event — New Year's 2027
+DESCRIPTION:Event: New Year's 2027\nhttps://leekduck.com/events/new-years-
+ 2027/
+X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body>Event: <a href="ht
+ tps://leekduck.com/events/new-years-2027/">New Year's 2027</a></body></htm
+ l>
+CATEGORIES:Event
+URL;VALUE=URI:https://leekduck.com/events/new-years-2027/
+CONTACT:PogoCalendar.com c/o LeekDuck
+IMAGE:https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-
+ 12-29-new-years-2027/new-years-2027.jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Event — New Year's 2027
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/a
+ rticle-images/2026/2026-12-29-new-years-2027/new-years-2027.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-max-mondays-2027-01-04
+SEQUENCE:0
+DTSTAMP:20261219T085512Z
+DTSTART:20270104T060000
+DTEND:20270104T210000
+SUMMARY:Max Mondays — Dynamax Roggenrola during Max Monday
+DESCRIPTION:Event: Dynamax Roggenrola during Max Monday\nhttps://leekduck.
+ com/events/max-mondays-2027-01-04/
+X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body>Event: <a href="ht
+ tps://leekduck.com/events/max-mondays-2027-01-04/">Dynamax Roggenrola duri
+ ng Max Monday</a></body></html>
+CATEGORIES:Max Mondays
+URL;VALUE=URI:https://leekduck.com/events/max-mondays-2027-01-04/
+CONTACT:PogoCalendar.com c/o LeekDuck
+IMAGE:https://cdn.leekduck.com/assets/img/events/max-battles-kanto.jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Max Mondays — Dynamax Roggenrola during 
+ Max Monday
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/m
+ ax-battles-kanto.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-go-pass-december-2026
+SEQUENCE:0
+DTSTAMP:20261219T085512Z
+DTSTART:20261201T100000
+DTEND:20270105T100000
+SUMMARY:GO Pass — GO Pass: December
+DESCRIPTION:Event: GO Pass: December\nhttps://leekduck.com/events/go-pass-
+ december-2026/
+X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body>Event: <a href="ht
+ tps://leekduck.com/events/go-pass-december-2026/">GO Pass: December</a></b
+ ody></html>
+CATEGORIES:GO Pass
+URL;VALUE=URI:https://leekduck.com/events/go-pass-december-2026/
+CONTACT:PogoCalendar.com c/o LeekDuck
+IMAGE:https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-
+ 12-01-go-pass-december-2026/go-pass-december-2026.jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:GO Pass — GO Pass: December
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/a
+ rticle-images/2026/2026-12-01-go-pass-december-2026/go-pass-december-2026.
+ jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-gbl-daydream-destinations_great-league-mega-edition_ultra
+ -league-mega-edition_master-league-mega-edition-split-2
+SEQUENCE:0
+DTSTAMP:20261219T085512Z
+DTSTART:20261229T210000Z
+DTEND:20270105T210000Z
+SUMMARY:GO Battle League — Great League: Mega Edition\, Ultra League: Me
+ ga Edition\, and Master League: Mega Edition | Daydream Destinations
+DESCRIPTION:Event: Great League: Mega Edition\, Ultra League: Mega Edition
+ \, and Master League: Mega Edition | Daydream Destinations\nhttps://leekdu
+ ck.com/events/gbl-daydream-destinations_great-league-mega-edition_ultra-le
+ ague-mega-edition_master-league-mega-edition-split-2/
+X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body>Event: <a href="ht
+ tps://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edit
+ ion_ultra-league-mega-edition_master-league-mega-edition-split-2/">Great L
+ eague: Mega Edition\, Ultra League: Mega Edition\, and Master League: Mega
+  Edition | Daydream Destinations</a></body></html>
+CATEGORIES:GO Battle League
+URL;VALUE=URI:https://leekduck.com/events/gbl-daydream-destinations_great-
+ league-mega-edition_ultra-league-mega-edition_master-league-mega-edition-s
+ plit-2/
+CONTACT:PogoCalendar.com c/o LeekDuck
+IMAGE:https://cdn.leekduck.com/assets/img/events/gobattle-greatleague-key.
+ jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:GO Battle League — Great League: Mega Ed
+ ition\, Ultra League: Mega Edition\, and Master League: Mega Edition | Day
+ dream Destinations
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/g
+ obattle-greatleague-key.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-shadow-dialga-in-shadow-raids-december-2026
+SEQUENCE:0
+DTSTAMP:20261219T085512Z
+DTSTART:20261202T060000
+DTEND:20270105T220000
+SUMMARY:Raid Battles — Shadow Dialga in Shadow Raids
+DESCRIPTION:Event: Shadow Dialga in Shadow Raids\nhttps://leekduck.com/eve
+ nts/shadow-dialga-in-shadow-raids-december-2026/
+X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body>Event: <a href="ht
+ tps://leekduck.com/events/shadow-dialga-in-shadow-raids-december-2026/">Sh
+ adow Dialga in Shadow Raids</a></body></html>
+CATEGORIES:Raid Battles
+URL;VALUE=URI:https://leekduck.com/events/shadow-dialga-in-shadow-raids-de
+ cember-2026/
+CONTACT:PogoCalendar.com c/o LeekDuck
+IMAGE:https://cdn.leekduck.com/assets/img/events/dialgaraids.jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Raid Battles — Shadow Dialga in Shadow R
+ aids
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/d
+ ialgaraids.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-mega-falinks-in-mega-raids-december-2026
+SEQUENCE:0
+DTSTAMP:20261219T085512Z
+DTSTART:20261230T060000
+DTEND:20270105T220000
+SUMMARY:Raid Battles — Mega Falinks in Mega Raids
+DESCRIPTION:Event: Mega Falinks in Mega Raids\nhttps://leekduck.com/events
+ /mega-falinks-in-mega-raids-december-2026/
+X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body>Event: <a href="ht
+ tps://leekduck.com/events/mega-falinks-in-mega-raids-december-2026/">Mega 
+ Falinks in Mega Raids</a></body></html>
+CATEGORIES:Raid Battles
+URL;VALUE=URI:https://leekduck.com/events/mega-falinks-in-mega-raids-decem
+ ber-2026/
+CONTACT:PogoCalendar.com c/o LeekDuck
+IMAGE:https://cdn.leekduck.com/assets/img/events/mega-default.jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Raid Battles — Mega Falinks in Mega Raid
+ s
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/m
+ ega-default.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-tornadus-thundurus-landorus-therian-formes-in-5-star-raid
+ -battles-december-2026
+SEQUENCE:0
+DTSTAMP:20261219T085512Z
+DTSTART:20261230T060000
+DTEND:20270105T220000
+SUMMARY:Raid Battles — Tornadus\, Thundurus\, and Landorus (Therian Form
+ es) in 5-star Raid Battles
+DESCRIPTION:Event: Tornadus\, Thundurus\, and Landorus (Therian Formes) in
+  5-star Raid Battles\nhttps://leekduck.com/events/tornadus-thundurus-lando
+ rus-therian-formes-in-5-star-raid-battles-december-2026/
+X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body>Event: <a href="ht
+ tps://leekduck.com/events/tornadus-thundurus-landorus-therian-formes-in-5-
+ star-raid-battles-december-2026/">Tornadus\, Thundurus\, and Landorus (The
+ rian Formes) in 5-star Raid Battles</a></body></html>
+CATEGORIES:Raid Battles
+URL;VALUE=URI:https://leekduck.com/events/tornadus-thundurus-landorus-ther
+ ian-formes-in-5-star-raid-battles-december-2026/
+CONTACT:PogoCalendar.com c/o LeekDuck
+IMAGE:https://cdn.leekduck.com/assets/img/events/tornadus-thundurus-landor
+ us-go-tour.jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Raid Battles — Tornadus\, Thundurus\, an
+ d Landorus (Therian Formes) in 5-star Raid Battles
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/t
+ ornadus-thundurus-landorus-go-tour.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-raidhour20270106
+SEQUENCE:0
+DTSTAMP:20261219T085512Z
+DTSTART:20270106T180000
+DTEND:20270106T190000
+SUMMARY:Raid Hour — Mega Latios Raid Hour
+DESCRIPTION:Event: Mega Latios Raid Hour\nhttps://leekduck.com/events/raid
+ hour20270106/
+X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body>Event: <a href="ht
+ tps://leekduck.com/events/raidhour20270106/">Mega Latios Raid Hour</a></bo
+ dy></html>
+CATEGORIES:Raid Hour
+URL;VALUE=URI:https://leekduck.com/events/raidhour20270106/
+CONTACT:PogoCalendar.com c/o LeekDuck
+IMAGE:https://cdn.leekduck.com/assets/img/events/raidhour.jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Raid Hour — Mega Latios Raid Hour
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/r
+ aidhour.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-pokemonspotlighthour2027-01-07
+SEQUENCE:0
+DTSTAMP:20261219T085512Z
+DTSTART:20270107T180000
+DTEND:20270107T190000
+SUMMARY:Pokémon Spotlight Hour — Machop Spotlight Hour
+DESCRIPTION:Event: Machop Spotlight Hour\nhttps://leekduck.com/events/poke
+ monspotlighthour2027-01-07/
+X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body>Event: <a href="ht
+ tps://leekduck.com/events/pokemonspotlighthour2027-01-07/">Machop Spotligh
+ t Hour</a></body></html>
+CATEGORIES:Pokémon Spotlight Hour
+URL;VALUE=URI:https://leekduck.com/events/pokemonspotlighthour2027-01-07/
+CONTACT:PogoCalendar.com c/o LeekDuck
+IMAGE:https://cdn.leekduck.com/assets/img/events/pokemonspotlighthour.jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Pokémon Spotlight Hour — Machop Spotlig
+ ht Hour
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/p
+ okemonspotlighthour.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-froslass-super-mega-raid-day-2027
+SEQUENCE:0
+DTSTAMP:20261219T085512Z
+DTSTART:20270109T140000
+DTEND:20270109T170000
+SUMMARY:Raid Day — Froslass Super Mega Raid Day
+DESCRIPTION:Event: Froslass Super Mega Raid Day\nhttps://leekduck.com/even
+ ts/froslass-super-mega-raid-day-2027/
+X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body>Event: <a href="ht
+ tps://leekduck.com/events/froslass-super-mega-raid-day-2027/">Froslass Sup
+ er Mega Raid Day</a></body></html>
+CATEGORIES:Raid Day
+URL;VALUE=URI:https://leekduck.com/events/froslass-super-mega-raid-day-202
+ 7/
+CONTACT:PogoCalendar.com c/o LeekDuck
+IMAGE:https://cdn.leekduck.com/assets/img/events/froslass-super-mega-raid-
+ day-2027.jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Raid Day — Froslass Super Mega Raid Day
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/f
+ roslass-super-mega-raid-day-2027.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-winter-marathon-warming-up-2027
+SEQUENCE:0
+DTSTAMP:20261219T085512Z
+DTSTART:20270105T100000
+DTEND:20270111T200000
+SUMMARY:Event — Winter Marathon: Warming Up
+DESCRIPTION:Event: Winter Marathon: Warming Up\nhttps://leekduck.com/event
+ s/winter-marathon-warming-up-2027/
+X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body>Event: <a href="ht
+ tps://leekduck.com/events/winter-marathon-warming-up-2027/">Winter Maratho
+ n: Warming Up</a></body></html>
+CATEGORIES:Event
+URL;VALUE=URI:https://leekduck.com/events/winter-marathon-warming-up-2027/
+CONTACT:PogoCalendar.com c/o LeekDuck
+IMAGE:https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-
+ 01-05-winter-marathon-warming-up-2027/winter-marathon-warming-up-2027.jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Event — Winter Marathon: Warming Up
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/a
+ rticle-images/2027/2027-01-05-winter-marathon-warming-up-2027/winter-marat
+ hon-warming-up-2027.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-max-mondays-2027-01-11
+SEQUENCE:0
+DTSTAMP:20261219T085512Z
+DTSTART:20270111T060000
+DTEND:20270111T210000
+SUMMARY:Max Mondays — Dynamax Slowpoke during Max Monday
+DESCRIPTION:Event: Dynamax Slowpoke during Max Monday\nhttps://leekduck.co
+ m/events/max-mondays-2027-01-11/
+X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body>Event: <a href="ht
+ tps://leekduck.com/events/max-mondays-2027-01-11/">Dynamax Slowpoke during
+  Max Monday</a></body></html>
+CATEGORIES:Max Mondays
+URL;VALUE=URI:https://leekduck.com/events/max-mondays-2027-01-11/
+CONTACT:PogoCalendar.com c/o LeekDuck
+IMAGE:https://cdn.leekduck.com/assets/img/events/max-battles-kanto.jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Max Mondays — Dynamax Slowpoke during Ma
+ x Monday
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/m
+ ax-battles-kanto.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-gbl-daydream-destinations_great-league-mega-edition_fight
+ ing-cup-great-league-edition
+SEQUENCE:0
+DTSTAMP:20261219T085512Z
+DTSTART:20270105T210000Z
+DTEND:20270112T210000Z
+SUMMARY:GO Battle League — Great League: Mega Edition and Fighting Cup: 
+ Great League Edition | Daydream Destinations
+DESCRIPTION:Event: Great League: Mega Edition and Fighting Cup: Great Leag
+ ue Edition | Daydream Destinations\nhttps://leekduck.com/events/gbl-daydre
+ am-destinations_great-league-mega-edition_fighting-cup-great-league-editio
+ n/
+X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body>Event: <a href="ht
+ tps://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edit
+ ion_fighting-cup-great-league-edition/">Great League: Mega Edition and Fig
+ hting Cup: Great League Edition | Daydream Destinations</a></body></html>
+CATEGORIES:GO Battle League
+URL;VALUE=URI:https://leekduck.com/events/gbl-daydream-destinations_great-
+ league-mega-edition_fighting-cup-great-league-edition/
+CONTACT:PogoCalendar.com c/o LeekDuck
+IMAGE:https://cdn.leekduck.com/assets/img/events/gobattle-greatleague-key.
+ jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:GO Battle League — Great League: Mega Ed
+ ition and Fighting Cup: Great League Edition | Daydream Destinations
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/g
+ obattle-greatleague-key.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-mega-latios-in-mega-raids-january-2027
+SEQUENCE:0
+DTSTAMP:20261219T085512Z
+DTSTART:20270106T060000
+DTEND:20270112T220000
+SUMMARY:Raid Battles — Mega Latios in Mega Raids
+DESCRIPTION:Event: Mega Latios in Mega Raids\nhttps://leekduck.com/events/
+ mega-latios-in-mega-raids-january-2027/
+X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body>Event: <a href="ht
+ tps://leekduck.com/events/mega-latios-in-mega-raids-january-2027/">Mega La
+ tios in Mega Raids</a></body></html>
+CATEGORIES:Raid Battles
+URL;VALUE=URI:https://leekduck.com/events/mega-latios-in-mega-raids-januar
+ y-2027/
+CONTACT:PogoCalendar.com c/o LeekDuck
+IMAGE:https://cdn.leekduck.com/assets/img/events/mega-latios-mega-latias.j
+ pg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Raid Battles — Mega Latios in Mega Raids
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/m
+ ega-latios-mega-latias.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-raidhour20270113
+SEQUENCE:0
+DTSTAMP:20261219T085512Z
+DTSTART:20270113T180000
+DTEND:20270113T190000
+SUMMARY:Raid Hour — Mega Latias Raid Hour
+DESCRIPTION:Event: Mega Latias Raid Hour\nhttps://leekduck.com/events/raid
+ hour20270113/
+X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body>Event: <a href="ht
+ tps://leekduck.com/events/raidhour20270113/">Mega Latias Raid Hour</a></bo
+ dy></html>
+CATEGORIES:Raid Hour
+URL;VALUE=URI:https://leekduck.com/events/raidhour20270113/
+CONTACT:PogoCalendar.com c/o LeekDuck
+IMAGE:https://cdn.leekduck.com/assets/img/events/raidhour.jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Raid Hour — Mega Latias Raid Hour
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/r
+ aidhour.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-pokemonspotlighthour2027-01-14
+SEQUENCE:0
+DTSTAMP:20261219T085512Z
+DTSTART:20270114T180000
+DTEND:20270114T190000
+SUMMARY:Pokémon Spotlight Hour — Shroomish Spotlight Hour
+DESCRIPTION:Event: Shroomish Spotlight Hour\nhttps://leekduck.com/events/p
+ okemonspotlighthour2027-01-14/
+X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body>Event: <a href="ht
+ tps://leekduck.com/events/pokemonspotlighthour2027-01-14/">Shroomish Spotl
+ ight Hour</a></body></html>
+CATEGORIES:Pokémon Spotlight Hour
+URL;VALUE=URI:https://leekduck.com/events/pokemonspotlighthour2027-01-14/
+CONTACT:PogoCalendar.com c/o LeekDuck
+IMAGE:https://cdn.leekduck.com/assets/img/events/pokemonspotlighthour.jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Pokémon Spotlight Hour — Shroomish Spot
+ light Hour
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/p
+ okemonspotlighthour.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-pokemon-x-adidas-2026
+SEQUENCE:0
+DTSTAMP:20261219T085512Z
+DTSTART:20260925T100000
+DTEND:20270115T200000
+SUMMARY:Research — adidas × Pokémon Timed Research
+DESCRIPTION:Event: adidas × Pokémon Timed Research\nhttps://leekduck.com
+ /events/pokemon-x-adidas-2026/
+X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body>Event: <a href="ht
+ tps://leekduck.com/events/pokemon-x-adidas-2026/">adidas × Pokémon Timed
+  Research</a></body></html>
+CATEGORIES:Research
+URL;VALUE=URI:https://leekduck.com/events/pokemon-x-adidas-2026/
+CONTACT:PogoCalendar.com c/o LeekDuck
+IMAGE:https://cdn.leekduck.com/assets/img/events/pokemon-x-adidas-2026.jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Research — adidas × Pokémon Timed Rese
+ arch
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/p
+ okemon-x-adidas-2026.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-january-communityday2027
+SEQUENCE:0
+DTSTAMP:20261219T085512Z
+DTSTART:20270116T140000
+DTEND:20270116T170000
+SUMMARY:Community Day — Charcadet Community Day
+DESCRIPTION:Event: Charcadet Community Day\nhttps://leekduck.com/events/ja
+ nuary-communityday2027/
+X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body>Event: <a href="ht
+ tps://leekduck.com/events/january-communityday2027/">Charcadet Community D
+ ay</a></body></html>
+CATEGORIES:Community Day
+URL;VALUE=URI:https://leekduck.com/events/january-communityday2027/
+CONTACT:PogoCalendar.com c/o LeekDuck
+IMAGE:https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-
+ 01-16-january-communityday2027/charcadet-community-day.jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Community Day — Charcadet Community Day
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/a
+ rticle-images/2027/2027-01-16-january-communityday2027/charcadet-community
+ -day.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-gigantamax-inteleon-max-battle-day-makeup
+SEQUENCE:0
+DTSTAMP:20261219T085512Z
+DTSTART:20270117T140000
+DTEND:20270117T170000
+SUMMARY:Max Battles — [Makeup] Gigantamax Inteleon Max Battle Day
+DESCRIPTION:Event: [Makeup] Gigantamax Inteleon Max Battle Day\nhttps://le
+ ekduck.com/events/gigantamax-inteleon-max-battle-day-makeup/
+X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body>Event: <a href="ht
+ tps://leekduck.com/events/gigantamax-inteleon-max-battle-day-makeup/">[Mak
+ eup] Gigantamax Inteleon Max Battle Day</a></body></html>
+CATEGORIES:Max Battles
+URL;VALUE=URI:https://leekduck.com/events/gigantamax-inteleon-max-battle-d
+ ay-makeup/
+CONTACT:PogoCalendar.com c/o LeekDuck
+IMAGE:https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-
+ 01-17-gigantamax-inteleon-max-battle-day-makeup/gigantamax-inteleon-max-ba
+ ttle-day-makeup.jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Max Battles — [Makeup] Gigantamax Intele
+ on Max Battle Day
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/a
+ rticle-images/2027/2027-01-17-gigantamax-inteleon-max-battle-day-makeup/gi
+ gantamax-inteleon-max-battle-day-makeup.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-choose-your-path-daydream-destinations-2027-01-12
+SEQUENCE:0
+DTSTAMP:20261219T085512Z
+DTSTART:20270112T100000
+DTEND:20270118T200000
+SUMMARY:Choose Your Path — Choose Your Path: Daydream Destinations (Janu
+ ary 12\, 2027)
+DESCRIPTION:Event: Choose Your Path: Daydream Destinations (January 12\, 2
+ 027)\nhttps://leekduck.com/events/choose-your-path-daydream-destinations-2
+ 027-01-12/
+X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body>Event: <a href="ht
+ tps://leekduck.com/events/choose-your-path-daydream-destinations-2027-01-1
+ 2/">Choose Your Path: Daydream Destinations (January 12\, 2027)</a></body>
+ </html>
+CATEGORIES:Choose Your Path
+URL;VALUE=URI:https://leekduck.com/events/choose-your-path-daydream-destin
+ ations-2027-01-12/
+CONTACT:PogoCalendar.com c/o LeekDuck
+IMAGE:https://cdn.leekduck.com/assets/img/events/choose-your-path-daydream
+ -destinations-2026.jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Choose Your Path — Choose Your Path: Day
+ dream Destinations (January 12\, 2027)
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/c
+ hoose-your-path-daydream-destinations-2026.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-max-mondays-2027-01-18
+SEQUENCE:0
+DTSTAMP:20261219T085512Z
+DTSTART:20270118T060000
+DTEND:20270118T210000
+SUMMARY:Max Mondays — Dynamax Mareanie during Max Monday
+DESCRIPTION:Event: Dynamax Mareanie during Max Monday\nhttps://leekduck.co
+ m/events/max-mondays-2027-01-18/
+X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body>Event: <a href="ht
+ tps://leekduck.com/events/max-mondays-2027-01-18/">Dynamax Mareanie during
+  Max Monday</a></body></html>
+CATEGORIES:Max Mondays
+URL;VALUE=URI:https://leekduck.com/events/max-mondays-2027-01-18/
+CONTACT:PogoCalendar.com c/o LeekDuck
+IMAGE:https://cdn.leekduck.com/assets/img/events/max-battles-kanto.jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Max Mondays — Dynamax Mareanie during Ma
+ x Monday
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/m
+ ax-battles-kanto.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-gbl-daydream-destinations_ultra-league-mega-edition_jungl
+ e-cup-great-league-edition
+SEQUENCE:0
+DTSTAMP:20261219T085512Z
+DTSTART:20270112T210000Z
+DTEND:20270119T210000Z
+SUMMARY:GO Battle League — Ultra League: Mega Edition and Jungle Cup: Gr
+ eat League Edition | Daydream Destinations
+DESCRIPTION:Event: Ultra League: Mega Edition and Jungle Cup: Great League
+  Edition | Daydream Destinations\nhttps://leekduck.com/events/gbl-daydream
+ -destinations_ultra-league-mega-edition_jungle-cup-great-league-edition/
+X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body>Event: <a href="ht
+ tps://leekduck.com/events/gbl-daydream-destinations_ultra-league-mega-edit
+ ion_jungle-cup-great-league-edition/">Ultra League: Mega Edition and Jungl
+ e Cup: Great League Edition | Daydream Destinations</a></body></html>
+CATEGORIES:GO Battle League
+URL;VALUE=URI:https://leekduck.com/events/gbl-daydream-destinations_ultra-
+ league-mega-edition_jungle-cup-great-league-edition/
+CONTACT:PogoCalendar.com c/o LeekDuck
+IMAGE:https://cdn.leekduck.com/assets/img/events/go-battle-league-ultra-le
+ ague-machamp-swampert.jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:GO Battle League — Ultra League: Mega Ed
+ ition and Jungle Cup: Great League Edition | Daydream Destinations
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/g
+ o-battle-league-ultra-league-machamp-swampert.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-mega-latias-in-mega-raids-january-2027
+SEQUENCE:0
+DTSTAMP:20261219T085512Z
+DTSTART:20270113T060000
+DTEND:20270119T220000
+SUMMARY:Raid Battles — Mega Latias in Mega Raids
+DESCRIPTION:Event: Mega Latias in Mega Raids\nhttps://leekduck.com/events/
+ mega-latias-in-mega-raids-january-2027/
+X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body>Event: <a href="ht
+ tps://leekduck.com/events/mega-latias-in-mega-raids-january-2027/">Mega La
+ tias in Mega Raids</a></body></html>
+CATEGORIES:Raid Battles
+URL;VALUE=URI:https://leekduck.com/events/mega-latias-in-mega-raids-januar
+ y-2027/
+CONTACT:PogoCalendar.com c/o LeekDuck
+IMAGE:https://cdn.leekduck.com/assets/img/events/mega-latios-mega-latias.j
+ pg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Raid Battles — Mega Latias in Mega Raids
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/m
+ ega-latios-mega-latias.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-raidhour20270120
+SEQUENCE:0
+DTSTAMP:20261219T085512Z
+DTSTART:20270120T180000
+DTEND:20270120T190000
+SUMMARY:Raid Hour — Raikou\, Entei\, and Suicune Raid Hour
+DESCRIPTION:Event: Raikou\, Entei\, and Suicune Raid Hour\nhttps://leekduc
+ k.com/events/raidhour20270120/
+X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body>Event: <a href="ht
+ tps://leekduck.com/events/raidhour20270120/">Raikou\, Entei\, and Suicune 
+ Raid Hour</a></body></html>
+CATEGORIES:Raid Hour
+URL;VALUE=URI:https://leekduck.com/events/raidhour20270120/
+CONTACT:PogoCalendar.com c/o LeekDuck
+IMAGE:https://cdn.leekduck.com/assets/img/events/raidhour.jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Raid Hour — Raikou\, Entei\, and Suicune
+  Raid Hour
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/r
+ aidhour.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-pokemonspotlighthour2027-01-21
+SEQUENCE:0
+DTSTAMP:20261219T085512Z
+DTSTART:20270121T180000
+DTEND:20270121T190000
+SUMMARY:Pokémon Spotlight Hour — Goldeen\, Remoraid\, and Finneon Spotl
+ ight Hour
+DESCRIPTION:Event: Goldeen\, Remoraid\, and Finneon Spotlight Hour\nhttps:
+ //leekduck.com/events/pokemonspotlighthour2027-01-21/
+X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body>Event: <a href="ht
+ tps://leekduck.com/events/pokemonspotlighthour2027-01-21/">Goldeen\, Remor
+ aid\, and Finneon Spotlight Hour</a></body></html>
+CATEGORIES:Pokémon Spotlight Hour
+URL;VALUE=URI:https://leekduck.com/events/pokemonspotlighthour2027-01-21/
+CONTACT:PogoCalendar.com c/o LeekDuck
+IMAGE:https://cdn.leekduck.com/assets/img/events/pokemonspotlighthour.jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Pokémon Spotlight Hour — Goldeen\, Remo
+ raid\, and Finneon Spotlight Hour
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/p
+ okemonspotlighthour.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-max-battle-day-january-2027
+SEQUENCE:0
+DTSTAMP:20261219T085512Z
+DTSTART:20270123T140000
+DTEND:20270123T170000
+SUMMARY:Max Battles — Max Battle Day
+DESCRIPTION:Event: Max Battle Day\nhttps://leekduck.com/events/max-battle-
+ day-january-2027/
+X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body>Event: <a href="ht
+ tps://leekduck.com/events/max-battle-day-january-2027/">Max Battle Day</a>
+ </body></html>
+CATEGORIES:Max Battles
+URL;VALUE=URI:https://leekduck.com/events/max-battle-day-january-2027/
+CONTACT:PogoCalendar.com c/o LeekDuck
+IMAGE:https://cdn.leekduck.com/assets/img/events/events-default-img.jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Max Battles — Max Battle Day
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/e
+ vents-default-img.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-gone-fishing-2027
+SEQUENCE:0
+DTSTAMP:20261219T085512Z
+DTSTART:20270119T100000
+DTEND:20270125T200000
+SUMMARY:Event — Gone Fishing
+DESCRIPTION:Event: Gone Fishing\nhttps://leekduck.com/events/gone-fishing-
+ 2027/
+X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body>Event: <a href="ht
+ tps://leekduck.com/events/gone-fishing-2027/">Gone Fishing</a></body></htm
+ l>
+CATEGORIES:Event
+URL;VALUE=URI:https://leekduck.com/events/gone-fishing-2027/
+CONTACT:PogoCalendar.com c/o LeekDuck
+IMAGE:https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-
+ 01-19-gone-fishing-2027/gone-fishing-2027.jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Event — Gone Fishing
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/a
+ rticle-images/2027/2027-01-19-gone-fishing-2027/gone-fishing-2027.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-max-mondays-2027-01-25
+SEQUENCE:0
+DTSTAMP:20261219T085512Z
+DTSTART:20270125T060000
+DTEND:20270125T210000
+SUMMARY:Max Mondays — Dynamax Trapinch during Max Monday
+DESCRIPTION:Event: Dynamax Trapinch during Max Monday\nhttps://leekduck.co
+ m/events/max-mondays-2027-01-25/
+X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body>Event: <a href="ht
+ tps://leekduck.com/events/max-mondays-2027-01-25/">Dynamax Trapinch during
+  Max Monday</a></body></html>
+CATEGORIES:Max Mondays
+URL;VALUE=URI:https://leekduck.com/events/max-mondays-2027-01-25/
+CONTACT:PogoCalendar.com c/o LeekDuck
+IMAGE:https://cdn.leekduck.com/assets/img/events/max-battles-kanto.jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Max Mondays — Dynamax Trapinch during Ma
+ x Monday
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/m
+ ax-battles-kanto.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-gbl-daydream-destinations_master-league-mega-edition_mast
+ er-league
+SEQUENCE:0
+DTSTAMP:20261219T085512Z
+DTSTART:20270119T210000Z
+DTEND:20270126T210000Z
+SUMMARY:GO Battle League — Master League: Mega Edition and Master League
+  | Daydream Destinations
+DESCRIPTION:Event: Master League: Mega Edition and Master League | Daydrea
+ m Destinations\nhttps://leekduck.com/events/gbl-daydream-destinations_mast
+ er-league-mega-edition_master-league/
+X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body>Event: <a href="ht
+ tps://leekduck.com/events/gbl-daydream-destinations_master-league-mega-edi
+ tion_master-league/">Master League: Mega Edition and Master League | Daydr
+ eam Destinations</a></body></html>
+CATEGORIES:GO Battle League
+URL;VALUE=URI:https://leekduck.com/events/gbl-daydream-destinations_master
+ -league-mega-edition_master-league/
+CONTACT:PogoCalendar.com c/o LeekDuck
+IMAGE:https://cdn.leekduck.com/assets/img/events/gobattleleague-master-key
+ .jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:GO Battle League — Master League: Mega E
+ dition and Master League | Daydream Destinations
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/g
+ obattleleague-master-key.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-mega-mawile-in-mega-raids-january-2027
+SEQUENCE:0
+DTSTAMP:20261219T085512Z
+DTSTART:20270120T060000
+DTEND:20270126T220000
+SUMMARY:Raid Battles — Mega Mawile in Mega Raids
+DESCRIPTION:Event: Mega Mawile in Mega Raids\nhttps://leekduck.com/events/
+ mega-mawile-in-mega-raids-january-2027/
+X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body>Event: <a href="ht
+ tps://leekduck.com/events/mega-mawile-in-mega-raids-january-2027/">Mega Ma
+ wile in Mega Raids</a></body></html>
+CATEGORIES:Raid Battles
+URL;VALUE=URI:https://leekduck.com/events/mega-mawile-in-mega-raids-januar
+ y-2027/
+CONTACT:PogoCalendar.com c/o LeekDuck
+IMAGE:https://cdn.leekduck.com/assets/img/events/mega-default.jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Raid Battles — Mega Mawile in Mega Raids
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/m
+ ega-default.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-raikou-entei-suicune-in-5-star-raid-battles-january-2027
+SEQUENCE:0
+DTSTAMP:20261219T085512Z
+DTSTART:20270120T060000
+DTEND:20270126T220000
+SUMMARY:Raid Battles — Raikou\, Entei\, and Suicune in 5-star Raid Battl
+ es
+DESCRIPTION:Event: Raikou\, Entei\, and Suicune in 5-star Raid Battles\nht
+ tps://leekduck.com/events/raikou-entei-suicune-in-5-star-raid-battles-janu
+ ary-2027/
+X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body>Event: <a href="ht
+ tps://leekduck.com/events/raikou-entei-suicune-in-5-star-raid-battles-janu
+ ary-2027/">Raikou\, Entei\, and Suicune in 5-star Raid Battles</a></body><
+ /html>
+CATEGORIES:Raid Battles
+URL;VALUE=URI:https://leekduck.com/events/raikou-entei-suicune-in-5-star-r
+ aid-battles-january-2027/
+CONTACT:PogoCalendar.com c/o LeekDuck
+IMAGE:https://cdn.leekduck.com/assets/img/events/ultrabonusbeasts.jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Raid Battles — Raikou\, Entei\, and Suic
+ une in 5-star Raid Battles
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/u
+ ltrabonusbeasts.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-raidhour20270127
+SEQUENCE:0
+DTSTAMP:20261219T085512Z
+DTSTART:20270127T180000
+DTEND:20270127T190000
+SUMMARY:Raid Hour — Reshiram Raid Hour
+DESCRIPTION:Event: Reshiram Raid Hour\nhttps://leekduck.com/events/raidhou
+ r20270127/
+X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body>Event: <a href="ht
+ tps://leekduck.com/events/raidhour20270127/">Reshiram Raid Hour</a></body>
+ </html>
+CATEGORIES:Raid Hour
+URL;VALUE=URI:https://leekduck.com/events/raidhour20270127/
+CONTACT:PogoCalendar.com c/o LeekDuck
+IMAGE:https://cdn.leekduck.com/assets/img/events/raidhour.jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Raid Hour — Reshiram Raid Hour
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/r
+ aidhour.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-pokemonspotlighthour2027-01-28
+SEQUENCE:0
+DTSTAMP:20261219T085512Z
+DTSTART:20270128T180000
+DTEND:20270128T190000
+SUMMARY:Pokémon Spotlight Hour — Stunky Spotlight Hour
+DESCRIPTION:Event: Stunky Spotlight Hour\nhttps://leekduck.com/events/poke
+ monspotlighthour2027-01-28/
+X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body>Event: <a href="ht
+ tps://leekduck.com/events/pokemonspotlighthour2027-01-28/">Stunky Spotligh
+ t Hour</a></body></html>
+CATEGORIES:Pokémon Spotlight Hour
+URL;VALUE=URI:https://leekduck.com/events/pokemonspotlighthour2027-01-28/
+CONTACT:PogoCalendar.com c/o LeekDuck
+IMAGE:https://cdn.leekduck.com/assets/img/events/pokemonspotlighthour.jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Pokémon Spotlight Hour — Stunky Spotlig
+ ht Hour
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/p
+ okemonspotlighthour.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-super-mega-raid-day-january-30-2027
+SEQUENCE:0
+DTSTAMP:20261219T085512Z
+DTSTART:20270130T140000
+DTEND:20270130T170000
+SUMMARY:Raid Day — Super Mega Raid Day
+DESCRIPTION:Event: Super Mega Raid Day\nhttps://leekduck.com/events/super-
+ mega-raid-day-january-30-2027/
+X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body>Event: <a href="ht
+ tps://leekduck.com/events/super-mega-raid-day-january-30-2027/">Super Mega
+  Raid Day</a></body></html>
+CATEGORIES:Raid Day
+URL;VALUE=URI:https://leekduck.com/events/super-mega-raid-day-january-30-2
+ 027/
+CONTACT:PogoCalendar.com c/o LeekDuck
+IMAGE:https://cdn.leekduck.com/assets/img/events/events-default-img.jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Raid Day — Super Mega Raid Day
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/e
+ vents-default-img.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-choose-your-path-daydream-destinations-2027-01-26
+SEQUENCE:0
+DTSTAMP:20261219T085512Z
+DTSTART:20270126T100000
+DTEND:20270201T200000
+SUMMARY:Choose Your Path — Choose Your Path: Daydream Destinations (Janu
+ ary 26\, 2027)
+DESCRIPTION:Event: Choose Your Path: Daydream Destinations (January 26\, 2
+ 027)\nhttps://leekduck.com/events/choose-your-path-daydream-destinations-2
+ 027-01-26/
+X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body>Event: <a href="ht
+ tps://leekduck.com/events/choose-your-path-daydream-destinations-2027-01-2
+ 6/">Choose Your Path: Daydream Destinations (January 26\, 2027)</a></body>
+ </html>
+CATEGORIES:Choose Your Path
+URL;VALUE=URI:https://leekduck.com/events/choose-your-path-daydream-destin
+ ations-2027-01-26/
+CONTACT:PogoCalendar.com c/o LeekDuck
+IMAGE:https://cdn.leekduck.com/assets/img/events/choose-your-path-daydream
+ -destinations-2026.jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Choose Your Path — Choose Your Path: Day
+ dream Destinations (January 26\, 2027)
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/c
+ hoose-your-path-daydream-destinations-2026.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-go-pass-january-2027
+SEQUENCE:0
+DTSTAMP:20261219T085512Z
+DTSTART:20270105T100000
+DTEND:20270202T100000
+SUMMARY:GO Pass — GO Pass: January
+DESCRIPTION:Event: GO Pass: January\nhttps://leekduck.com/events/go-pass-j
+ anuary-2027/
+X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body>Event: <a href="ht
+ tps://leekduck.com/events/go-pass-january-2027/">GO Pass: January</a></bod
+ y></html>
+CATEGORIES:GO Pass
+URL;VALUE=URI:https://leekduck.com/events/go-pass-january-2027/
+CONTACT:PogoCalendar.com c/o LeekDuck
+IMAGE:https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-
+ 01-05-go-pass-january-2027/go-pass-january-2027.jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:GO Pass — GO Pass: January
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/a
+ rticle-images/2027/2027-01-05-go-pass-january-2027/go-pass-january-2027.jp
+ g
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-gbl-daydream-destinations_great-league-mega-edition_ultra
+ -league-mega-edition_master-league-mega-edition-split-3
+SEQUENCE:0
+DTSTAMP:20261219T085512Z
+DTSTART:20270126T210000Z
+DTEND:20270202T210000Z
+SUMMARY:GO Battle League — Great League: Mega Edition\, Ultra League: Me
+ ga Edition\, and Master League: Mega Edition | Daydream Destinations
+DESCRIPTION:Event: Great League: Mega Edition\, Ultra League: Mega Edition
+ \, and Master League: Mega Edition | Daydream Destinations\nhttps://leekdu
+ ck.com/events/gbl-daydream-destinations_great-league-mega-edition_ultra-le
+ ague-mega-edition_master-league-mega-edition-split-3/
+X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body>Event: <a href="ht
+ tps://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edit
+ ion_ultra-league-mega-edition_master-league-mega-edition-split-3/">Great L
+ eague: Mega Edition\, Ultra League: Mega Edition\, and Master League: Mega
+  Edition | Daydream Destinations</a></body></html>
+CATEGORIES:GO Battle League
+URL;VALUE=URI:https://leekduck.com/events/gbl-daydream-destinations_great-
+ league-mega-edition_ultra-league-mega-edition_master-league-mega-edition-s
+ plit-3/
+CONTACT:PogoCalendar.com c/o LeekDuck
+IMAGE:https://cdn.leekduck.com/assets/img/events/gobattle-greatleague-key.
+ jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:GO Battle League — Great League: Mega Ed
+ ition\, Ultra League: Mega Edition\, and Master League: Mega Edition | Day
+ dream Destinations
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/g
+ obattle-greatleague-key.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-shadow-palkia-in-shadow-raids-january-2027
+SEQUENCE:0
+DTSTAMP:20261219T085512Z
+DTSTART:20270106T060000
+DTEND:20270202T220000
+SUMMARY:Raid Battles — Shadow Palkia in Shadow Raids
+DESCRIPTION:Event: Shadow Palkia in Shadow Raids\nhttps://leekduck.com/eve
+ nts/shadow-palkia-in-shadow-raids-january-2027/
+X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body>Event: <a href="ht
+ tps://leekduck.com/events/shadow-palkia-in-shadow-raids-january-2027/">Sha
+ dow Palkia in Shadow Raids</a></body></html>
+CATEGORIES:Raid Battles
+URL;VALUE=URI:https://leekduck.com/events/shadow-palkia-in-shadow-raids-ja
+ nuary-2027/
+CONTACT:PogoCalendar.com c/o LeekDuck
+IMAGE:https://cdn.leekduck.com/assets/img/events/palkiaraid.jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Raid Battles — Shadow Palkia in Shadow R
+ aids
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/p
+ alkiaraid.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-mega-steelix-in-mega-raids-january-2027
+SEQUENCE:0
+DTSTAMP:20261219T085512Z
+DTSTART:20270127T060000
+DTEND:20270202T220000
+SUMMARY:Raid Battles — Mega Steelix in Mega Raids
+DESCRIPTION:Event: Mega Steelix in Mega Raids\nhttps://leekduck.com/events
+ /mega-steelix-in-mega-raids-january-2027/
+X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body>Event: <a href="ht
+ tps://leekduck.com/events/mega-steelix-in-mega-raids-january-2027/">Mega S
+ teelix in Mega Raids</a></body></html>
+CATEGORIES:Raid Battles
+URL;VALUE=URI:https://leekduck.com/events/mega-steelix-in-mega-raids-janua
+ ry-2027/
+CONTACT:PogoCalendar.com c/o LeekDuck
+IMAGE:https://cdn.leekduck.com/assets/img/events/mega-default.jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Raid Battles — Mega Steelix in Mega Raid
+ s
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/m
+ ega-default.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-reshiram-in-5-star-raid-battles-january-2027
+SEQUENCE:0
+DTSTAMP:20261219T085512Z
+DTSTART:20270127T060000
+DTEND:20270202T220000
+SUMMARY:Raid Battles — Reshiram in 5-star Raid Battles
+DESCRIPTION:Event: Reshiram in 5-star Raid Battles\nhttps://leekduck.com/e
+ vents/reshiram-in-5-star-raid-battles-january-2027/
+X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body>Event: <a href="ht
+ tps://leekduck.com/events/reshiram-in-5-star-raid-battles-january-2027/">R
+ eshiram in 5-star Raid Battles</a></body></html>
+CATEGORIES:Raid Battles
+URL;VALUE=URI:https://leekduck.com/events/reshiram-in-5-star-raid-battles-
+ january-2027/
+CONTACT:PogoCalendar.com c/o LeekDuck
+IMAGE:https://cdn.leekduck.com/assets/img/events/reshiram.jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Raid Battles — Reshiram in 5-star Raid B
+ attles
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/r
+ eshiram.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-february-communityday2027
+SEQUENCE:0
+DTSTAMP:20261219T085512Z
+DTSTART:20270206T140000
+DTEND:20270206T170000
+SUMMARY:Community Day — February Community Day
+DESCRIPTION:Event: February Community Day\nhttps://leekduck.com/events/feb
+ ruary-communityday2027/
+X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body>Event: <a href="ht
+ tps://leekduck.com/events/february-communityday2027/">February Community D
+ ay</a></body></html>
+CATEGORIES:Community Day
+URL;VALUE=URI:https://leekduck.com/events/february-communityday2027/
+CONTACT:PogoCalendar.com c/o LeekDuck
+IMAGE:https://cdn.leekduck.com/assets/img/events/cd-default.jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Community Day — February Community Day
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/c
+ d-default.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-gbl-daydream-destinations_great-league-mega-edition_maste
+ r-league
+SEQUENCE:0
+DTSTAMP:20261219T085512Z
+DTSTART:20270202T210000Z
+DTEND:20270209T210000Z
+SUMMARY:GO Battle League — Great League: Mega Edition and Master League 
+ | Daydream Destinations
+DESCRIPTION:Event: Great League: Mega Edition and Master League | Daydream
+  Destinations\nhttps://leekduck.com/events/gbl-daydream-destinations_great
+ -league-mega-edition_master-league/
+X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body>Event: <a href="ht
+ tps://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edit
+ ion_master-league/">Great League: Mega Edition and Master League | Daydrea
+ m Destinations</a></body></html>
+CATEGORIES:GO Battle League
+URL;VALUE=URI:https://leekduck.com/events/gbl-daydream-destinations_great-
+ league-mega-edition_master-league/
+CONTACT:PogoCalendar.com c/o LeekDuck
+IMAGE:https://cdn.leekduck.com/assets/img/events/gobattle-greatleague-key.
+ jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:GO Battle League — Great League: Mega Ed
+ ition and Master League | Daydream Destinations
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/g
+ obattle-greatleague-key.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-raid-day-february-2027
+SEQUENCE:0
+DTSTAMP:20261219T085512Z
+DTSTART:20270213T140000
+DTEND:20270213T170000
+SUMMARY:Raid Day — Raid Day
+DESCRIPTION:Event: Raid Day\nhttps://leekduck.com/events/raid-day-february
+ -2027/
+X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body>Event: <a href="ht
+ tps://leekduck.com/events/raid-day-february-2027/">Raid Day</a></body></ht
+ ml>
+CATEGORIES:Raid Day
+URL;VALUE=URI:https://leekduck.com/events/raid-day-february-2027/
+CONTACT:PogoCalendar.com c/o LeekDuck
+IMAGE:https://cdn.leekduck.com/assets/img/events/events-default-img.jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Raid Day — Raid Day
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/e
+ vents-default-img.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-gbl-daydream-destinations_ultra-league-mega-edition_love-
+ cup-great-league-edition_2027-go-euic-cup
+SEQUENCE:0
+DTSTAMP:20261219T085512Z
+DTSTART:20270209T210000Z
+DTEND:20270216T210000Z
+SUMMARY:GO Battle League — Ultra League: Mega Edition\, Love Cup: Great 
+ League Edition\, and 2027 GO EUIC Cup | Daydream Destinations
+DESCRIPTION:Event: Ultra League: Mega Edition\, Love Cup: Great League Edi
+ tion\, and 2027 GO EUIC Cup | Daydream Destinations\nhttps://leekduck.com/
+ events/gbl-daydream-destinations_ultra-league-mega-edition_love-cup-great-
+ league-edition_2027-go-euic-cup/
+X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body>Event: <a href="ht
+ tps://leekduck.com/events/gbl-daydream-destinations_ultra-league-mega-edit
+ ion_love-cup-great-league-edition_2027-go-euic-cup/">Ultra League: Mega Ed
+ ition\, Love Cup: Great League Edition\, and 2027 GO EUIC Cup | Daydream D
+ estinations</a></body></html>
+CATEGORIES:GO Battle League
+URL;VALUE=URI:https://leekduck.com/events/gbl-daydream-destinations_ultra-
+ league-mega-edition_love-cup-great-league-edition_2027-go-euic-cup/
+CONTACT:PogoCalendar.com c/o LeekDuck
+IMAGE:https://cdn.leekduck.com/assets/img/events/go-battle-league-ultra-le
+ ague-machamp-swampert.jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:GO Battle League — Ultra League: Mega Ed
+ ition\, Love Cup: Great League Edition\, and 2027 GO EUIC Cup | Daydream D
+ estinations
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/g
+ o-battle-league-ultra-league-machamp-swampert.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-pokemon-go-tour-alola-kaohsiung-2027
+SEQUENCE:0
+DTSTAMP:20261219T085512Z
+DTSTART:20270219T010000Z
+DTEND:20270221T090000Z
+SUMMARY:Pokémon GO Tour — Pokémon GO Tour: Alola - Kaohsiung 2027
+DESCRIPTION:Event: Pokémon GO Tour: Alola - Kaohsiung 2027\nhttps://leekd
+ uck.com/events/pokemon-go-tour-alola-kaohsiung-2027/
+X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body>Event: <a href="ht
+ tps://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/">Pokémon 
+ GO Tour: Alola - Kaohsiung 2027</a></body></html>
+CATEGORIES:Pokémon GO Tour
+URL;VALUE=URI:https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-
+ 2027/
+CONTACT:PogoCalendar.com c/o LeekDuck
+IMAGE:https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-
+ 02-19-pokemon-go-tour-alola-kaohsiung-2027/pokemon-go-tour-alola-kaohsiung
+ -2027.jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Pokémon GO Tour — Pokémon GO Tour: Alo
+ la - Kaohsiung 2027
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/a
+ rticle-images/2027/2027-02-19-pokemon-go-tour-alola-kaohsiung-2027/pokemon
+ -go-tour-alola-kaohsiung-2027.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-ultra-night-pokemon-go-tour-alola-kaohsiung-2027
+SEQUENCE:0
+DTSTAMP:20261219T085512Z
+DTSTART:20270219T090000Z
+DTEND:20270221T110000Z
+SUMMARY:Pokémon GO Tour — Ultra Night at Pokémon GO Tour: Alola - Kaoh
+ siung 2027
+DESCRIPTION:Event: Ultra Night at Pokémon GO Tour: Alola - Kaohsiung 2027
+ \nhttps://leekduck.com/events/ultra-night-pokemon-go-tour-alola-kaohsiung-
+ 2027/
+X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body>Event: <a href="ht
+ tps://leekduck.com/events/ultra-night-pokemon-go-tour-alola-kaohsiung-2027
+ /">Ultra Night at Pokémon GO Tour: Alola - Kaohsiung 2027</a></body></htm
+ l>
+CATEGORIES:Pokémon GO Tour
+URL;VALUE=URI:https://leekduck.com/events/ultra-night-pokemon-go-tour-alol
+ a-kaohsiung-2027/
+CONTACT:PogoCalendar.com c/o LeekDuck
+IMAGE:https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-
+ 02-19-ultra-night-pokemon-go-tour-alola-kaohsiung-2027/ultra-night-pokemon
+ -go-tour-alola-kaohsiung-2027.jpg?v=1
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Pokémon GO Tour — Ultra Night at Pokém
+ on GO Tour: Alola - Kaohsiung 2027
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/a
+ rticle-images/2027/2027-02-19-ultra-night-pokemon-go-tour-alola-kaohsiung-
+ 2027/ultra-night-pokemon-go-tour-alola-kaohsiung-2027.jpg?v=1
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-pokemon-go-tour-alola-los-angeles-2027
+SEQUENCE:0
+DTSTAMP:20261219T085512Z
+DTSTART:20270219T170000Z
+DTEND:20270222T010000Z
+SUMMARY:Pokémon GO Tour — Pokémon GO Tour: Alola - Los Angeles 2027
+DESCRIPTION:Event: Pokémon GO Tour: Alola - Los Angeles 2027\nhttps://lee
+ kduck.com/events/pokemon-go-tour-alola-los-angeles-2027/
+X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body>Event: <a href="ht
+ tps://leekduck.com/events/pokemon-go-tour-alola-los-angeles-2027/">Pokémo
+ n GO Tour: Alola - Los Angeles 2027</a></body></html>
+CATEGORIES:Pokémon GO Tour
+URL;VALUE=URI:https://leekduck.com/events/pokemon-go-tour-alola-los-angele
+ s-2027/
+CONTACT:PogoCalendar.com c/o LeekDuck
+IMAGE:https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-
+ 02-19-pokemon-go-tour-alola-los-angeles-2027/pokemon-go-tour-alola-los-ang
+ eles-2027.jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Pokémon GO Tour — Pokémon GO Tour: Alo
+ la - Los Angeles 2027
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/a
+ rticle-images/2027/2027-02-19-pokemon-go-tour-alola-los-angeles-2027/pokem
+ on-go-tour-alola-los-angeles-2027.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-choose-your-path-daydream-destinations-2027-02-16
+SEQUENCE:0
+DTSTAMP:20261219T085512Z
+DTSTART:20270216T100000
+DTEND:20270221T200000
+SUMMARY:Choose Your Path — Choose Your Path: Daydream Destinations (Febr
+ uary 16\, 2027)
+DESCRIPTION:Event: Choose Your Path: Daydream Destinations (February 16\, 
+ 2027)\nhttps://leekduck.com/events/choose-your-path-daydream-destinations-
+ 2027-02-16/
+X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body>Event: <a href="ht
+ tps://leekduck.com/events/choose-your-path-daydream-destinations-2027-02-1
+ 6/">Choose Your Path: Daydream Destinations (February 16\, 2027)</a></body
+ ></html>
+CATEGORIES:Choose Your Path
+URL;VALUE=URI:https://leekduck.com/events/choose-your-path-daydream-destin
+ ations-2027-02-16/
+CONTACT:PogoCalendar.com c/o LeekDuck
+IMAGE:https://cdn.leekduck.com/assets/img/events/choose-your-path-daydream
+ -destinations-2026.jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Choose Your Path — Choose Your Path: Day
+ dream Destinations (February 16\, 2027)
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/c
+ hoose-your-path-daydream-destinations-2026.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-ultra-night-pokemon-go-tour-alola-los-angeles-2027
+SEQUENCE:0
+DTSTAMP:20261219T085512Z
+DTSTART:20270220T020000Z
+DTEND:20270222T040000Z
+SUMMARY:Pokémon GO Tour — Ultra Night at Pokémon GO Tour: Alola - Los 
+ Angeles 2027
+DESCRIPTION:Event: Ultra Night at Pokémon GO Tour: Alola - Los Angeles 20
+ 27\nhttps://leekduck.com/events/ultra-night-pokemon-go-tour-alola-los-ange
+ les-2027/
+X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body>Event: <a href="ht
+ tps://leekduck.com/events/ultra-night-pokemon-go-tour-alola-los-angeles-20
+ 27/">Ultra Night at Pokémon GO Tour: Alola - Los Angeles 2027</a></body><
+ /html>
+CATEGORIES:Pokémon GO Tour
+URL;VALUE=URI:https://leekduck.com/events/ultra-night-pokemon-go-tour-alol
+ a-los-angeles-2027/
+CONTACT:PogoCalendar.com c/o LeekDuck
+IMAGE:https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-
+ 02-19-ultra-night-pokemon-go-tour-alola-los-angeles-2027/ultra-night-pokem
+ on-go-tour-alola-los-angeles-2027.jpg?v=1
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Pokémon GO Tour — Ultra Night at Pokém
+ on GO Tour: Alola - Los Angeles 2027
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/a
+ rticle-images/2027/2027-02-19-ultra-night-pokemon-go-tour-alola-los-angele
+ s-2027/ultra-night-pokemon-go-tour-alola-los-angeles-2027.jpg?v=1
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-gbl-daydream-destinations_master-league-mega-edition_mega
+ -catch-cup-great-league-edition_2027-go-euic-cup
+SEQUENCE:0
+DTSTAMP:20261219T085512Z
+DTSTART:20270216T210000Z
+DTEND:20270223T210000Z
+SUMMARY:GO Battle League — Master League: Mega Edition\, Mega Catch Cup:
+  Great League Edition\, and 2027 GO EUIC Cup | Daydream Destinations
+DESCRIPTION:Event: Master League: Mega Edition\, Mega Catch Cup: Great Lea
+ gue Edition\, and 2027 GO EUIC Cup | Daydream Destinations\nhttps://leekdu
+ ck.com/events/gbl-daydream-destinations_master-league-mega-edition_mega-ca
+ tch-cup-great-league-edition_2027-go-euic-cup/
+X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body>Event: <a href="ht
+ tps://leekduck.com/events/gbl-daydream-destinations_master-league-mega-edi
+ tion_mega-catch-cup-great-league-edition_2027-go-euic-cup/">Master League:
+  Mega Edition\, Mega Catch Cup: Great League Edition\, and 2027 GO EUIC Cu
+ p | Daydream Destinations</a></body></html>
+CATEGORIES:GO Battle League
+URL;VALUE=URI:https://leekduck.com/events/gbl-daydream-destinations_master
+ -league-mega-edition_mega-catch-cup-great-league-edition_2027-go-euic-cup/
+CONTACT:PogoCalendar.com c/o LeekDuck
+IMAGE:https://cdn.leekduck.com/assets/img/events/gobattleleague-master-key
+ .jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:GO Battle League — Master League: Mega E
+ dition\, Mega Catch Cup: Great League Edition\, and 2027 GO EUIC Cup | Day
+ dream Destinations
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/g
+ obattleleague-master-key.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-pokemon-go-tour-alola-global-2027
+SEQUENCE:0
+DTSTAMP:20261219T085512Z
+DTSTART:20270227T100000
+DTEND:20270228T180000
+SUMMARY:Pokémon GO Tour — Pokémon GO Tour: Alola - Global 2027
+DESCRIPTION:Event: Pokémon GO Tour: Alola - Global 2027\nhttps://leekduck
+ .com/events/pokemon-go-tour-alola-global-2027/
+X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body>Event: <a href="ht
+ tps://leekduck.com/events/pokemon-go-tour-alola-global-2027/">Pokémon GO 
+ Tour: Alola - Global 2027</a></body></html>
+CATEGORIES:Pokémon GO Tour
+URL;VALUE=URI:https://leekduck.com/events/pokemon-go-tour-alola-global-202
+ 7/
+CONTACT:PogoCalendar.com c/o LeekDuck
+IMAGE:https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-
+ 02-27-pokemon-go-tour-alola-global-2027/pokemon-go-tour-alola-global-2027.
+ jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Pokémon GO Tour — Pokémon GO Tour: Alo
+ la - Global 2027
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/a
+ rticle-images/2027/2027-02-27-pokemon-go-tour-alola-global-2027/pokemon-go
+ -tour-alola-global-2027.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-season-25-daydream-destinations
+SEQUENCE:0
+DTSTAMP:20261219T085512Z
+DTSTART:20261201T100000
+DTEND:20270301T100000
+SUMMARY:Season — Daydream Destinations
+DESCRIPTION:Event: Daydream Destinations\nhttps://leekduck.com/events/seas
+ on-25-daydream-destinations/
+X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body>Event: <a href="ht
+ tps://leekduck.com/events/season-25-daydream-destinations/">Daydream Desti
+ nations</a></body></html>
+CATEGORIES:Season
+URL;VALUE=URI:https://leekduck.com/events/season-25-daydream-destinations/
+CONTACT:PogoCalendar.com c/o LeekDuck
+IMAGE:https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-
+ 12-01-season-25-daydream-destinations/season-25-daydream-destinations.jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Season — Daydream Destinations
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/a
+ rticle-images/2026/2026-12-01-season-25-daydream-destinations/season-25-da
+ ydream-destinations.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-gbl-daydream-destinations_great-league-mega-edition_ultra
+ -league-mega-edition_master-league-mega-edition_mega-catch-cup-great-leagu
+ e-edition
+SEQUENCE:0
+DTSTAMP:20261219T085512Z
+DTSTART:20270223T210000Z
+DTEND:20270302T210000Z
+SUMMARY:GO Battle League — Great League: Mega Edition\, Ultra League: Me
+ ga Edition\, Master League: Mega Edition\, and Mega Catch Cup: Great Leagu
+ e Edition | Daydream Destinations
+DESCRIPTION:Event: Great League: Mega Edition\, Ultra League: Mega Edition
+ \, Master League: Mega Edition\, and Mega Catch Cup: Great League Edition 
+ | Daydream Destinations\nhttps://leekduck.com/events/gbl-daydream-destinat
+ ions_great-league-mega-edition_ultra-league-mega-edition_master-league-meg
+ a-edition_mega-catch-cup-great-league-edition/
+X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body>Event: <a href="ht
+ tps://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edit
+ ion_ultra-league-mega-edition_master-league-mega-edition_mega-catch-cup-gr
+ eat-league-edition/">Great League: Mega Edition\, Ultra League: Mega Editi
+ on\, Master League: Mega Edition\, and Mega Catch Cup: Great League Editio
+ n | Daydream Destinations</a></body></html>
+CATEGORIES:GO Battle League
+URL;VALUE=URI:https://leekduck.com/events/gbl-daydream-destinations_great-
+ league-mega-edition_ultra-league-mega-edition_master-league-mega-edition_m
+ ega-catch-cup-great-league-edition/
+CONTACT:PogoCalendar.com c/o LeekDuck
+IMAGE:https://cdn.leekduck.com/assets/img/events/gobattle-greatleague-key.
+ jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:GO Battle League — Great League: Mega Ed
+ ition\, Ultra League: Mega Edition\, Master League: Mega Edition\, and Meg
+ a Catch Cup: Great League Edition | Daydream Destinations
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/g
+ obattle-greatleague-key.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-minior-showers-eta-aquariids-2027
+SEQUENCE:0
+DTSTAMP:20261219T085512Z
+DTSTART:20270503T170000
+DTEND:20270508T235900
+SUMMARY:Event — Minior Showers: Eta Aquariids 2027
+DESCRIPTION:Event: Minior Showers: Eta Aquariids 2027\nhttps://leekduck.co
+ m/events/minior-showers-eta-aquariids-2027/
+X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body>Event: <a href="ht
+ tps://leekduck.com/events/minior-showers-eta-aquariids-2027/">Minior Showe
+ rs: Eta Aquariids 2027</a></body></html>
+CATEGORIES:Event
+URL;VALUE=URI:https://leekduck.com/events/minior-showers-eta-aquariids-202
+ 7/
+CONTACT:PogoCalendar.com c/o LeekDuck
+IMAGE:https://cdn.leekduck.com/assets/img/events/minior-showers-2026.jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Event — Minior Showers: Eta Aquariids 20
+ 27
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/m
+ inior-showers-2026.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-minior-showers-southern-delta-aquariids-2027
+SEQUENCE:0
+DTSTAMP:20261219T085512Z
+DTSTART:20270728T170000
+DTEND:20270802T235900
+SUMMARY:Event — Minior Showers: Southern Delta Aquariids 2027
+DESCRIPTION:Event: Minior Showers: Southern Delta Aquariids 2027\nhttps://
+ leekduck.com/events/minior-showers-southern-delta-aquariids-2027/
+X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body>Event: <a href="ht
+ tps://leekduck.com/events/minior-showers-southern-delta-aquariids-2027/">M
+ inior Showers: Southern Delta Aquariids 2027</a></body></html>
+CATEGORIES:Event
+URL;VALUE=URI:https://leekduck.com/events/minior-showers-southern-delta-aq
+ uariids-2027/
+CONTACT:PogoCalendar.com c/o LeekDuck
+IMAGE:https://cdn.leekduck.com/assets/img/events/minior-showers-2026.jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Event — Minior Showers: Southern Delta A
+ quariids 2027
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/m
+ inior-showers-2026.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-minior-showers-perseids-2027
+SEQUENCE:0
+DTSTAMP:20261219T085512Z
+DTSTART:20270810T170000
+DTEND:20270815T235900
+SUMMARY:Event — Minior Showers: Perseids 2027
+DESCRIPTION:Event: Minior Showers: Perseids 2027\nhttps://leekduck.com/eve
+ nts/minior-showers-perseids-2027/
+X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body>Event: <a href="ht
+ tps://leekduck.com/events/minior-showers-perseids-2027/">Minior Showers: P
+ erseids 2027</a></body></html>
+CATEGORIES:Event
+URL;VALUE=URI:https://leekduck.com/events/minior-showers-perseids-2027/
+CONTACT:PogoCalendar.com c/o LeekDuck
+IMAGE:https://cdn.leekduck.com/assets/img/events/minior-showers-2026.jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Event — Minior Showers: Perseids 2027
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/m
+ inior-showers-2026.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+X-ORIGIN:https://leekduck.com/events/
+X-GENERATOR:ScrapedDuck
+X-GENERATOR-URL:https://github.com/bigfoott/ScrapedDuck
+END:VCALENDAR

@@ -1,0 +1,153 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ScrapedDuck//Scraped LeekDuck Events//EN
+NAME:Pokémon Go — Raid Hour
+X-WR-CALNAME:Pokémon Go — Raid Hour
+X-WR-CALDESC:All PogoCalendar.com events sourced from LeekDuck.com.
+BEGIN:VEVENT
+UID:scraped-duck-raidhour20261223
+SEQUENCE:0
+DTSTAMP:20261219T085512Z
+DTSTART:20261223T180000
+DTEND:20261223T190000
+SUMMARY:Raid Hour — Lugia Raid Hour
+DESCRIPTION:Event: Lugia Raid Hour\nhttps://leekduck.com/events/raidhour20
+ 261223/
+X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body>Event: <a href="ht
+ tps://leekduck.com/events/raidhour20261223/">Lugia Raid Hour</a></body></h
+ tml>
+CATEGORIES:Raid Hour
+URL;VALUE=URI:https://leekduck.com/events/raidhour20261223/
+CONTACT:PogoCalendar.com c/o LeekDuck
+IMAGE:https://cdn.leekduck.com/assets/img/events/raidhour.jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Raid Hour — Lugia Raid Hour
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/r
+ aidhour.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-raidhour20261230
+SEQUENCE:0
+DTSTAMP:20261219T085512Z
+DTSTART:20261230T180000
+DTEND:20261230T190000
+SUMMARY:Raid Hour — Tornadus (Therian Forme)\, Thundurus (Therian Forme)
+ \, and Landorus (Therian Forme) Raid Hour
+DESCRIPTION:Event: Tornadus (Therian Forme)\, Thundurus (Therian Forme)\, 
+ and Landorus (Therian Forme) Raid Hour\nhttps://leekduck.com/events/raidho
+ ur20261230/
+X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body>Event: <a href="ht
+ tps://leekduck.com/events/raidhour20261230/">Tornadus (Therian Forme)\, Th
+ undurus (Therian Forme)\, and Landorus (Therian Forme) Raid Hour</a></body
+ ></html>
+CATEGORIES:Raid Hour
+URL;VALUE=URI:https://leekduck.com/events/raidhour20261230/
+CONTACT:PogoCalendar.com c/o LeekDuck
+IMAGE:https://cdn.leekduck.com/assets/img/events/raidhour.jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Raid Hour — Tornadus (Therian Forme)\, T
+ hundurus (Therian Forme)\, and Landorus (Therian Forme) Raid Hour
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/r
+ aidhour.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-raidhour20270106
+SEQUENCE:0
+DTSTAMP:20261219T085512Z
+DTSTART:20270106T180000
+DTEND:20270106T190000
+SUMMARY:Raid Hour — Mega Latios Raid Hour
+DESCRIPTION:Event: Mega Latios Raid Hour\nhttps://leekduck.com/events/raid
+ hour20270106/
+X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body>Event: <a href="ht
+ tps://leekduck.com/events/raidhour20270106/">Mega Latios Raid Hour</a></bo
+ dy></html>
+CATEGORIES:Raid Hour
+URL;VALUE=URI:https://leekduck.com/events/raidhour20270106/
+CONTACT:PogoCalendar.com c/o LeekDuck
+IMAGE:https://cdn.leekduck.com/assets/img/events/raidhour.jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Raid Hour — Mega Latios Raid Hour
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/r
+ aidhour.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-raidhour20270113
+SEQUENCE:0
+DTSTAMP:20261219T085512Z
+DTSTART:20270113T180000
+DTEND:20270113T190000
+SUMMARY:Raid Hour — Mega Latias Raid Hour
+DESCRIPTION:Event: Mega Latias Raid Hour\nhttps://leekduck.com/events/raid
+ hour20270113/
+X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body>Event: <a href="ht
+ tps://leekduck.com/events/raidhour20270113/">Mega Latias Raid Hour</a></bo
+ dy></html>
+CATEGORIES:Raid Hour
+URL;VALUE=URI:https://leekduck.com/events/raidhour20270113/
+CONTACT:PogoCalendar.com c/o LeekDuck
+IMAGE:https://cdn.leekduck.com/assets/img/events/raidhour.jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Raid Hour — Mega Latias Raid Hour
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/r
+ aidhour.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-raidhour20270120
+SEQUENCE:0
+DTSTAMP:20261219T085512Z
+DTSTART:20270120T180000
+DTEND:20270120T190000
+SUMMARY:Raid Hour — Raikou\, Entei\, and Suicune Raid Hour
+DESCRIPTION:Event: Raikou\, Entei\, and Suicune Raid Hour\nhttps://leekduc
+ k.com/events/raidhour20270120/
+X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body>Event: <a href="ht
+ tps://leekduck.com/events/raidhour20270120/">Raikou\, Entei\, and Suicune 
+ Raid Hour</a></body></html>
+CATEGORIES:Raid Hour
+URL;VALUE=URI:https://leekduck.com/events/raidhour20270120/
+CONTACT:PogoCalendar.com c/o LeekDuck
+IMAGE:https://cdn.leekduck.com/assets/img/events/raidhour.jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Raid Hour — Raikou\, Entei\, and Suicune
+  Raid Hour
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/r
+ aidhour.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-raidhour20270127
+SEQUENCE:0
+DTSTAMP:20261219T085512Z
+DTSTART:20270127T180000
+DTEND:20270127T190000
+SUMMARY:Raid Hour — Reshiram Raid Hour
+DESCRIPTION:Event: Reshiram Raid Hour\nhttps://leekduck.com/events/raidhou
+ r20270127/
+X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body>Event: <a href="ht
+ tps://leekduck.com/events/raidhour20270127/">Reshiram Raid Hour</a></body>
+ </html>
+CATEGORIES:Raid Hour
+URL;VALUE=URI:https://leekduck.com/events/raidhour20270127/
+CONTACT:PogoCalendar.com c/o LeekDuck
+IMAGE:https://cdn.leekduck.com/assets/img/events/raidhour.jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Raid Hour — Reshiram Raid Hour
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/r
+ aidhour.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+X-ORIGIN:https://leekduck.com/events/
+X-GENERATOR:ScrapedDuck
+X-GENERATOR-URL:https://github.com/bigfoott/ScrapedDuck
+END:VCALENDAR
