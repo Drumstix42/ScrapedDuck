@@ -1,64 +1,87 @@
 [
     {
-        "text": "<span>Catch 10 Water-type Pokémon</span>",
+        "text": "<span>Catch 10 Ice-type Pokémon</span>",
         "rewards": [
             {
-                "name": "Psyduck",
-                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm54.icon.png",
+                "name": "Swinub",
+                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm220.icon.png",
                 "canBeShiny": false,
                 "combatPower": {
-                    "min": 439,
-                    "max": 474
+                    "min": 288,
+                    "max": 317
                 }
             },
             {
-                "name": "Tentacool",
-                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm72.icon.png",
+                "name": "Galarian Darumaka",
+                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm554.fGALARIAN.icon.png",
                 "canBeShiny": false,
                 "combatPower": {
-                    "min": 411,
-                    "max": 446
+                    "min": 576,
+                    "max": 618
                 }
             },
             {
-                "name": "Shellder",
-                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm90.icon.png",
+                "name": "Cubchoo",
+                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm613.icon.png",
                 "canBeShiny": false,
                 "combatPower": {
-                    "min": 428,
-                    "max": 463
+                    "min": 422,
+                    "max": 458
                 }
             }
         ]
     },
     {
-        "text": "<span>Catch 20 Grass- or Water-type Pokémon</span>",
+        "text": "<span>Spin 10 PokéStops or Gyms</span>",
         "rewards": [
             {
-                "name": "Slowbro",
-                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm80.icon.png",
+                "name": "Alolan Sandshrew",
+                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm27.fALOLA.icon.png",
                 "canBeShiny": false,
                 "combatPower": {
-                    "min": 1037,
-                    "max": 1090
+                    "min": 516,
+                    "max": 554
                 }
             },
             {
-                "name": "Ludicolo",
-                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm272.icon.png",
+                "name": "Alolan Vulpix",
+                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm37.fALOLA.icon.png",
                 "canBeShiny": false,
                 "combatPower": {
-                    "min": 944,
-                    "max": 995
+                    "min": 347,
+                    "max": 378
                 }
             },
             {
-                "name": "Breloom",
-                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm286.icon.png",
+                "name": "Cetoddle",
+                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm974.icon.png",
                 "canBeShiny": false,
                 "combatPower": {
-                    "min": 1071,
-                    "max": 1126
+                    "min": 516,
+                    "max": 557
+                }
+            }
+        ]
+    },
+    {
+        "text": "<span>Send 5 Gifts to friends</span>",
+        "rewards": [
+            {
+                "name": "Delibird",
+                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm225.icon.png",
+                "canBeShiny": false,
+                "combatPower": {
+                    "min": 433,
+                    "max": 469
+                }
+            },
+            {
+                "name": "Delibird wearing a holiday ribbon",
+                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm225.fWINTER_2020.icon.png",
+                "canBeShiny": false,
+                "combatPower": {
+                    "min": 433,
+                    "max": 469
                 }
             }
         ]
@@ -67,217 +90,30 @@
         "text": "<span>Win a raid</span>",
         "rewards": [
             {
-                "name": "Shellder",
-                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm90.icon.png",
+                "name": "Galarian Mr. Mime",
+                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm122.fGALARIAN.icon.png",
                 "canBeShiny": false,
                 "combatPower": {
-                    "min": 428,
-                    "max": 463
+                    "min": 838,
+                    "max": 886
                 }
             },
             {
-                "name": "Cloyster",
-                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm91.icon.png",
+                "name": "Lapras",
+                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm131.icon.png",
                 "canBeShiny": false,
                 "combatPower": {
-                    "min": 1037,
-                    "max": 1092
+                    "min": 1076,
+                    "max": 1131
                 }
             },
             {
-                "name": "Staryu",
-                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm120.icon.png",
+                "name": "Sneasel",
+                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm215.icon.png",
                 "canBeShiny": false,
                 "combatPower": {
-                    "min": 459,
-                    "max": 495
-                }
-            },
-            {
-                "name": "Starmie",
-                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm121.icon.png",
-                "canBeShiny": false,
-                "combatPower": {
-                    "min": 1053,
-                    "max": 1107
-                }
-            },
-            {
-                "name": "Gengar wearing a Spooky Festival costume",
-                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm94.cFALL_2022_NOEVOLVE.icon.png",
-                "canBeShiny": false,
-                "combatPower": {
-                    "min": 1175,
-                    "max": 1233
-                }
-            },
-            {
-                "name": "Drifblim wearing a Halloween Mischief costume",
-                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm426.cHALLOWEEN_2021_NOEVOLVE.icon.png",
-                "canBeShiny": false,
-                "combatPower": {
-                    "min": 965,
-                    "max": 1021
-                }
-            }
-        ]
-    },
-    {
-        "text": "<span>Catch 10 Pokémon</span>",
-        "rewards": [
-            {
-                "name": "Electrike",
-                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm309.icon.png",
-                "canBeShiny": false,
-                "combatPower": {
-                    "min": 380,
-                    "max": 413
-                }
-            },
-            {
-                "name": "Cottonee wearing a flower crown",
-                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm546.cSPRING_2024.icon.png",
-                "canBeShiny": false,
-                "combatPower": {
-                    "min": 271,
-                    "max": 300
-                }
-            },
-            {
-                "name": "Greavard",
-                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm971.icon.png",
-                "canBeShiny": false,
-                "combatPower": {
-                    "min": 402,
-                    "max": 435
-                }
-            },
-            {
-                "name": "Flamigo",
-                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm973.icon.png",
-                "canBeShiny": false,
-                "combatPower": {
-                    "min": 1125,
-                    "max": 1181
-                }
-            },
-            {
-                "name": "Electrike",
-                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm309.icon.png",
-                "canBeShiny": false,
-                "combatPower": {
-                    "min": 380,
-                    "max": 413
-                }
-            },
-            {
-                "name": "Cottonee wearing a flower crown",
-                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm546.cSPRING_2024.icon.png",
-                "canBeShiny": false,
-                "combatPower": {
-                    "min": 271,
-                    "max": 300
-                }
-            },
-            {
-                "name": "Greavard",
-                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm971.icon.png",
-                "canBeShiny": false,
-                "combatPower": {
-                    "min": 402,
-                    "max": 435
-                }
-            },
-            {
-                "name": "Flamigo",
-                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm973.icon.png",
-                "canBeShiny": false,
-                "combatPower": {
-                    "min": 1125,
-                    "max": 1181
-                }
-            }
-        ]
-    },
-    {
-        "text": "<span>Explore 1 km</span>",
-        "rewards": [
-            {
-                "name": "Staryu",
-                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm120.icon.png",
-                "canBeShiny": false,
-                "combatPower": {
-                    "min": 459,
-                    "max": 495
-                }
-            },
-            {
-                "name": "Elgyem",
-                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm605.icon.png",
-                "canBeShiny": false,
-                "combatPower": {
-                    "min": 554,
-                    "max": 593
-                }
-            },
-            {
-                "name": "Staryu",
-                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm120.icon.png",
-                "canBeShiny": false,
-                "combatPower": {
-                    "min": 459,
-                    "max": 495
-                }
-            },
-            {
-                "name": "Elgyem",
-                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm605.icon.png",
-                "canBeShiny": false,
-                "combatPower": {
-                    "min": 554,
-                    "max": 593
-                }
-            }
-        ]
-    },
-    {
-        "text": "<span>Hatch an Egg</span>",
-        "rewards": [
-            {
-                "name": "Maschiff",
-                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm942.icon.png",
-                "canBeShiny": false,
-                "combatPower": {
-                    "min": 560,
-                    "max": 600
-                }
-            }
-        ]
-    },
-    {
-        "text": "<span>Use a Lure Module at a PokéStop</span>",
-        "rewards": [
-            {
-                "name": "Applin",
-                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm840.icon.png",
-                "canBeShiny": false,
-                "combatPower": {
-                    "min": 277,
-                    "max": 306
-                }
-            }
-        ]
-    },
-    {
-        "text": "<span>Use an Incense</span>",
-        "rewards": [
-            {
-                "name": "Bramblin",
-                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm946.icon.png",
-                "canBeShiny": false,
-                "combatPower": {
-                    "min": 343,
-                    "max": 375
+                    "min": 831,
+                    "max": 879
                 }
             }
         ]
