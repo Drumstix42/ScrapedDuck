@@ -1,0 +1,130 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ScrapedDuck//Scraped LeekDuck Events//EN
+NAME:Pokémon Go — Max Mondays
+X-WR-CALNAME:Pokémon Go — Max Mondays
+X-WR-CALDESC:All PogoCalendar.com events sourced from LeekDuck.com.
+BEGIN:VEVENT
+UID:scraped-duck-max-mondays-2026-12-28
+SEQUENCE:0
+DTSTAMP:20261226T092813Z
+DTSTART:20261228T060000
+DTEND:20261228T210000
+SUMMARY:Max Mondays — Dynamax Magikarp during Max Monday
+DESCRIPTION:Event: Dynamax Magikarp during Max Monday\nhttps://leekduck.co
+ m/events/max-mondays-2026-12-28/
+X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body>Event: <a href="ht
+ tps://leekduck.com/events/max-mondays-2026-12-28/">Dynamax Magikarp during
+  Max Monday</a></body></html>
+CATEGORIES:Max Mondays
+URL;VALUE=URI:https://leekduck.com/events/max-mondays-2026-12-28/
+CONTACT:PogoCalendar.com c/o LeekDuck
+IMAGE:https://cdn.leekduck.com/assets/img/events/max-battles-kanto.jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Max Mondays — Dynamax Magikarp during Ma
+ x Monday
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/m
+ ax-battles-kanto.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-max-mondays-2027-01-04
+SEQUENCE:0
+DTSTAMP:20261226T092813Z
+DTSTART:20270104T060000
+DTEND:20270104T210000
+SUMMARY:Max Mondays — Dynamax Roggenrola during Max Monday
+DESCRIPTION:Event: Dynamax Roggenrola during Max Monday\nhttps://leekduck.
+ com/events/max-mondays-2027-01-04/
+X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body>Event: <a href="ht
+ tps://leekduck.com/events/max-mondays-2027-01-04/">Dynamax Roggenrola duri
+ ng Max Monday</a></body></html>
+CATEGORIES:Max Mondays
+URL;VALUE=URI:https://leekduck.com/events/max-mondays-2027-01-04/
+CONTACT:PogoCalendar.com c/o LeekDuck
+IMAGE:https://cdn.leekduck.com/assets/img/events/max-battles-kanto.jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Max Mondays — Dynamax Roggenrola during 
+ Max Monday
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/m
+ ax-battles-kanto.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-max-mondays-2027-01-11
+SEQUENCE:0
+DTSTAMP:20261226T092813Z
+DTSTART:20270111T060000
+DTEND:20270111T210000
+SUMMARY:Max Mondays — Dynamax Slowpoke during Max Monday
+DESCRIPTION:Event: Dynamax Slowpoke during Max Monday\nhttps://leekduck.co
+ m/events/max-mondays-2027-01-11/
+X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body>Event: <a href="ht
+ tps://leekduck.com/events/max-mondays-2027-01-11/">Dynamax Slowpoke during
+  Max Monday</a></body></html>
+CATEGORIES:Max Mondays
+URL;VALUE=URI:https://leekduck.com/events/max-mondays-2027-01-11/
+CONTACT:PogoCalendar.com c/o LeekDuck
+IMAGE:https://cdn.leekduck.com/assets/img/events/max-battles-kanto.jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Max Mondays — Dynamax Slowpoke during Ma
+ x Monday
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/m
+ ax-battles-kanto.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-max-mondays-2027-01-18
+SEQUENCE:0
+DTSTAMP:20261226T092813Z
+DTSTART:20270118T060000
+DTEND:20270118T210000
+SUMMARY:Max Mondays — Dynamax Mareanie during Max Monday
+DESCRIPTION:Event: Dynamax Mareanie during Max Monday\nhttps://leekduck.co
+ m/events/max-mondays-2027-01-18/
+X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body>Event: <a href="ht
+ tps://leekduck.com/events/max-mondays-2027-01-18/">Dynamax Mareanie during
+  Max Monday</a></body></html>
+CATEGORIES:Max Mondays
+URL;VALUE=URI:https://leekduck.com/events/max-mondays-2027-01-18/
+CONTACT:PogoCalendar.com c/o LeekDuck
+IMAGE:https://cdn.leekduck.com/assets/img/events/max-battles-kanto.jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Max Mondays — Dynamax Mareanie during Ma
+ x Monday
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/m
+ ax-battles-kanto.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-max-mondays-2027-01-25
+SEQUENCE:0
+DTSTAMP:20261226T092813Z
+DTSTART:20270125T060000
+DTEND:20270125T210000
+SUMMARY:Max Mondays — Dynamax Trapinch during Max Monday
+DESCRIPTION:Event: Dynamax Trapinch during Max Monday\nhttps://leekduck.co
+ m/events/max-mondays-2027-01-25/
+X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body>Event: <a href="ht
+ tps://leekduck.com/events/max-mondays-2027-01-25/">Dynamax Trapinch during
+  Max Monday</a></body></html>
+CATEGORIES:Max Mondays
+URL;VALUE=URI:https://leekduck.com/events/max-mondays-2027-01-25/
+CONTACT:PogoCalendar.com c/o LeekDuck
+IMAGE:https://cdn.leekduck.com/assets/img/events/max-battles-kanto.jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Max Mondays — Dynamax Trapinch during Ma
+ x Monday
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/m
+ ax-battles-kanto.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+X-ORIGIN:https://leekduck.com/events/
+X-GENERATOR:ScrapedDuck
+X-GENERATOR-URL:https://github.com/bigfoott/ScrapedDuck
+END:VCALENDAR
