@@ -574,18 +574,18 @@
         "rarity": 5
     },
     {
-        "name": "Tyrogue",
+        "name": "Chingling",
         "eggType": "5 km",
         "isAdventureSync": true,
-        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm236.icon.png",
+        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm433.icon.png",
         "canBeShiny": true,
         "combatPower": {
-            "min": 281,
-            "max": 281
+            "min": 574,
+            "max": 574
         },
         "isRegional": false,
         "isGiftExchange": false,
-        "rarity": 0
+        "rarity": 1
     },
     {
         "name": "Happiny",
@@ -599,7 +599,35 @@
         },
         "isRegional": false,
         "isGiftExchange": false,
-        "rarity": 0
+        "rarity": 1
+    },
+    {
+        "name": "Sableye",
+        "eggType": "5 km",
+        "isAdventureSync": true,
+        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm302.icon.png",
+        "canBeShiny": true,
+        "combatPower": {
+            "min": 843,
+            "max": 843
+        },
+        "isRegional": false,
+        "isGiftExchange": false,
+        "rarity": 1
+    },
+    {
+        "name": "Tyrogue",
+        "eggType": "5 km",
+        "isAdventureSync": true,
+        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm236.icon.png",
+        "canBeShiny": true,
+        "combatPower": {
+            "min": 281,
+            "max": 281
+        },
+        "isRegional": false,
+        "isGiftExchange": false,
+        "rarity": 1
     },
     {
         "name": "Maschiff",
@@ -613,7 +641,7 @@
         },
         "isRegional": false,
         "isGiftExchange": false,
-        "rarity": 0
+        "rarity": 1
     },
     {
         "name": "Galarian Meowth",
@@ -879,7 +907,35 @@
         },
         "isRegional": false,
         "isGiftExchange": false,
-        "rarity": 0
+        "rarity": 1
+    },
+    {
+        "name": "Toxel",
+        "eggType": "10 km",
+        "isAdventureSync": true,
+        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm848.icon.png",
+        "canBeShiny": true,
+        "combatPower": {
+            "min": 415,
+            "max": 415
+        },
+        "isRegional": false,
+        "isGiftExchange": false,
+        "rarity": 1
+    },
+    {
+        "name": "Druddigon",
+        "eggType": "10 km",
+        "isAdventureSync": true,
+        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm621.icon.png",
+        "canBeShiny": true,
+        "combatPower": {
+            "min": 1561,
+            "max": 1561
+        },
+        "isRegional": false,
+        "isGiftExchange": false,
+        "rarity": 1
     },
     {
         "name": "Drampa",
@@ -893,7 +949,7 @@
         },
         "isRegional": false,
         "isGiftExchange": false,
-        "rarity": 0
+        "rarity": 1
     },
     {
         "name": "Frigibax",
@@ -907,7 +963,7 @@
         },
         "isRegional": false,
         "isGiftExchange": false,
-        "rarity": 0
+        "rarity": 1
     },
     {
         "name": "Sandile",
