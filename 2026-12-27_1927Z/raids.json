@@ -1,167 +1,130 @@
 [
     {
-        "name": "Bagon",
+        "name": "Dedenne wearing Holiday Attire",
         "raidType": "Raid",
         "tier": 1,
-        "canBeShiny": true,
-        "types": [
-            {
-                "name": "dragon",
-                "image": "https://leekduck.com/assets/img/types/dragon.png"
-            }
-        ],
-        "combatPower": {
-            "normal": {
-                "min": 612,
-                "max": 660
-            },
-            "boosted": {
-                "min": 765,
-                "max": 826
-            }
-        },
-        "boostedWeather": [
-            {
-                "name": "windy",
-                "image": "https://leekduck.com/assets/img/weather/windy.png"
-            }
-        ],
-        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm371.icon.png"
-    },
-    {
-        "name": "Litten",
-        "raidType": "Raid",
-        "tier": 1,
-        "canBeShiny": true,
-        "types": [
-            {
-                "name": "fire",
-                "image": "https://leekduck.com/assets/img/types/fire.png"
-            }
-        ],
-        "combatPower": {
-            "normal": {
-                "min": 545,
-                "max": 591
-            },
-            "boosted": {
-                "min": 682,
-                "max": 739
-            }
-        },
-        "boostedWeather": [
-            {
-                "name": "sunny",
-                "image": "https://leekduck.com/assets/img/weather/sunny.png"
-            }
-        ],
-        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm725.icon.png"
-    },
-    {
-        "name": "Frigibax",
-        "raidType": "Raid",
-        "tier": 1,
-        "canBeShiny": true,
-        "types": [
-            {
-                "name": "dragon",
-                "image": "https://leekduck.com/assets/img/types/dragon.png"
-            },
-            {
-                "name": "ice",
-                "image": "https://leekduck.com/assets/img/types/ice.png"
-            }
-        ],
-        "combatPower": {
-            "normal": {
-                "min": 662,
-                "max": 712
-            },
-            "boosted": {
-                "min": 827,
-                "max": 891
-            }
-        },
-        "boostedWeather": [
-            {
-                "name": "windy",
-                "image": "https://leekduck.com/assets/img/weather/windy.png"
-            },
-            {
-                "name": "snow",
-                "image": "https://leekduck.com/assets/img/weather/snowy.png"
-            }
-        ],
-        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm996.icon.png"
-    },
-    {
-        "name": "Raichu",
-        "raidType": "Raid",
-        "tier": 3,
         "canBeShiny": true,
         "types": [
             {
                 "name": "electric",
                 "image": "https://leekduck.com/assets/img/types/electric.png"
+            },
+            {
+                "name": "fairy",
+                "image": "https://leekduck.com/assets/img/types/fairy.png"
             }
         ],
         "combatPower": {
             "normal": {
-                "min": 1180,
-                "max": 1247
+                "min": 991,
+                "max": 1051
             },
             "boosted": {
-                "min": 1476,
-                "max": 1558
+                "min": 1239,
+                "max": 1315
             }
         },
         "boostedWeather": [
             {
                 "name": "rainy",
                 "image": "https://leekduck.com/assets/img/weather/rainy.png"
+            },
+            {
+                "name": "cloudy",
+                "image": "https://leekduck.com/assets/img/weather/cloudy.png"
             }
         ],
-        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm26.icon.png"
+        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm702.cWINTER_2024.icon.png"
     },
     {
-        "name": "Garchomp",
+        "name": "Wooloo wearing Holiday Attire",
+        "raidType": "Raid",
+        "tier": 1,
+        "canBeShiny": true,
+        "types": [
+            {
+                "name": "normal",
+                "image": "https://leekduck.com/assets/img/types/normal.png"
+            }
+        ],
+        "combatPower": {
+            "normal": {
+                "min": 366,
+                "max": 403
+            },
+            "boosted": {
+                "min": 457,
+                "max": 504
+            }
+        },
+        "boostedWeather": [
+            {
+                "name": "partly cloudy",
+                "image": "https://leekduck.com/assets/img/weather/partlycloudy.png"
+            }
+        ],
+        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm831.cHOLIDAY_2024.icon.png"
+    },
+    {
+        "name": "Rolycoly",
+        "raidType": "Raid",
+        "tier": 1,
+        "canBeShiny": true,
+        "types": [
+            {
+                "name": "rock",
+                "image": "https://leekduck.com/assets/img/types/rock.png"
+            }
+        ],
+        "combatPower": {
+            "normal": {
+                "min": 315,
+                "max": 349
+            },
+            "boosted": {
+                "min": 393,
+                "max": 437
+            }
+        },
+        "boostedWeather": [
+            {
+                "name": "partly cloudy",
+                "image": "https://leekduck.com/assets/img/weather/partlycloudy.png"
+            }
+        ],
+        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm837.icon.png"
+    },
+    {
+        "name": "Sudowoodo wearing winter attire",
         "raidType": "Raid",
         "tier": 3,
         "canBeShiny": true,
         "types": [
             {
-                "name": "dragon",
-                "image": "https://leekduck.com/assets/img/types/dragon.png"
-            },
-            {
-                "name": "ground",
-                "image": "https://leekduck.com/assets/img/types/ground.png"
+                "name": "rock",
+                "image": "https://leekduck.com/assets/img/types/rock.png"
             }
         ],
         "combatPower": {
             "normal": {
-                "min": 2174,
-                "max": 2264
+                "min": 1162,
+                "max": 1227
             },
             "boosted": {
-                "min": 2718,
-                "max": 2830
+                "min": 1452,
+                "max": 1534
             }
         },
         "boostedWeather": [
             {
-                "name": "windy",
-                "image": "https://leekduck.com/assets/img/weather/windy.png"
-            },
-            {
-                "name": "sunny",
-                "image": "https://leekduck.com/assets/img/weather/sunny.png"
+                "name": "partly cloudy",
+                "image": "https://leekduck.com/assets/img/weather/partlycloudy.png"
             }
         ],
-        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm445.icon.png"
+        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm185.fWINTER_2025.icon.png"
     },
     {
-        "name": "Rillaboom",
+        "name": "Tangrowth wearing holiday attire",
         "raidType": "Raid",
         "tier": 3,
         "canBeShiny": true,
@@ -173,12 +136,12 @@
         ],
         "combatPower": {
             "normal": {
-                "min": 1817,
-                "max": 1899
+                "min": 1653,
+                "max": 1731
             },
             "boosted": {
-                "min": 2272,
-                "max": 2374
+                "min": 2067,
+                "max": 2164
             }
         },
         "boostedWeather": [
@@ -187,73 +150,139 @@
                 "image": "https://leekduck.com/assets/img/weather/sunny.png"
             }
         ],
-        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm812.icon.png"
+        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm465.fWINTER_2026_01.icon.png"
     },
     {
-        "name": "Regidrago",
+        "name": "Charjabug wearing winter attire",
         "raidType": "Raid",
-        "tier": 5,
+        "tier": 3,
         "canBeShiny": true,
         "types": [
             {
-                "name": "dragon",
-                "image": "https://leekduck.com/assets/img/types/dragon.png"
+                "name": "bug",
+                "image": "https://leekduck.com/assets/img/types/bug.png"
+            },
+            {
+                "name": "electric",
+                "image": "https://leekduck.com/assets/img/types/electric.png"
             }
         ],
         "combatPower": {
             "normal": {
-                "min": 1614,
-                "max": 1699
+                "min": 912,
+                "max": 970
             },
             "boosted": {
-                "min": 2017,
-                "max": 2124
-            }
-        },
-        "boostedWeather": [
-            {
-                "name": "windy",
-                "image": "https://leekduck.com/assets/img/weather/windy.png"
-            }
-        ],
-        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm895.icon.png"
-    },
-    {
-        "name": "Mega Slowbro",
-        "raidType": "Mega",
-        "tier": null,
-        "canBeShiny": true,
-        "types": [
-            {
-                "name": "water",
-                "image": "https://leekduck.com/assets/img/types/water.png"
-            },
-            {
-                "name": "psychic",
-                "image": "https://leekduck.com/assets/img/types/psychic.png"
-            }
-        ],
-        "combatPower": {
-            "normal": {
-                "min": 1382,
-                "max": 1454
-            },
-            "boosted": {
-                "min": 1728,
-                "max": 1817
+                "min": 1140,
+                "max": 1212
             }
         },
         "boostedWeather": [
             {
                 "name": "rainy",
                 "image": "https://leekduck.com/assets/img/weather/rainy.png"
+            }
+        ],
+        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm737.fWINTER_2025.icon.png"
+    },
+    {
+        "name": "Clodsire wearing holiday attire",
+        "raidType": "Raid",
+        "tier": 3,
+        "canBeShiny": true,
+        "types": [
+            {
+                "name": "poison",
+                "image": "https://leekduck.com/assets/img/types/poison.png"
             },
+            {
+                "name": "ground",
+                "image": "https://leekduck.com/assets/img/types/ground.png"
+            }
+        ],
+        "combatPower": {
+            "normal": {
+                "min": 1051,
+                "max": 1115
+            },
+            "boosted": {
+                "min": 1313,
+                "max": 1394
+            }
+        },
+        "boostedWeather": [
+            {
+                "name": "cloudy",
+                "image": "https://leekduck.com/assets/img/weather/cloudy.png"
+            },
+            {
+                "name": "sunny",
+                "image": "https://leekduck.com/assets/img/weather/sunny.png"
+            }
+        ],
+        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm980.fWINTER_2026_01.icon.png"
+    },
+    {
+        "name": "Lugia",
+        "raidType": "Raid",
+        "tier": 5,
+        "canBeShiny": true,
+        "types": [
+            {
+                "name": "psychic",
+                "image": "https://leekduck.com/assets/img/types/psychic.png"
+            },
+            {
+                "name": "flying",
+                "image": "https://leekduck.com/assets/img/types/flying.png"
+            }
+        ],
+        "combatPower": {
+            "normal": {
+                "min": 2028,
+                "max": 2115
+            },
+            "boosted": {
+                "min": 2535,
+                "max": 2645
+            }
+        },
+        "boostedWeather": [
             {
                 "name": "windy",
                 "image": "https://leekduck.com/assets/img/weather/windy.png"
             }
         ],
-        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm80.fMEGA.icon.png"
+        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm249.icon.png"
+    },
+    {
+        "name": "Mega Glalie",
+        "raidType": "Mega",
+        "tier": null,
+        "canBeShiny": true,
+        "types": [
+            {
+                "name": "ice",
+                "image": "https://leekduck.com/assets/img/types/ice.png"
+            }
+        ],
+        "combatPower": {
+            "normal": {
+                "min": 1138,
+                "max": 1203
+            },
+            "boosted": {
+                "min": 1423,
+                "max": 1504
+            }
+        },
+        "boostedWeather": [
+            {
+                "name": "snow",
+                "image": "https://leekduck.com/assets/img/weather/snowy.png"
+            }
+        ],
+        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm362.fMEGA.icon.png"
     },
     {
         "name": "Shadow Dratini",
