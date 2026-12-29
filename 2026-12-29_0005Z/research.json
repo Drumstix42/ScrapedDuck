@@ -1,5 +1,166 @@
 [
     {
+        "text": "<span>Make 5 Curveball Throws</span>",
+        "rewards": [
+            {
+                "name": "Abra",
+                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm63.icon.png",
+                "canBeShiny": false,
+                "combatPower": {
+                    "min": 534,
+                    "max": 575
+                }
+            }
+        ]
+    },
+    {
+        "text": "<span>Spin 5 PokéStops or Gyms</span>",
+        "rewards": [
+            {
+                "name": "Aipom",
+                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm190.icon.png",
+                "canBeShiny": false,
+                "combatPower": {
+                    "min": 539,
+                    "max": 578
+                }
+            }
+        ]
+    },
+    {
+        "text": "<span>Use 5 Berries to help catch Pokémon</span>",
+        "rewards": [
+            {
+                "name": "Popplio",
+                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm728.icon.png",
+                "canBeShiny": false,
+                "combatPower": {
+                    "min": 448,
+                    "max": 483
+                }
+            }
+        ]
+    },
+    {
+        "text": "<span>Catch 10 Ice-type Pokémon</span>",
+        "rewards": [
+            {
+                "name": "Swinub",
+                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm220.icon.png",
+                "canBeShiny": false,
+                "combatPower": {
+                    "min": 288,
+                    "max": 317
+                }
+            },
+            {
+                "name": "Galarian Darumaka",
+                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm554.fGALARIAN.icon.png",
+                "canBeShiny": false,
+                "combatPower": {
+                    "min": 576,
+                    "max": 618
+                }
+            },
+            {
+                "name": "Cubchoo",
+                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm613.icon.png",
+                "canBeShiny": false,
+                "combatPower": {
+                    "min": 422,
+                    "max": 458
+                }
+            }
+        ]
+    },
+    {
+        "text": "<span>Spin 10 PokéStops or Gyms</span>",
+        "rewards": [
+            {
+                "name": "Alolan Sandshrew",
+                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm27.fALOLA.icon.png",
+                "canBeShiny": false,
+                "combatPower": {
+                    "min": 516,
+                    "max": 554
+                }
+            },
+            {
+                "name": "Alolan Vulpix",
+                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm37.fALOLA.icon.png",
+                "canBeShiny": false,
+                "combatPower": {
+                    "min": 347,
+                    "max": 378
+                }
+            },
+            {
+                "name": "Cetoddle",
+                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm974.icon.png",
+                "canBeShiny": false,
+                "combatPower": {
+                    "min": 516,
+                    "max": 557
+                }
+            }
+        ]
+    },
+    {
+        "text": "<span>Send 5 Gifts to friends</span>",
+        "rewards": [
+            {
+                "name": "Delibird",
+                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm225.icon.png",
+                "canBeShiny": false,
+                "combatPower": {
+                    "min": 433,
+                    "max": 469
+                }
+            },
+            {
+                "name": "Delibird wearing a holiday ribbon",
+                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm225.fWINTER_2020.icon.png",
+                "canBeShiny": false,
+                "combatPower": {
+                    "min": 433,
+                    "max": 469
+                }
+            }
+        ]
+    },
+    {
+        "text": "<span>Win a raid</span>",
+        "rewards": [
+            {
+                "name": "Galarian Mr. Mime",
+                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm122.fGALARIAN.icon.png",
+                "canBeShiny": false,
+                "combatPower": {
+                    "min": 838,
+                    "max": 886
+                }
+            },
+            {
+                "name": "Lapras",
+                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm131.icon.png",
+                "canBeShiny": false,
+                "combatPower": {
+                    "min": 1076,
+                    "max": 1131
+                }
+            },
+            {
+                "name": "Sneasel",
+                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm215.icon.png",
+                "canBeShiny": false,
+                "combatPower": {
+                    "min": 831,
+                    "max": 879
+                }
+            }
+        ]
+    },
+    {
         "text": "<span>Catch 7 Pokémon</span>",
         "type": "catch",
         "rewards": [
