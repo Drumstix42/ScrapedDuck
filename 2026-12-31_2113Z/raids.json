@@ -1,386 +1,56 @@
 [
     {
-        "name": "Sableye",
+        "name": "Party Top Hat Pikachu",
         "raidType": "Raid",
         "tier": 1,
         "canBeShiny": true,
         "types": [
             {
-                "name": "dark",
-                "image": "https://leekduck.com/assets/img/types/dark.png"
-            },
-            {
-                "name": "ghost",
-                "image": "https://leekduck.com/assets/img/types/ghost.png"
+                "name": "electric",
+                "image": "https://leekduck.com/assets/img/types/electric.png"
             }
         ],
         "combatPower": {
             "normal": {
-                "min": 789,
-                "max": 843
+                "min": 493,
+                "max": 536
             },
             "boosted": {
-                "min": 986,
-                "max": 1054
+                "min": 616,
+                "max": 670
             }
         },
         "boostedWeather": [
             {
-                "name": "fog",
-                "image": "https://leekduck.com/assets/img/weather/foggy.png"
+                "name": "rainy",
+                "image": "https://leekduck.com/assets/img/weather/rainy.png"
             }
         ],
-        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm302.icon.png"
+        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm25.cJAN_2023_NOEVOLVE.icon.png"
     },
     {
-        "name": "Meditite",
+        "name": "Jigglypuff wearing a ribbon",
         "raidType": "Raid",
         "tier": 1,
         "canBeShiny": true,
         "types": [
             {
-                "name": "fighting",
-                "image": "https://leekduck.com/assets/img/types/fighting.png"
+                "name": "normal",
+                "image": "https://leekduck.com/assets/img/types/normal.png"
             },
             {
-                "name": "psychic",
-                "image": "https://leekduck.com/assets/img/types/psychic.png"
+                "name": "fairy",
+                "image": "https://leekduck.com/assets/img/types/fairy.png"
             }
         ],
         "combatPower": {
             "normal": {
-                "min": 359,
-                "max": 396
+                "min": 370,
+                "max": 413
             },
             "boosted": {
-                "min": 449,
-                "max": 495
-            }
-        },
-        "boostedWeather": [
-            {
-                "name": "cloudy",
-                "image": "https://leekduck.com/assets/img/weather/cloudy.png"
-            },
-            {
-                "name": "windy",
-                "image": "https://leekduck.com/assets/img/weather/windy.png"
-            }
-        ],
-        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm307.icon.png"
-    },
-    {
-        "name": "Timburr",
-        "raidType": "Raid",
-        "tier": 1,
-        "canBeShiny": true,
-        "types": [
-            {
-                "name": "fighting",
-                "image": "https://leekduck.com/assets/img/types/fighting.png"
-            }
-        ],
-        "combatPower": {
-            "normal": {
-                "min": 699,
-                "max": 751
-            },
-            "boosted": {
-                "min": 874,
-                "max": 939
-            }
-        },
-        "boostedWeather": [
-            {
-                "name": "cloudy",
-                "image": "https://leekduck.com/assets/img/weather/cloudy.png"
-            }
-        ],
-        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm532.icon.png"
-    },
-    {
-        "name": "Yamask",
-        "raidType": "Raid",
-        "tier": 1,
-        "canBeShiny": true,
-        "types": [
-            {
-                "name": "ghost",
-                "image": "https://leekduck.com/assets/img/types/ghost.png"
-            }
-        ],
-        "combatPower": {
-            "normal": {
-                "min": 516,
-                "max": 561
-            },
-            "boosted": {
-                "min": 646,
-                "max": 701
-            }
-        },
-        "boostedWeather": [
-            {
-                "name": "fog",
-                "image": "https://leekduck.com/assets/img/weather/foggy.png"
-            }
-        ],
-        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm562.icon.png"
-    },
-    {
-        "name": "Wobbuffet",
-        "raidType": "Raid",
-        "tier": 3,
-        "canBeShiny": true,
-        "types": [
-            {
-                "name": "psychic",
-                "image": "https://leekduck.com/assets/img/types/psychic.png"
-            }
-        ],
-        "combatPower": {
-            "normal": {
-                "min": 532,
-                "max": 586
-            },
-            "boosted": {
-                "min": 665,
-                "max": 733
-            }
-        },
-        "boostedWeather": [
-            {
-                "name": "windy",
-                "image": "https://leekduck.com/assets/img/weather/windy.png"
-            }
-        ],
-        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm202.icon.png"
-    },
-    {
-        "name": "Chimecho",
-        "raidType": "Raid",
-        "tier": 3,
-        "canBeShiny": true,
-        "types": [
-            {
-                "name": "psychic",
-                "image": "https://leekduck.com/assets/img/types/psychic.png"
-            }
-        ],
-        "combatPower": {
-            "normal": {
-                "min": 1224,
-                "max": 1291
-            },
-            "boosted": {
-                "min": 1530,
-                "max": 1614
-            }
-        },
-        "boostedWeather": [
-            {
-                "name": "windy",
-                "image": "https://leekduck.com/assets/img/weather/windy.png"
-            }
-        ],
-        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm358.icon.png"
-    },
-    {
-        "name": "Hisuian Braviary",
-        "raidType": "Raid",
-        "tier": 3,
-        "canBeShiny": true,
-        "types": [
-            {
-                "name": "psychic",
-                "image": "https://leekduck.com/assets/img/types/psychic.png"
-            },
-            {
-                "name": "flying",
-                "image": "https://leekduck.com/assets/img/types/flying.png"
-            }
-        ],
-        "combatPower": {
-            "normal": {
-                "min": 1531,
-                "max": 1608
-            },
-            "boosted": {
-                "min": 1914,
-                "max": 2010
-            }
-        },
-        "boostedWeather": [
-            {
-                "name": "windy",
-                "image": "https://leekduck.com/assets/img/weather/windy.png"
-            }
-        ],
-        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm628.fHISUIAN.icon.png"
-    },
-    {
-        "name": "Latias",
-        "raidType": "Raid",
-        "tier": 5,
-        "canBeShiny": true,
-        "types": [
-            {
-                "name": "dragon",
-                "image": "https://leekduck.com/assets/img/types/dragon.png"
-            },
-            {
-                "name": "psychic",
-                "image": "https://leekduck.com/assets/img/types/psychic.png"
-            }
-        ],
-        "combatPower": {
-            "normal": {
-                "min": 1921,
-                "max": 2006
-            },
-            "boosted": {
-                "min": 2402,
-                "max": 2507
-            }
-        },
-        "boostedWeather": [
-            {
-                "name": "windy",
-                "image": "https://leekduck.com/assets/img/weather/windy.png"
-            }
-        ],
-        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm380.icon.png"
-    },
-    {
-        "name": "Latios",
-        "raidType": "Raid",
-        "tier": 5,
-        "canBeShiny": true,
-        "types": [
-            {
-                "name": "dragon",
-                "image": "https://leekduck.com/assets/img/types/dragon.png"
-            },
-            {
-                "name": "psychic",
-                "image": "https://leekduck.com/assets/img/types/psychic.png"
-            }
-        ],
-        "combatPower": {
-            "normal": {
-                "min": 2090,
-                "max": 2178
-            },
-            "boosted": {
-                "min": 2613,
-                "max": 2723
-            }
-        },
-        "boostedWeather": [
-            {
-                "name": "windy",
-                "image": "https://leekduck.com/assets/img/weather/windy.png"
-            }
-        ],
-        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm381.icon.png"
-    },
-    {
-        "name": "Heatran",
-        "raidType": "Raid",
-        "tier": 5,
-        "canBeShiny": true,
-        "types": [
-            {
-                "name": "fire",
-                "image": "https://leekduck.com/assets/img/types/fire.png"
-            },
-            {
-                "name": "steel",
-                "image": "https://leekduck.com/assets/img/types/steel.png"
-            }
-        ],
-        "combatPower": {
-            "normal": {
-                "min": 2058,
-                "max": 2145
-            },
-            "boosted": {
-                "min": 2573,
-                "max": 2681
-            }
-        },
-        "boostedWeather": [
-            {
-                "name": "sunny",
-                "image": "https://leekduck.com/assets/img/weather/sunny.png"
-            },
-            {
-                "name": "snow",
-                "image": "https://leekduck.com/assets/img/weather/snowy.png"
-            }
-        ],
-        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm485.icon.png"
-    },
-    {
-        "name": "Cobalion",
-        "raidType": "Raid",
-        "tier": 5,
-        "canBeShiny": true,
-        "types": [
-            {
-                "name": "steel",
-                "image": "https://leekduck.com/assets/img/types/steel.png"
-            },
-            {
-                "name": "fighting",
-                "image": "https://leekduck.com/assets/img/types/fighting.png"
-            }
-        ],
-        "combatPower": {
-            "normal": {
-                "min": 1649,
-                "max": 1727
-            },
-            "boosted": {
-                "min": 2061,
-                "max": 2159
-            }
-        },
-        "boostedWeather": [
-            {
-                "name": "snow",
-                "image": "https://leekduck.com/assets/img/weather/snowy.png"
-            },
-            {
-                "name": "cloudy",
-                "image": "https://leekduck.com/assets/img/weather/cloudy.png"
-            }
-        ],
-        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm638.icon.png"
-    },
-    {
-        "name": "Terrakion",
-        "raidType": "Raid",
-        "tier": 5,
-        "canBeShiny": true,
-        "types": [
-            {
-                "name": "rock",
-                "image": "https://leekduck.com/assets/img/types/rock.png"
-            },
-            {
-                "name": "fighting",
-                "image": "https://leekduck.com/assets/img/types/fighting.png"
-            }
-        ],
-        "combatPower": {
-            "normal": {
-                "min": 2026,
-                "max": 2113
-            },
-            "boosted": {
-                "min": 2533,
-                "max": 2641
+                "min": 463,
+                "max": 517
             }
         },
         "boostedWeather": [
@@ -393,93 +63,175 @@
                 "image": "https://leekduck.com/assets/img/weather/cloudy.png"
             }
         ],
-        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm639.icon.png"
+        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm39.cJAN_2024.icon.png"
     },
     {
-        "name": "Virizion",
+        "name": "Hoothoot wearing a New Year's outfit",
         "raidType": "Raid",
-        "tier": 5,
+        "tier": 1,
         "canBeShiny": true,
         "types": [
             {
-                "name": "grass",
-                "image": "https://leekduck.com/assets/img/types/grass.png"
+                "name": "normal",
+                "image": "https://leekduck.com/assets/img/types/normal.png"
             },
             {
-                "name": "fighting",
-                "image": "https://leekduck.com/assets/img/types/fighting.png"
+                "name": "flying",
+                "image": "https://leekduck.com/assets/img/types/flying.png"
             }
         ],
         "combatPower": {
             "normal": {
-                "min": 1649,
-                "max": 1727
+                "min": 349,
+                "max": 387
             },
             "boosted": {
-                "min": 2061,
-                "max": 2159
+                "min": 436,
+                "max": 484
             }
         },
         "boostedWeather": [
             {
-                "name": "sunny",
-                "image": "https://leekduck.com/assets/img/weather/sunny.png"
+                "name": "partly cloudy",
+                "image": "https://leekduck.com/assets/img/weather/partlycloudy.png"
             },
             {
-                "name": "cloudy",
-                "image": "https://leekduck.com/assets/img/weather/cloudy.png"
+                "name": "windy",
+                "image": "https://leekduck.com/assets/img/weather/windy.png"
             }
         ],
-        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm640.icon.png"
+        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm163.cJAN_2022_NOEVOLVE.icon.png"
     },
     {
-        "name": "Regieleki",
+        "name": "Galarian Mr. Mime",
         "raidType": "Raid",
-        "tier": 5,
+        "tier": 3,
         "canBeShiny": true,
         "types": [
             {
-                "name": "electric",
-                "image": "https://leekduck.com/assets/img/types/electric.png"
+                "name": "ice",
+                "image": "https://leekduck.com/assets/img/types/ice.png"
+            },
+            {
+                "name": "psychic",
+                "image": "https://leekduck.com/assets/img/types/psychic.png"
             }
         ],
         "combatPower": {
             "normal": {
-                "min": 1524,
-                "max": 1602
+                "min": 1117,
+                "max": 1181
             },
             "boosted": {
-                "min": 1905,
-                "max": 2002
+                "min": 1396,
+                "max": 1477
             }
         },
         "boostedWeather": [
             {
-                "name": "rainy",
-                "image": "https://leekduck.com/assets/img/weather/rainy.png"
+                "name": "snow",
+                "image": "https://leekduck.com/assets/img/weather/snowy.png"
+            },
+            {
+                "name": "windy",
+                "image": "https://leekduck.com/assets/img/weather/windy.png"
             }
         ],
-        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm894.icon.png"
+        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm122.fGALARIAN.icon.png"
     },
     {
-        "name": "Regidrago",
+        "name": "Aggron",
+        "raidType": "Raid",
+        "tier": 3,
+        "canBeShiny": true,
+        "types": [
+            {
+                "name": "steel",
+                "image": "https://leekduck.com/assets/img/types/steel.png"
+            },
+            {
+                "name": "rock",
+                "image": "https://leekduck.com/assets/img/types/rock.png"
+            }
+        ],
+        "combatPower": {
+            "normal": {
+                "min": 1636,
+                "max": 1714
+            },
+            "boosted": {
+                "min": 2045,
+                "max": 2143
+            }
+        },
+        "boostedWeather": [
+            {
+                "name": "snow",
+                "image": "https://leekduck.com/assets/img/weather/snowy.png"
+            },
+            {
+                "name": "partly cloudy",
+                "image": "https://leekduck.com/assets/img/weather/partlycloudy.png"
+            }
+        ],
+        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm306.icon.png"
+    },
+    {
+        "name": "Hisuian Avalugg",
+        "raidType": "Raid",
+        "tier": 3,
+        "canBeShiny": true,
+        "types": [
+            {
+                "name": "ice",
+                "image": "https://leekduck.com/assets/img/types/ice.png"
+            },
+            {
+                "name": "rock",
+                "image": "https://leekduck.com/assets/img/types/rock.png"
+            }
+        ],
+        "combatPower": {
+            "normal": {
+                "min": 1892,
+                "max": 1975
+            },
+            "boosted": {
+                "min": 2365,
+                "max": 2469
+            }
+        },
+        "boostedWeather": [
+            {
+                "name": "snow",
+                "image": "https://leekduck.com/assets/img/weather/snowy.png"
+            },
+            {
+                "name": "partly cloudy",
+                "image": "https://leekduck.com/assets/img/weather/partlycloudy.png"
+            }
+        ],
+        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm713.fHISUIAN.icon.png"
+    },
+    {
+        "name": "Tornadus (Therian)",
         "raidType": "Raid",
         "tier": 5,
         "canBeShiny": true,
         "types": [
             {
-                "name": "dragon",
-                "image": "https://leekduck.com/assets/img/types/dragon.png"
+                "name": "flying",
+                "image": "https://leekduck.com/assets/img/types/flying.png"
             }
         ],
         "combatPower": {
             "normal": {
-                "min": 1614,
-                "max": 1699
+                "min": 1756,
+                "max": 1837
             },
             "boosted": {
-                "min": 2017,
-                "max": 2124
+                "min": 2196,
+                "max": 2296
             }
         },
         "boostedWeather": [
@@ -488,44 +240,110 @@
                 "image": "https://leekduck.com/assets/img/weather/windy.png"
             }
         ],
-        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm895.icon.png"
+        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm641.fTHERIAN.icon.png"
     },
     {
-        "name": "Mega Gengar",
-        "raidType": "Mega",
-        "tier": null,
+        "name": "Thundurus (Therian)",
+        "raidType": "Raid",
+        "tier": 5,
         "canBeShiny": true,
         "types": [
             {
-                "name": "ghost",
-                "image": "https://leekduck.com/assets/img/types/ghost.png"
+                "name": "electric",
+                "image": "https://leekduck.com/assets/img/types/electric.png"
             },
             {
-                "name": "poison",
-                "image": "https://leekduck.com/assets/img/types/poison.png"
+                "name": "flying",
+                "image": "https://leekduck.com/assets/img/types/flying.png"
             }
         ],
         "combatPower": {
             "normal": {
-                "min": 1566,
-                "max": 1644
+                "min": 2002,
+                "max": 2091
             },
             "boosted": {
-                "min": 1958,
-                "max": 2055
+                "min": 2503,
+                "max": 2614
             }
         },
         "boostedWeather": [
             {
-                "name": "fog",
-                "image": "https://leekduck.com/assets/img/weather/foggy.png"
+                "name": "rainy",
+                "image": "https://leekduck.com/assets/img/weather/rainy.png"
             },
+            {
+                "name": "windy",
+                "image": "https://leekduck.com/assets/img/weather/windy.png"
+            }
+        ],
+        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm642.fTHERIAN.icon.png"
+    },
+    {
+        "name": "Landorus (Therian)",
+        "raidType": "Raid",
+        "tier": 5,
+        "canBeShiny": true,
+        "types": [
+            {
+                "name": "ground",
+                "image": "https://leekduck.com/assets/img/types/ground.png"
+            },
+            {
+                "name": "flying",
+                "image": "https://leekduck.com/assets/img/types/flying.png"
+            }
+        ],
+        "combatPower": {
+            "normal": {
+                "min": 2151,
+                "max": 2241
+            },
+            "boosted": {
+                "min": 2688,
+                "max": 2801
+            }
+        },
+        "boostedWeather": [
+            {
+                "name": "sunny",
+                "image": "https://leekduck.com/assets/img/weather/sunny.png"
+            },
+            {
+                "name": "windy",
+                "image": "https://leekduck.com/assets/img/weather/windy.png"
+            }
+        ],
+        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm645.fTHERIAN.icon.png"
+    },
+    {
+        "name": "Mega Falinks",
+        "raidType": "Mega",
+        "tier": null,
+        "canBeShiny": false,
+        "types": [
+            {
+                "name": "fighting",
+                "image": "https://leekduck.com/assets/img/types/fighting.png"
+            }
+        ],
+        "combatPower": {
+            "normal": {
+                "min": 1278,
+                "max": 1347
+            },
+            "boosted": {
+                "min": 1598,
+                "max": 1683
+            }
+        },
+        "boostedWeather": [
             {
                 "name": "cloudy",
                 "image": "https://leekduck.com/assets/img/weather/cloudy.png"
             }
         ],
-        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm94.fMEGA.icon.png"
+        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm870.fMEGA.icon.png"
     },
     {
         "name": "Shadow Dratini",
