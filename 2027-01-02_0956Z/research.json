@@ -1,5 +1,89 @@
 [
     {
+        "text": "<span>Make 5 Curveball Throws</span>",
+        "rewards": [
+            {
+                "name": "Abra",
+                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm63.icon.png",
+                "canBeShiny": false,
+                "combatPower": {
+                    "min": 534,
+                    "max": 575
+                }
+            }
+        ]
+    },
+    {
+        "text": "<span>Spin 5 PokéStops or Gyms</span>",
+        "rewards": [
+            {
+                "name": "Aipom",
+                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm190.icon.png",
+                "canBeShiny": false,
+                "combatPower": {
+                    "min": 539,
+                    "max": 578
+                }
+            }
+        ]
+    },
+    {
+        "text": "<span>Use 5 Berries to help catch Pokémon</span>",
+        "rewards": [
+            {
+                "name": "Popplio",
+                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm728.icon.png",
+                "canBeShiny": false,
+                "combatPower": {
+                    "min": 448,
+                    "max": 483
+                }
+            }
+        ]
+    },
+    {
+        "text": "<span>Catch 3 Treecko</span>",
+        "rewards": [
+            {
+                "name": "Treecko",
+                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm252.icon.png",
+                "canBeShiny": false,
+                "combatPower": {
+                    "min": 417,
+                    "max": 451
+                }
+            }
+        ]
+    },
+    {
+        "text": "<span>Catch 5 Pokémon while in a Party</span>",
+        "rewards": [
+            {
+                "name": "Treecko",
+                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm252.icon.png",
+                "canBeShiny": false,
+                "combatPower": {
+                    "min": 417,
+                    "max": 451
+                }
+            }
+        ]
+    },
+    {
+        "text": "<span>Catch 50 Pokémon</span>",
+        "rewards": [
+            {
+                "name": "Treecko",
+                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm252.icon.png",
+                "canBeShiny": false,
+                "combatPower": {
+                    "min": 417,
+                    "max": 451
+                }
+            }
+        ]
+    },
+    {
         "text": "<span>Catch 7 Pokémon</span>",
         "type": "catch",
         "rewards": [

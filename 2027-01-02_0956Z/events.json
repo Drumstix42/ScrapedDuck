@@ -1,1507 +1,5 @@
 [
     {
-        "eventID": "pokemon-champions-celebration-event-2026",
-        "name": "Pokémon Champions Celebration Event 2026",
-        "eventType": "event",
-        "eventTypes": [
-            "event"
-        ],
-        "heading": "Event",
-        "link": "https://leekduck.com/events/pokemon-champions-celebration-event-2026/",
-        "image": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-08-pokemon-champions-celebration-event-2026/pokemon-champions-celebration-event-2026.jpg",
-        "start": null,
-        "end": null,
-        "extraData": {
-            "raidSchedule": [],
-            "raidbattles": {
-                "bosses": [
-                    {
-                        "name": "Bagon",
-                        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_371_00.png",
-                        "canBeShiny": true,
-                        "raidType": "Raid",
-                        "tier": 1
-                    },
-                    {
-                        "name": "Litten",
-                        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm725.icon.png",
-                        "canBeShiny": true,
-                        "raidType": "Raid",
-                        "tier": 1
-                    },
-                    {
-                        "name": "Frigibax",
-                        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm996.icon.png",
-                        "canBeShiny": true,
-                        "raidType": "Raid",
-                        "tier": 1
-                    },
-                    {
-                        "name": "Raichu",
-                        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_026_00.png",
-                        "canBeShiny": true,
-                        "raidType": "Raid",
-                        "tier": 3
-                    },
-                    {
-                        "name": "Garchomp",
-                        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_445_00.png",
-                        "canBeShiny": true,
-                        "raidType": "Raid",
-                        "tier": 3
-                    },
-                    {
-                        "name": "Rillaboom",
-                        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm812.icon.png",
-                        "canBeShiny": true,
-                        "raidType": "Raid",
-                        "tier": 3
-                    },
-                    {
-                        "name": "Latias",
-                        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_380_00.png",
-                        "canBeShiny": true,
-                        "raidType": "Raid",
-                        "tier": 5
-                    },
-                    {
-                        "name": "Latios",
-                        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_381_00.png",
-                        "canBeShiny": true,
-                        "raidType": "Raid",
-                        "tier": 5
-                    },
-                    {
-                        "name": "Heatran",
-                        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_485_00.png",
-                        "canBeShiny": true,
-                        "raidType": "Raid",
-                        "tier": 5
-                    },
-                    {
-                        "name": "Cobalion",
-                        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_638_00.png",
-                        "canBeShiny": true,
-                        "raidType": "Raid",
-                        "tier": 5
-                    },
-                    {
-                        "name": "Terrakion",
-                        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_639_00.png",
-                        "canBeShiny": true,
-                        "raidType": "Raid",
-                        "tier": 5
-                    },
-                    {
-                        "name": "Virizion",
-                        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_640_00.png",
-                        "canBeShiny": true,
-                        "raidType": "Raid",
-                        "tier": 5
-                    },
-                    {
-                        "name": "Regieleki",
-                        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm894.icon.png",
-                        "canBeShiny": true,
-                        "raidType": "Raid",
-                        "tier": 5
-                    },
-                    {
-                        "name": "Regidrago",
-                        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm895.icon.png",
-                        "canBeShiny": true,
-                        "raidType": "Raid",
-                        "tier": 5
-                    }
-                ],
-                "shinies": []
-            },
-            "spotlightSchedule": [],
-            "generic": {
-                "hasSpawns": true,
-                "hasFieldResearchTasks": false
-            },
-            "bonuses": [
-                {
-                    "title": null,
-                    "description": null,
-                    "startTime": null,
-                    "endTime": null,
-                    "items": [
-                        {
-                            "text": "Increased chance to encounter Kecleon at PokéStops",
-                            "image": "https://cdn.leekduck.com/assets/img/events/bonuses/pokestop.png",
-                            "schedule": []
-                        }
-                    ],
-                    "notes": []
-                },
-                {
-                    "title": "Tier 1 Bonus – Starting at Rank 1",
-                    "description": "Reach Major Milestones on your event GO Pass to unlock the following bonuses.",
-                    "startTime": null,
-                    "endTime": null,
-                    "items": [
-                        {
-                            "text": "7× GO Transporter Energy gained per hour to send a Pokémon from Pokémon GO to Pokémon HOME",
-                            "image": "https://cdn.leekduck.com/assets/img/events/bonuses/pokemon_home_transporter.png",
-                            "schedule": []
-                        }
-                    ],
-                    "notes": []
-                },
-                {
-                    "title": "Tier 2 Bonus – Starting at Rank 10",
-                    "description": null,
-                    "startTime": null,
-                    "endTime": null,
-                    "items": [
-                        {
-                            "text": "2× Candy for catching Pokémon*",
-                            "image": "https://cdn.leekduck.com/assets/img/events/bonuses/candy.png",
-                            "schedule": []
-                        }
-                    ],
-                    "notes": [
-                        "*This bonus will not stack with the December Community Day 2026 bonuses."
-                    ]
-                },
-                {
-                    "title": "Tier 3 Bonus – Starting at Rank 20",
-                    "description": null,
-                    "startTime": null,
-                    "endTime": null,
-                    "items": [
-                        {
-                            "text": "3,000 additional XP from completing Raid Battles",
-                            "image": "https://cdn.leekduck.com/assets/img/events/bonuses/xp.png",
-                            "schedule": []
-                        }
-                    ],
-                    "notes": []
-                },
-                {
-                    "title": "Tier 3 Bonus – Starting at Rank 20",
-                    "description": "Upgrade to the GO Pass Deluxe to also get the following bonus:",
-                    "startTime": null,
-                    "endTime": null,
-                    "items": [
-                        {
-                            "text": "GO Pass Deluxe: Receive up to two free Raid Passes per day from spinning Gym Photo Discs",
-                            "image": "https://cdn.leekduck.com/assets/img/events/bonuses/freeraidpass.png",
-                            "schedule": []
-                        }
-                    ],
-                    "notes": [
-                        "Keep an eye out for additional bonus tasks for this GO Pass during the event!"
-                    ]
-                }
-            ],
-            "spawns": [
-                {
-                    "title": "Wild Encounters",
-                    "subtitle": null,
-                    "description": "During the event, Trainers may encounter the following Pokémon and more in the wild.\nIf you’re lucky, you might even encounter the following and others!",
-                    "schedule": [],
-                    "pokemon": [
-                        {
-                            "name": "Charmander",
-                            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_004_00.png",
-                            "canBeShiny": true
-                        },
-                        {
-                            "name": "Porygon",
-                            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_137_00.png",
-                            "canBeShiny": true
-                        },
-                        {
-                            "name": "Mudkip",
-                            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_258_00.png",
-                            "canBeShiny": true
-                        },
-                        {
-                            "name": "Bagon",
-                            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_371_00.png",
-                            "canBeShiny": true
-                        },
-                        {
-                            "name": "Starly",
-                            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_396_00.png",
-                            "canBeShiny": true
-                        },
-                        {
-                            "name": "Cottonee",
-                            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_546_00.png",
-                            "canBeShiny": true
-                        },
-                        {
-                            "name": "Wimpod",
-                            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm767.icon.png",
-                            "canBeShiny": true
-                        },
-                        {
-                            "name": "Grookey",
-                            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm810.icon.png",
-                            "canBeShiny": true
-                        },
-                        {
-                            "name": "Flamigo",
-                            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm973.icon.png",
-                            "canBeShiny": true
-                        },
-                        {
-                            "name": "Grumpig",
-                            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_326_00.png",
-                            "canBeShiny": true
-                        },
-                        {
-                            "name": "Flygon",
-                            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_330_00.png",
-                            "canBeShiny": true
-                        },
-                        {
-                            "name": "Absol",
-                            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_359_00.png",
-                            "canBeShiny": true
-                        },
-                        {
-                            "name": "Gible",
-                            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_443_00.png",
-                            "canBeShiny": true
-                        }
-                    ],
-                    "notes": []
-                }
-            ]
-        }
-    },
-    {
-        "eventID": "max-mondays-2026-12-14",
-        "name": "Dynamax Eevee during Max Monday",
-        "eventType": "max-mondays",
-        "eventTypes": [
-            "max-mondays"
-        ],
-        "heading": "Max Mondays",
-        "link": "https://leekduck.com/events/max-mondays-2026-12-14/",
-        "image": "https://cdn.leekduck.com/assets/img/events/max-battles-kanto.jpg",
-        "start": null,
-        "end": null,
-        "extraData": {
-            "generic": {
-                "hasSpawns": false,
-                "hasFieldResearchTasks": false
-            },
-            "bonuses": [],
-            "spawns": []
-        }
-    },
-    {
-        "eventID": "gbl-daydream-destinations_great-league-mega-edition_mountain-cup-great-league-edition",
-        "name": "Great League: Mega Edition and Mountain Cup: Great League Edition | Daydream Destinations",
-        "eventType": "go-battle-league",
-        "eventTypes": [
-            "go-battle-league"
-        ],
-        "heading": "GO Battle League",
-        "link": "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_mountain-cup-great-league-edition/",
-        "image": "https://cdn.leekduck.com/assets/img/events/gobattle-greatleague-key.jpg",
-        "start": "2026-12-08T21:00:00.000Z",
-        "end": "2026-12-15T21:00:00.000Z",
-        "extraData": {
-            "generic": {
-                "hasSpawns": false,
-                "hasFieldResearchTasks": false
-            },
-            "bonuses": [],
-            "spawns": []
-        }
-    },
-    {
-        "eventID": "mega-gengar-in-mega-raids-december-2026",
-        "name": "Mega Gengar in Mega Raids",
-        "eventType": "raid-battles",
-        "eventTypes": [
-            "raid-battles"
-        ],
-        "heading": "Raid Battles",
-        "link": "https://leekduck.com/events/mega-gengar-in-mega-raids-december-2026/",
-        "image": "https://cdn.leekduck.com/assets/img/events/mega-default.jpg",
-        "start": "2026-12-09T06:00:00.000",
-        "end": "2026-12-15T22:00:00.000",
-        "extraData": {
-            "raidbattles": {
-                "bosses": [
-                    {
-                        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_094_51.png",
-                        "name": "Mega Gengar",
-                        "canBeShiny": true
-                    }
-                ],
-                "shinies": [
-                    {
-                        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_094_00_shiny.png",
-                        "name": "Gengar"
-                    },
-                    {
-                        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_094_51_shiny.png",
-                        "name": "Mega Gengar"
-                    }
-                ]
-            },
-            "generic": {
-                "hasSpawns": false,
-                "hasFieldResearchTasks": false
-            },
-            "bonuses": [],
-            "spawns": []
-        }
-    },
-    {
-        "eventID": "pokemon-champions-celebration-5-star-raid-battles-december-2026",
-        "name": "Pokémon Champions Celebration 5-star Raid Battles",
-        "eventType": "raid-battles",
-        "eventTypes": [
-            "raid-battles"
-        ],
-        "heading": "Raid Battles",
-        "link": "https://leekduck.com/events/pokemon-champions-celebration-5-star-raid-battles-december-2026/",
-        "image": "https://cdn.leekduck.com/assets/img/events/events-default-img.jpg",
-        "start": "2026-12-09T06:00:00.000",
-        "end": "2026-12-15T22:00:00.000",
-        "extraData": {
-            "raidbattles": {
-                "bosses": [
-                    {
-                        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_380_00.png",
-                        "name": "Latias",
-                        "canBeShiny": true
-                    },
-                    {
-                        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_381_00.png",
-                        "name": "Latios",
-                        "canBeShiny": true
-                    },
-                    {
-                        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_485_00.png",
-                        "name": "Heatran",
-                        "canBeShiny": true
-                    },
-                    {
-                        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_638_00.png",
-                        "name": "Cobalion",
-                        "canBeShiny": true
-                    },
-                    {
-                        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_639_00.png",
-                        "name": "Terrakion",
-                        "canBeShiny": true
-                    },
-                    {
-                        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_640_00.png",
-                        "name": "Virizion",
-                        "canBeShiny": true
-                    },
-                    {
-                        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm894.icon.png",
-                        "name": "Regieleki",
-                        "canBeShiny": true
-                    },
-                    {
-                        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm895.icon.png",
-                        "name": "Regidrago",
-                        "canBeShiny": true
-                    }
-                ],
-                "shinies": [
-                    {
-                        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_380_00_shiny.png",
-                        "name": "Latias"
-                    },
-                    {
-                        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_381_00_shiny.png",
-                        "name": "Latios"
-                    },
-                    {
-                        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_485_00_shiny.png",
-                        "name": "Heatran"
-                    },
-                    {
-                        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_638_00_shiny.png",
-                        "name": "Cobalion"
-                    },
-                    {
-                        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_639_00_shiny.png",
-                        "name": "Terrakion"
-                    },
-                    {
-                        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_640_00_shiny.png",
-                        "name": "Virizion"
-                    },
-                    {
-                        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm894.s.icon.png",
-                        "name": "Regieleki"
-                    },
-                    {
-                        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm895.s.icon.png",
-                        "name": "Regidrago"
-                    }
-                ]
-            },
-            "generic": {
-                "hasSpawns": false,
-                "hasFieldResearchTasks": false
-            },
-            "bonuses": [],
-            "spawns": []
-        }
-    },
-    {
-        "eventID": "raidhour20261216",
-        "name": "Ho-Oh Raid Hour",
-        "eventType": "raid-hour",
-        "eventTypes": [
-            "raid-hour"
-        ],
-        "heading": "Raid Hour",
-        "link": "https://leekduck.com/events/raidhour20261216/",
-        "image": "https://cdn.leekduck.com/assets/img/events/raidhour.jpg",
-        "start": "2026-12-16T18:00:00.000",
-        "end": "2026-12-16T19:00:00.000",
-        "extraData": {
-            "raidSchedule": [],
-            "raidbattles": {
-                "bosses": [],
-                "shinies": []
-            },
-            "spotlightSchedule": [],
-            "generic": {
-                "hasSpawns": false,
-                "hasFieldResearchTasks": false
-            },
-            "bonuses": [],
-            "spawns": []
-        }
-    },
-    {
-        "eventID": "minior-showers-geminids-2026",
-        "name": "Minior Showers: Geminids 2026",
-        "eventType": "event",
-        "eventTypes": [
-            "event"
-        ],
-        "heading": "Event",
-        "link": "https://leekduck.com/events/minior-showers-geminids-2026/",
-        "image": "https://cdn.leekduck.com/assets/img/events/minior-showers-2026.jpg",
-        "start": "2026-12-11T17:00:00.000",
-        "end": "2026-12-16T23:59:00.000",
-        "extraData": {
-            "raidSchedule": [],
-            "raidbattles": {
-                "bosses": [],
-                "shinies": []
-            },
-            "spotlightSchedule": [],
-            "generic": {
-                "hasSpawns": true,
-                "hasFieldResearchTasks": false
-            },
-            "bonuses": [
-                {
-                    "title": null,
-                    "description": null,
-                    "startTime": null,
-                    "endTime": null,
-                    "items": [
-                        {
-                            "text": "Increased Stardust for catching Minior",
-                            "image": "https://cdn.leekduck.com/assets/img/events/bonuses/stardust.png",
-                            "schedule": []
-                        },
-                        {
-                            "text": "Increased chance to encounter Minior from 5:00 p.m. to 9:00 p.m. local time each day",
-                            "image": "https://cdn.leekduck.com/assets/img/events/bonuses/wildgrass.png",
-                            "schedule": [
-                                {
-                                    "startDate": null,
-                                    "startTime": "5:00 p.m.",
-                                    "endDate": null,
-                                    "endTime": "9:00 p.m.",
-                                    "allDay": false,
-                                    "everyDay": true
-                                }
-                            ]
-                        }
-                    ],
-                    "notes": []
-                }
-            ],
-            "spawns": [
-                {
-                    "title": "Wild Encounters",
-                    "subtitle": null,
-                    "description": "You may encounter Minior in its Meteor Form in the wild during the event. You’ll receive 1,000 Stardust for catching Minior.",
-                    "schedule": [
-                        {
-                            "startDate": null,
-                            "startTime": "5:00 p.m.",
-                            "endDate": null,
-                            "endTime": "9:00 p.m.",
-                            "allDay": false,
-                            "everyDay": true
-                        }
-                    ],
-                    "pokemon": [
-                        {
-                            "name": "Minior (Red Core)",
-                            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/poke_capture_0774_007_uk_n_00000000_f_n.png",
-                            "canBeShiny": false
-                        },
-                        {
-                            "name": "Minior (Blue Core)",
-                            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/poke_capture_0774_011_uk_n_00000000_f_n.png",
-                            "canBeShiny": false
-                        }
-                    ],
-                    "notes": [
-                        "Minior encounters are more likely from 5:00 p.m. to 9:00 p.m. local time each day.",
-                        "Minior (Yellow Core) may also appear in the wild during the Geminids. Minior (Green Core) is another possibility, and its availability remains unconfirmed."
-                    ]
-                }
-            ]
-        }
-    },
-    {
-        "eventID": "pokemonspotlighthour2026-12-17",
-        "name": "Bergmite Spotlight Hour",
-        "eventType": "pokemon-spotlight-hour",
-        "eventTypes": [
-            "pokemon-spotlight-hour"
-        ],
-        "heading": "Pokémon Spotlight Hour",
-        "link": "https://leekduck.com/events/pokemonspotlighthour2026-12-17/",
-        "image": "https://cdn.leekduck.com/assets/img/events/pokemonspotlighthour.jpg",
-        "start": "2026-12-17T18:00:00.000",
-        "end": "2026-12-17T19:00:00.000",
-        "extraData": {
-            "spotlight": {
-                "name": "Bergmite",
-                "canBeShiny": true,
-                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm712.icon.png",
-                "bonus": "2× Evolution XP",
-                "list": [
-                    {
-                        "name": "Bergmite",
-                        "canBeShiny": true,
-                        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm712.icon.png"
-                    }
-                ]
-            },
-            "generic": {
-                "hasSpawns": true,
-                "hasFieldResearchTasks": false
-            },
-            "bonuses": [
-                {
-                    "title": null,
-                    "description": null,
-                    "startTime": null,
-                    "endTime": null,
-                    "items": [
-                        {
-                            "text": "2× Evolution XP",
-                            "image": "",
-                            "schedule": []
-                        }
-                    ],
-                    "notes": []
-                }
-            ],
-            "spawns": [
-                {
-                    "title": null,
-                    "subtitle": null,
-                    "description": "The following Pokémon will appear more frequently in the wild.",
-                    "schedule": [],
-                    "pokemon": [
-                        {
-                            "name": "Bergmite",
-                            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm712.icon.png",
-                            "canBeShiny": true
-                        }
-                    ],
-                    "notes": []
-                }
-            ]
-        }
-    },
-    {
-        "eventID": "clone-special-raid-day-2026",
-        "name": "Clone Special Raid Day",
-        "eventType": "raid-day",
-        "eventTypes": [
-            "raid-day"
-        ],
-        "heading": "Raid Day",
-        "link": "https://leekduck.com/events/clone-special-raid-day-2026/",
-        "image": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-19-clone-special-raid-day-2026/clone-special-raid-day-2026.jpg",
-        "start": "2026-12-19T00:00:00.000",
-        "end": "2026-12-19T23:59:00.000",
-        "extraData": {
-            "raidSchedule": [
-                {
-                    "date": "Saturday",
-                    "time": "6:00 a.m. to 2:00 p.m.",
-                    "label": "Clone Pokémon",
-                    "bosses": [
-                        {
-                            "name": "Clone Pikachu",
-                            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_pm0025_00_pgo_copy2019.png",
-                            "canBeShiny": false,
-                            "raidType": "Raid",
-                            "tier": 1
-                        },
-                        {
-                            "name": "Clone Venusaur",
-                            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_pm0003_00_pgo_copy2019.png",
-                            "canBeShiny": false,
-                            "raidType": "Raid",
-                            "tier": 3
-                        },
-                        {
-                            "name": "Clone Charizard",
-                            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_pm0006_00_pgo_copy2019.png",
-                            "canBeShiny": false,
-                            "raidType": "Raid",
-                            "tier": 3
-                        },
-                        {
-                            "name": "Clone Blastoise",
-                            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_pm0009_00_pgo_copy2019.png",
-                            "canBeShiny": false,
-                            "raidType": "Raid",
-                            "tier": 3
-                        }
-                    ],
-                    "raidHours": [],
-                    "bonuses": []
-                },
-                {
-                    "date": "Saturday",
-                    "time": "2:00 p.m. to 5:00 p.m.",
-                    "label": "Armored Mewtwo",
-                    "bosses": [
-                        {
-                            "name": "Armored Mewtwo",
-                            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_pm0150_00_pgo_a.png",
-                            "canBeShiny": false,
-                            "raidType": "Raid",
-                            "tier": 5
-                        }
-                    ],
-                    "raidHours": [],
-                    "bonuses": []
-                },
-                {
-                    "date": "Saturday",
-                    "time": "5:00 p.m. to 9:00 p.m.",
-                    "label": "Clone Pokémon",
-                    "bosses": [
-                        {
-                            "name": "Clone Pikachu",
-                            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_pm0025_00_pgo_copy2019.png",
-                            "canBeShiny": false,
-                            "raidType": "Raid",
-                            "tier": 1
-                        },
-                        {
-                            "name": "Clone Venusaur",
-                            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_pm0003_00_pgo_copy2019.png",
-                            "canBeShiny": false,
-                            "raidType": "Raid",
-                            "tier": 3
-                        },
-                        {
-                            "name": "Clone Charizard",
-                            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_pm0006_00_pgo_copy2019.png",
-                            "canBeShiny": false,
-                            "raidType": "Raid",
-                            "tier": 3
-                        },
-                        {
-                            "name": "Clone Blastoise",
-                            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_pm0009_00_pgo_copy2019.png",
-                            "canBeShiny": false,
-                            "raidType": "Raid",
-                            "tier": 3
-                        }
-                    ],
-                    "raidHours": [],
-                    "bonuses": []
-                }
-            ],
-            "raidbattles": {
-                "bosses": [
-                    {
-                        "name": "Clone Pikachu",
-                        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_pm0025_00_pgo_copy2019.png",
-                        "canBeShiny": false,
-                        "raidType": "Raid",
-                        "tier": 1
-                    },
-                    {
-                        "name": "Clone Venusaur",
-                        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_pm0003_00_pgo_copy2019.png",
-                        "canBeShiny": false,
-                        "raidType": "Raid",
-                        "tier": 3
-                    },
-                    {
-                        "name": "Clone Charizard",
-                        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_pm0006_00_pgo_copy2019.png",
-                        "canBeShiny": false,
-                        "raidType": "Raid",
-                        "tier": 3
-                    },
-                    {
-                        "name": "Clone Blastoise",
-                        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_pm0009_00_pgo_copy2019.png",
-                        "canBeShiny": false,
-                        "raidType": "Raid",
-                        "tier": 3
-                    },
-                    {
-                        "name": "Armored Mewtwo",
-                        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_pm0150_00_pgo_a.png",
-                        "canBeShiny": false,
-                        "raidType": "Raid",
-                        "tier": 5
-                    }
-                ],
-                "shinies": []
-            },
-            "spotlightSchedule": [],
-            "generic": {
-                "hasSpawns": false,
-                "hasFieldResearchTasks": false
-            },
-            "bonuses": [
-                {
-                    "title": null,
-                    "description": null,
-                    "startTime": null,
-                    "endTime": null,
-                    "items": [
-                        {
-                            "text": "Remote Raid limit increased to 20 from Friday, December 18, at 2:00 a.m. to Sunday, December 20, 2026, at 1:59 a.m. PST",
-                            "image": "https://cdn.leekduck.com/assets/img/events/bonuses/remoteraidpass.png",
-                            "schedule": [
-                                {
-                                    "startDate": "Friday, December 18",
-                                    "startTime": "2:00 a.m.",
-                                    "endDate": "Sunday, December 20, 2026",
-                                    "endTime": "1:59 a.m.",
-                                    "allDay": false,
-                                    "everyDay": false
-                                }
-                            ]
-                        },
-                        {
-                            "text": "Receive up to six free Raid Passes from spinning Gym Photo Discs from 12:00 a.m. to 11:59 p.m. local time",
-                            "image": "https://cdn.leekduck.com/assets/img/events/bonuses/freeraidpass.png",
-                            "schedule": [
-                                {
-                                    "startDate": null,
-                                    "startTime": "12:00 a.m.",
-                                    "endDate": null,
-                                    "endTime": "11:59 p.m.",
-                                    "allDay": false,
-                                    "everyDay": true
-                                }
-                            ]
-                        }
-                    ],
-                    "notes": []
-                },
-                {
-                    "title": "Event Ticket",
-                    "description": "An optional US$4.99 ticket (or local equivalent) grants these bonuses on December 19, 2026 from 12:00 a.m. to 11:59 p.m. local time.",
-                    "startTime": "12:00 a.m.",
-                    "endTime": "11:59 p.m.",
-                    "items": [
-                        {
-                            "text": "Receive up to 14 Raid Passes from spinning Gym Photo Discs",
-                            "image": "https://cdn.leekduck.com/assets/img/events/bonuses/freeraidpass.png",
-                            "schedule": []
-                        },
-                        {
-                            "text": "Increased chance to get Rare Candy XL from Raid Battles",
-                            "image": "https://cdn.leekduck.com/assets/img/events/bonuses/rarecandyxl.png",
-                            "schedule": []
-                        },
-                        {
-                            "text": "50% more XP from Raid Battles",
-                            "image": "https://cdn.leekduck.com/assets/img/events/bonuses/xp.png",
-                            "schedule": []
-                        },
-                        {
-                            "text": "2× Stardust from Raid Battles",
-                            "image": "https://cdn.leekduck.com/assets/img/events/bonuses/stardust2x.png",
-                            "schedule": []
-                        }
-                    ],
-                    "notes": [
-                        "Tickets can be gifted to Great Friends or higher. Purchases, including gifts, are non-refundable, subject to applicable law and the Terms of Service. Tickets cannot be purchased with PokéCoins.",
-                        "The in-game ticket is available until December 19, 2026 at 11:59 p.m. local time."
-                    ]
-                }
-            ],
-            "spawns": []
-        }
-    },
-    {
-        "eventID": "choose-your-path-daydream-destinations-2026-12-15",
-        "name": "Choose Your Path: Daydream Destinations (December 15, 2026)",
-        "eventType": "choose-your-path",
-        "eventTypes": [
-            "choose-your-path"
-        ],
-        "heading": "Choose Your Path",
-        "link": "https://leekduck.com/events/choose-your-path-daydream-destinations-2026-12-15/",
-        "image": "https://cdn.leekduck.com/assets/img/events/choose-your-path-daydream-destinations-2026.jpg",
-        "start": "2026-12-15T10:00:00.000",
-        "end": "2026-12-21T20:00:00.000",
-        "extraData": {
-            "generic": {
-                "hasSpawns": false,
-                "hasFieldResearchTasks": false
-            },
-            "bonuses": [],
-            "spawns": []
-        }
-    },
-    {
-        "eventID": "max-mondays-2026-12-21",
-        "name": "Dynamax Alolan Sandshrew during Max Monday",
-        "eventType": "max-mondays",
-        "eventTypes": [
-            "max-mondays"
-        ],
-        "heading": "Max Mondays",
-        "link": "https://leekduck.com/events/max-mondays-2026-12-21/",
-        "image": "https://cdn.leekduck.com/assets/img/events/max-battles-kanto.jpg",
-        "start": "2026-12-21T06:00:00.000",
-        "end": "2026-12-21T21:00:00.000",
-        "extraData": {
-            "generic": {
-                "hasSpawns": false,
-                "hasFieldResearchTasks": false
-            },
-            "bonuses": [],
-            "spawns": []
-        }
-    },
-    {
-        "eventID": "gbl-daydream-destinations_ultra-league-mega-edition_holiday-cup-great-league-edition",
-        "name": "Ultra League: Mega Edition and Holiday Cup: Great League Edition | Daydream Destinations",
-        "eventType": "go-battle-league",
-        "eventTypes": [
-            "go-battle-league"
-        ],
-        "heading": "GO Battle League",
-        "link": "https://leekduck.com/events/gbl-daydream-destinations_ultra-league-mega-edition_holiday-cup-great-league-edition/",
-        "image": "https://cdn.leekduck.com/assets/img/events/go-battle-league-ultra-league-machamp-swampert.jpg",
-        "start": "2026-12-15T21:00:00.000Z",
-        "end": "2026-12-22T21:00:00.000Z",
-        "extraData": {
-            "generic": {
-                "hasSpawns": false,
-                "hasFieldResearchTasks": false
-            },
-            "bonuses": [],
-            "spawns": []
-        }
-    },
-    {
-        "eventID": "ho-oh-in-5-star-raid-battles-december-2026",
-        "name": "Ho-Oh in 5-star Raid Battles",
-        "eventType": "raid-battles",
-        "eventTypes": [
-            "raid-battles"
-        ],
-        "heading": "Raid Battles",
-        "link": "https://leekduck.com/events/ho-oh-in-5-star-raid-battles-december-2026/",
-        "image": "https://cdn.leekduck.com/assets/img/events/hooh.jpg",
-        "start": "2026-12-16T06:00:00.000",
-        "end": "2026-12-22T22:00:00.000",
-        "extraData": {
-            "raidbattles": {
-                "bosses": [
-                    {
-                        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_250_00.png",
-                        "name": "Ho-Oh",
-                        "canBeShiny": true
-                    }
-                ],
-                "shinies": [
-                    {
-                        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_250_00_shiny.png",
-                        "name": "Ho-Oh"
-                    }
-                ]
-            },
-            "generic": {
-                "hasSpawns": false,
-                "hasFieldResearchTasks": false
-            },
-            "bonuses": [],
-            "spawns": []
-        }
-    },
-    {
-        "eventID": "mega-skarmory-in-mega-raids-december-2026",
-        "name": "Mega Skarmory in Mega Raids",
-        "eventType": "raid-battles",
-        "eventTypes": [
-            "raid-battles"
-        ],
-        "heading": "Raid Battles",
-        "link": "https://leekduck.com/events/mega-skarmory-in-mega-raids-december-2026/",
-        "image": "https://cdn.leekduck.com/assets/img/events/mega-default.jpg",
-        "start": "2026-12-16T06:00:00.000",
-        "end": "2026-12-22T22:00:00.000",
-        "extraData": {
-            "raidbattles": {
-                "bosses": [
-                    {
-                        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/Mega%20Skarmory.png",
-                        "name": "Mega Skarmory",
-                        "canBeShiny": true
-                    }
-                ],
-                "shinies": [
-                    {
-                        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_227_00_shiny.png",
-                        "name": "Skarmory"
-                    },
-                    {
-                        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/Shiny%20Mega%20Skarmory.png",
-                        "name": "Mega Skarmory"
-                    }
-                ]
-            },
-            "generic": {
-                "hasSpawns": false,
-                "hasFieldResearchTasks": false
-            },
-            "bonuses": [],
-            "spawns": []
-        }
-    },
-    {
-        "eventID": "raidhour20261223",
-        "name": "Lugia Raid Hour",
-        "eventType": "raid-hour",
-        "eventTypes": [
-            "raid-hour"
-        ],
-        "heading": "Raid Hour",
-        "link": "https://leekduck.com/events/raidhour20261223/",
-        "image": "https://cdn.leekduck.com/assets/img/events/raidhour.jpg",
-        "start": "2026-12-23T18:00:00.000",
-        "end": "2026-12-23T19:00:00.000",
-        "extraData": {
-            "raidSchedule": [],
-            "raidbattles": {
-                "bosses": [],
-                "shinies": []
-            },
-            "spotlightSchedule": [],
-            "generic": {
-                "hasSpawns": false,
-                "hasFieldResearchTasks": false
-            },
-            "bonuses": [],
-            "spawns": []
-        }
-    },
-    {
-        "eventID": "pokemonspotlighthour2026-12-24",
-        "name": "Delibird Spotlight Hour",
-        "eventType": "pokemon-spotlight-hour",
-        "eventTypes": [
-            "pokemon-spotlight-hour"
-        ],
-        "heading": "Pokémon Spotlight Hour",
-        "link": "https://leekduck.com/events/pokemonspotlighthour2026-12-24/",
-        "image": "https://cdn.leekduck.com/assets/img/events/pokemonspotlighthour.jpg",
-        "start": "2026-12-24T18:00:00.000",
-        "end": "2026-12-24T19:00:00.000",
-        "extraData": {
-            "spotlight": {
-                "name": "Delibird",
-                "canBeShiny": true,
-                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_225_00.png",
-                "bonus": "2× Catch XP",
-                "list": [
-                    {
-                        "name": "Delibird",
-                        "canBeShiny": true,
-                        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_225_00.png"
-                    }
-                ]
-            },
-            "generic": {
-                "hasSpawns": true,
-                "hasFieldResearchTasks": false
-            },
-            "bonuses": [
-                {
-                    "title": null,
-                    "description": null,
-                    "startTime": null,
-                    "endTime": null,
-                    "items": [
-                        {
-                            "text": "2× Catch XP",
-                            "image": "",
-                            "schedule": []
-                        }
-                    ],
-                    "notes": []
-                }
-            ],
-            "spawns": [
-                {
-                    "title": null,
-                    "subtitle": null,
-                    "description": "The following Pokémon will appear more frequently in the wild.",
-                    "schedule": [],
-                    "pokemon": [
-                        {
-                            "name": "Delibird",
-                            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_225_00.png",
-                            "canBeShiny": true
-                        }
-                    ],
-                    "notes": []
-                }
-            ]
-        }
-    },
-    {
-        "eventID": "chingling-hatch-day-2026",
-        "name": "Chingling Hatch Day",
-        "eventType": "event",
-        "eventTypes": [
-            "event"
-        ],
-        "heading": "Event",
-        "link": "https://leekduck.com/events/chingling-hatch-day-2026/",
-        "image": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-26-chingling-hatch-day-2026/chingling-hatch-day-2026.jpg",
-        "start": "2026-12-26T11:00:00.000",
-        "end": "2026-12-26T17:00:00.000",
-        "extraData": {
-            "raidSchedule": [],
-            "raidbattles": {
-                "bosses": [],
-                "shinies": []
-            },
-            "spotlightSchedule": [],
-            "generic": {
-                "hasSpawns": false,
-                "hasFieldResearchTasks": false
-            },
-            "bonuses": [
-                {
-                    "title": null,
-                    "description": null,
-                    "startTime": null,
-                    "endTime": null,
-                    "items": [
-                        {
-                            "text": "2× Candy from hatching Eggs*",
-                            "image": "https://cdn.leekduck.com/assets/img/events/bonuses/candy.png",
-                            "schedule": []
-                        },
-                        {
-                            "text": "1/2 Egg Hatch Distance*",
-                            "image": "https://cdn.leekduck.com/assets/img/events/bonuses/eggdistance.png",
-                            "schedule": []
-                        },
-                        {
-                            "text": "Increased chance of hatching Shiny Chingling",
-                            "image": "https://cdn.leekduck.com/assets/img/events/bonuses/none.png",
-                            "schedule": []
-                        },
-                        {
-                            "text": "Increased chance of receiving 2 km Eggs from spinning PokéStops",
-                            "image": "https://cdn.leekduck.com/assets/img/events/bonuses/egg2km.png",
-                            "schedule": []
-                        }
-                    ],
-                    "notes": [
-                        "*These bonuses do not stack with bonuses from other Pokémon GO events or GO Passes."
-                    ]
-                },
-                {
-                    "title": "Ticketed Bonus",
-                    "description": "The optional paid Timed Research ticket grants the following bonus during the event.",
-                    "startTime": null,
-                    "endTime": null,
-                    "items": [
-                        {
-                            "text": "1/4 Egg Hatch Distance*",
-                            "image": "https://cdn.leekduck.com/assets/img/events/bonuses/eggdistance.png",
-                            "schedule": []
-                        }
-                    ],
-                    "notes": [
-                        "*This bonus does not stack with bonuses from other Pokémon GO events or GO Passes."
-                    ]
-                }
-            ],
-            "spawns": []
-        }
-    },
-    {
-        "eventID": "winter-holiday-2026",
-        "name": "Winter Holiday 2026",
-        "eventType": "event",
-        "eventTypes": [
-            "event"
-        ],
-        "heading": "Event",
-        "link": "https://leekduck.com/events/winter-holiday-2026/",
-        "image": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-22-winter-holiday-2026/winter-holiday-2026.jpg",
-        "start": "2026-12-22T10:00:00.000",
-        "end": "2026-12-28T20:00:00.000",
-        "extraData": {
-            "raidSchedule": [],
-            "raidbattles": {
-                "bosses": [
-                    {
-                        "name": "Holiday Attire Dedenne",
-                        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm702.cWINTER_2024.icon.png",
-                        "canBeShiny": true,
-                        "raidType": "Raid",
-                        "tier": 1
-                    },
-                    {
-                        "name": "Holiday Wooloo",
-                        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm831.cHOLIDAY_2024.icon.png",
-                        "canBeShiny": true,
-                        "raidType": "Raid",
-                        "tier": 1
-                    },
-                    {
-                        "name": "Rolycoly",
-                        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm837.icon.png",
-                        "canBeShiny": true,
-                        "raidType": "Raid",
-                        "tier": 1
-                    },
-                    {
-                        "name": "Winter Attire Sudowoodo",
-                        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm185.fWINTER_2025.icon.png",
-                        "canBeShiny": true,
-                        "raidType": "Raid",
-                        "tier": 3
-                    },
-                    {
-                        "name": "Winter Attire Tangrowth",
-                        "image": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-22-winter-holiday-2026/winter-attire-tangrowth-temp.png",
-                        "canBeShiny": true,
-                        "raidType": "Raid",
-                        "tier": 3
-                    },
-                    {
-                        "name": "Winter Attire Charjabug",
-                        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm737.fWINTER_2025.icon.png",
-                        "canBeShiny": true,
-                        "raidType": "Raid",
-                        "tier": 3
-                    },
-                    {
-                        "name": "Winter Attire Clodsire",
-                        "image": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-22-winter-holiday-2026/winter-attire-clodsire-temp.png",
-                        "canBeShiny": true,
-                        "raidType": "Raid",
-                        "tier": 3
-                    }
-                ],
-                "shinies": []
-            },
-            "spotlightSchedule": [],
-            "generic": {
-                "hasSpawns": true,
-                "hasFieldResearchTasks": false
-            },
-            "bonuses": [
-                {
-                    "title": "Tier 1 – Starting at Rank 1",
-                    "description": "Reach Major Milestones on GO Pass: Winter Holiday to unlock these bonuses.",
-                    "startTime": null,
-                    "endTime": null,
-                    "items": [
-                        {
-                            "text": "1/2 Egg Hatch Distance when Eggs are placed in an Incubator during the event",
-                            "image": "https://cdn.leekduck.com/assets/img/events/bonuses/eggdistance.png",
-                            "schedule": []
-                        }
-                    ],
-                    "notes": []
-                },
-                {
-                    "title": "Tier 1 – Starting at Rank 1",
-                    "description": null,
-                    "startTime": null,
-                    "endTime": null,
-                    "items": [
-                        {
-                            "text": "GO Pass Deluxe: 2× Stardust from opening Gifts",
-                            "image": "https://cdn.leekduck.com/assets/img/events/bonuses/stardust2x.png",
-                            "schedule": []
-                        }
-                    ],
-                    "notes": []
-                },
-                {
-                    "title": "Tier 2 – Starting at Rank 20",
-                    "description": null,
-                    "startTime": null,
-                    "endTime": null,
-                    "items": [
-                        {
-                            "text": "1.5× XP from Raid Battles",
-                            "image": "https://cdn.leekduck.com/assets/img/events/bonuses/xp.png",
-                            "schedule": []
-                        }
-                    ],
-                    "notes": []
-                },
-                {
-                    "title": "Tier 2 – Starting at Rank 20",
-                    "description": null,
-                    "startTime": null,
-                    "endTime": null,
-                    "items": [
-                        {
-                            "text": "GO Pass Deluxe: One additional free Raid Pass per day from spinning Gym Photo Discs",
-                            "image": "https://cdn.leekduck.com/assets/img/events/bonuses/freeraidpass.png",
-                            "schedule": []
-                        }
-                    ],
-                    "notes": [
-                        "Additional GO Pass tasks become available on December 25, 2026 at 10 am local time."
-                    ]
-                }
-            ],
-            "spawns": [
-                {
-                    "title": "Wild Encounters",
-                    "subtitle": null,
-                    "description": "Look for these Pokémon and other event-themed encounters in the wild.\nYou might also encounter Tangela wearing holiday attire and Paldean Wooper wearing holiday attire!",
-                    "schedule": [],
-                    "pokemon": [
-                        {
-                            "name": "Holiday Delibird",
-                            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm225.fWINTER_2020.icon.png",
-                            "canBeShiny": true
-                        },
-                        {
-                            "name": "Vanillite",
-                            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_582_00.png",
-                            "canBeShiny": true
-                        },
-                        {
-                            "name": "Cryogonal",
-                            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_615_00.png",
-                            "canBeShiny": true
-                        },
-                        {
-                            "name": "Winter Attire Tangela",
-                            "image": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-22-winter-holiday-2026/winter-attire-tangela-temp.png",
-                            "canBeShiny": true
-                        },
-                        {
-                            "name": "Winter Attire Paldean Wooper",
-                            "image": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-22-winter-holiday-2026/winter-attire-paldean-wooper-temp.png",
-                            "canBeShiny": true
-                        }
-                    ],
-                    "notes": []
-                }
-            ]
-        }
-    },
-    {
-        "eventID": "holiday-gift-timed-research",
-        "name": "Holiday Gift Timed Research",
-        "eventType": "timed-research",
-        "eventTypes": [
-            "timed-research"
-        ],
-        "heading": "Timed Research",
-        "link": "https://leekduck.com/events/holiday-gift-timed-research/",
-        "image": "https://cdn.leekduck.com/assets/img/events/winter-timed-research.jpg",
-        "start": "2026-12-25T00:00:00.000",
-        "end": "2026-12-28T20:00:00.000",
-        "extraData": {
-            "generic": {
-                "hasSpawns": false,
-                "hasFieldResearchTasks": false
-            },
-            "bonuses": [],
-            "spawns": []
-        }
-    },
-    {
-        "eventID": "max-mondays-2026-12-28",
-        "name": "Dynamax Magikarp during Max Monday",
-        "eventType": "max-mondays",
-        "eventTypes": [
-            "max-mondays"
-        ],
-        "heading": "Max Mondays",
-        "link": "https://leekduck.com/events/max-mondays-2026-12-28/",
-        "image": "https://cdn.leekduck.com/assets/img/events/max-battles-kanto.jpg",
-        "start": "2026-12-28T06:00:00.000",
-        "end": "2026-12-28T21:00:00.000",
-        "extraData": {
-            "generic": {
-                "hasSpawns": false,
-                "hasFieldResearchTasks": false
-            },
-            "bonuses": [],
-            "spawns": []
-        }
-    },
-    {
-        "eventID": "gbl-daydream-destinations_master-league-mega-edition_holiday-cup-great-league-edition",
-        "name": "Master League: Mega Edition and Holiday Cup: Great League Edition | Daydream Destinations",
-        "eventType": "go-battle-league",
-        "eventTypes": [
-            "go-battle-league"
-        ],
-        "heading": "GO Battle League",
-        "link": "https://leekduck.com/events/gbl-daydream-destinations_master-league-mega-edition_holiday-cup-great-league-edition/",
-        "image": "https://cdn.leekduck.com/assets/img/events/gobattleleague-master-key.jpg",
-        "start": "2026-12-22T21:00:00.000Z",
-        "end": "2026-12-29T21:00:00.000Z",
-        "extraData": {
-            "generic": {
-                "hasSpawns": false,
-                "hasFieldResearchTasks": false
-            },
-            "bonuses": [],
-            "spawns": []
-        }
-    },
-    {
-        "eventID": "lugia-in-5-star-raid-battles-december-2026",
-        "name": "Lugia in 5-star Raid Battles",
-        "eventType": "raid-battles",
-        "eventTypes": [
-            "raid-battles"
-        ],
-        "heading": "Raid Battles",
-        "link": "https://leekduck.com/events/lugia-in-5-star-raid-battles-december-2026/",
-        "image": "https://cdn.leekduck.com/assets/img/events/lugia-raids.jpg",
-        "start": "2026-12-23T06:00:00.000",
-        "end": "2026-12-29T22:00:00.000",
-        "extraData": {
-            "raidbattles": {
-                "bosses": [
-                    {
-                        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_249_00.png",
-                        "name": "Lugia",
-                        "canBeShiny": true
-                    }
-                ],
-                "shinies": [
-                    {
-                        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_249_00_shiny.png",
-                        "name": "Lugia"
-                    }
-                ]
-            },
-            "generic": {
-                "hasSpawns": false,
-                "hasFieldResearchTasks": false
-            },
-            "bonuses": [],
-            "spawns": []
-        }
-    },
-    {
-        "eventID": "mega-glalie-in-mega-raids-december-2026",
-        "name": "Mega Glalie in Mega Raids",
-        "eventType": "raid-battles",
-        "eventTypes": [
-            "raid-battles"
-        ],
-        "heading": "Raid Battles",
-        "link": "https://leekduck.com/events/mega-glalie-in-mega-raids-december-2026/",
-        "image": "https://cdn.leekduck.com/assets/img/events/mega-default.jpg",
-        "start": "2026-12-23T06:00:00.000",
-        "end": "2026-12-29T22:00:00.000",
-        "extraData": {
-            "raidbattles": {
-                "bosses": [
-                    {
-                        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm362.fMEGA.icon.png",
-                        "name": "Mega Glalie",
-                        "canBeShiny": true
-                    }
-                ],
-                "shinies": [
-                    {
-                        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_362_00_shiny.png",
-                        "name": "Glalie"
-                    },
-                    {
-                        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm362.fMEGA.s.icon.png",
-                        "name": "Mega Glalie"
-                    }
-                ]
-            },
-            "generic": {
-                "hasSpawns": false,
-                "hasFieldResearchTasks": false
-            },
-            "bonuses": [],
-            "spawns": []
-        }
-    },
-    {
-        "eventID": "raidhour20261230",
-        "name": "Tornadus (Therian Forme), Thundurus (Therian Forme), and Landorus (Therian Forme) Raid Hour",
-        "eventType": "raid-hour",
-        "eventTypes": [
-            "raid-hour"
-        ],
-        "heading": "Raid Hour",
-        "link": "https://leekduck.com/events/raidhour20261230/",
-        "image": "https://cdn.leekduck.com/assets/img/events/raidhour.jpg",
-        "start": "2026-12-30T18:00:00.000",
-        "end": "2026-12-30T19:00:00.000",
-        "extraData": {
-            "raidSchedule": [],
-            "raidbattles": {
-                "bosses": [],
-                "shinies": []
-            },
-            "spotlightSchedule": [],
-            "generic": {
-                "hasSpawns": false,
-                "hasFieldResearchTasks": false
-            },
-            "bonuses": [],
-            "spawns": []
-        }
-    },
-    {
         "eventID": "pokemonspotlighthour2026-12-31",
         "name": "Plusle and Minun Spotlight Hour",
         "eventType": "pokemon-spotlight-hour",
@@ -1511,8 +9,8 @@
         "heading": "Pokémon Spotlight Hour",
         "link": "https://leekduck.com/events/pokemonspotlighthour2026-12-31/",
         "image": "https://cdn.leekduck.com/assets/img/events/pokemonspotlighthour.jpg",
-        "start": "2026-12-31T18:00:00.000",
-        "end": "2026-12-31T19:00:00.000",
+        "start": null,
+        "end": null,
         "extraData": {
             "spotlight": {
                 "name": "Plusle and Minun",
@@ -1580,8 +78,8 @@
         "heading": "Timed Research",
         "link": "https://leekduck.com/events/duolingo-timed-research-2026/",
         "image": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-11-17-duolingo-timed-research-2026/duolingo-timed-research-2026.jpg",
-        "start": "2026-11-17T10:00:00.000",
-        "end": "2026-12-31T23:59:00.000",
+        "start": null,
+        "end": null,
         "extraData": {
             "generic": {
                 "hasSpawns": false,
@@ -1649,7 +147,7 @@
                 ],
                 "specialresearch": [
                     {
-                        "name": "Treecko Community Day Classic (1/3)",
+                        "name": "Community Day Classic: Treecko (1/3)",
                         "step": 1,
                         "tasks": [
                             {
@@ -1711,7 +209,7 @@
                         ]
                     },
                     {
-                        "name": "Treecko Community Day Classic (2/3)",
+                        "name": "Community Day Classic: Treecko (2/3)",
                         "step": 2,
                         "tasks": [
                             {
@@ -1773,7 +271,7 @@
                         ]
                     },
                     {
-                        "name": "Treecko Community Day Classic (3/3)",
+                        "name": "Community Day Classic: Treecko (3/3)",
                         "step": 3,
                         "tasks": [
                             {
@@ -1975,18 +473,8 @@
                     "endTime": null,
                     "items": [
                         {
-                            "text": "Increased chance to encounter Shiny Abra",
+                            "text": "Increased chance to encounter Shiny Abra, Shiny Aipom, and Shiny Popplio from Field Research and Timed Research",
                             "image": "https://cdn.leekduck.com/assets/img/events/bonuses/none.png",
-                            "schedule": []
-                        },
-                        {
-                            "text": "Shiny Aipom",
-                            "image": "",
-                            "schedule": []
-                        },
-                        {
-                            "text": "and Shiny Popplio from Field Research and Timed Research",
-                            "image": "",
                             "schedule": []
                         }
                     ],
@@ -2260,21 +748,29 @@
         }
     },
     {
-        "eventID": "super-mega-raid-day-january-2027",
-        "name": "Super Mega Raid Day",
+        "eventID": "froslass-super-mega-raid-day-2027",
+        "name": "Froslass Super Mega Raid Day",
         "eventType": "raid-day",
         "eventTypes": [
             "raid-day"
         ],
         "heading": "Raid Day",
-        "link": "https://leekduck.com/events/super-mega-raid-day-january-2027/",
-        "image": "https://cdn.leekduck.com/assets/img/events/events-default-img.jpg",
+        "link": "https://leekduck.com/events/froslass-super-mega-raid-day-2027/",
+        "image": "https://cdn.leekduck.com/assets/img/events/froslass-super-mega-raid-day-2027.jpg",
         "start": "2027-01-09T14:00:00.000",
         "end": "2027-01-09T17:00:00.000",
         "extraData": {
             "raidSchedule": [],
             "raidbattles": {
-                "bosses": [],
+                "bosses": [
+                    {
+                        "name": "Mega Froslass",
+                        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_478_00.png",
+                        "canBeShiny": true,
+                        "raidType": "Super Mega",
+                        "tier": null
+                    }
+                ],
                 "shinies": []
             },
             "spotlightSchedule": [],
@@ -2282,7 +778,79 @@
                 "hasSpawns": false,
                 "hasFieldResearchTasks": false
             },
-            "bonuses": [],
+            "bonuses": [
+                {
+                    "title": null,
+                    "description": null,
+                    "startTime": null,
+                    "endTime": null,
+                    "items": [
+                        {
+                            "text": "Remote Raid limit increased to 20 from Friday, January 8, at 4:00 p.m. to Saturday, January 9, 2027, at 8:00 p.m. PST",
+                            "image": "https://cdn.leekduck.com/assets/img/events/bonuses/remoteraidpass.png",
+                            "schedule": [
+                                {
+                                    "startDate": "Friday, January 8",
+                                    "startTime": "4:00 p.m.",
+                                    "endDate": "Saturday, January 9, 2027",
+                                    "endTime": "8:00 p.m.",
+                                    "allDay": false,
+                                    "everyDay": false
+                                }
+                            ]
+                        },
+                        {
+                            "text": "Receive up to six free Raid Passes from spinning Gym Photo Discs",
+                            "image": "https://cdn.leekduck.com/assets/img/events/bonuses/freeraidpass.png",
+                            "schedule": []
+                        },
+                        {
+                            "text": "Froslass caught from Super Mega Raids will have Mega Level 1 unlocked",
+                            "image": "https://cdn.leekduck.com/assets/img/events/bonuses/megaevolution.png",
+                            "schedule": []
+                        },
+                        {
+                            "text": "Increased chance of encountering Shiny Froslass from Super Mega Raids",
+                            "image": "https://cdn.leekduck.com/assets/img/events/bonuses/none.png",
+                            "schedule": []
+                        }
+                    ],
+                    "notes": []
+                },
+                {
+                    "title": "Event Ticket",
+                    "description": "For US$4.99 (or the equivalent pricing tier in your local currency), you can purchase a ticket that grants the following bonuses.",
+                    "startTime": "2:00 p.m.",
+                    "endTime": "5:00 p.m.",
+                    "items": [
+                        {
+                            "text": "Receive up to 14 Raid Passes from spinning Gym Photo Discs",
+                            "image": "https://cdn.leekduck.com/assets/img/events/bonuses/freeraidpass.png",
+                            "schedule": []
+                        },
+                        {
+                            "text": "Increased chance to get Rare Candy XL from Raid Battles",
+                            "image": "https://cdn.leekduck.com/assets/img/events/bonuses/rarecandyxl.png",
+                            "schedule": []
+                        },
+                        {
+                            "text": "An additional 5,000 XP from Super Mega Raids",
+                            "image": "https://cdn.leekduck.com/assets/img/events/bonuses/xp.png",
+                            "schedule": []
+                        },
+                        {
+                            "text": "An additional 5,000 Stardust from Super Mega Raids",
+                            "image": "https://cdn.leekduck.com/assets/img/events/bonuses/stardust.png",
+                            "schedule": []
+                        }
+                    ],
+                    "notes": [
+                        "These bonuses will be effective on Saturday, January 9, 2027, from 2:00 p.m. to 5:00 p.m. local time.",
+                        "Tickets can be gifted to friends at Great Friends or higher. Purchases, including gifts, are non-refundable, subject to applicable law and the Terms of Service. Tickets cannot be purchased with PokéCoins.",
+                        "The in-game ticket will be available until Saturday, January 9, 2027, at 5:00 p.m. local time."
+                    ]
+                }
+            ],
             "spawns": []
         }
     },
@@ -2648,7 +1216,7 @@
                 ],
                 "specialresearch": [
                     {
-                        "name": "Charcadet Community Day (1/3)",
+                        "name": "Tale of Two Flames (1/3)",
                         "step": 1,
                         "tasks": [
                             {
@@ -2710,7 +1278,7 @@
                         ]
                     },
                     {
-                        "name": "Charcadet Community Day (2/3)",
+                        "name": "Tale of Two Flames (2/3)",
                         "step": 2,
                         "tasks": [
                             {
@@ -2772,7 +1340,7 @@
                         ]
                     },
                     {
-                        "name": "Charcadet Community Day (3/3)",
+                        "name": "Tale of Two Flames (3/3)",
                         "step": 3,
                         "tasks": [
                             {
@@ -2909,6 +1477,92 @@
                     "notes": []
                 }
             ]
+        }
+    },
+    {
+        "eventID": "gigantamax-inteleon-max-battle-day-makeup",
+        "name": "[Makeup] Gigantamax Inteleon Max Battle Day",
+        "eventType": "max-battles",
+        "eventTypes": [
+            "max-battles"
+        ],
+        "heading": "Max Battles",
+        "link": "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-makeup/",
+        "image": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-01-17-gigantamax-inteleon-max-battle-day-makeup/gigantamax-inteleon-max-battle-day-makeup.jpg",
+        "start": "2027-01-17T14:00:00.000",
+        "end": "2027-01-17T17:00:00.000",
+        "extraData": {
+            "raidSchedule": [],
+            "raidbattles": {
+                "bosses": [],
+                "shinies": []
+            },
+            "spotlightSchedule": [],
+            "generic": {
+                "hasSpawns": false,
+                "hasFieldResearchTasks": false
+            },
+            "bonuses": [
+                {
+                    "title": null,
+                    "description": "The following bonuses apply from 2:00 p.m. to 5:00 p.m. local time.",
+                    "startTime": "2:00 p.m.",
+                    "endTime": "5:00 p.m.",
+                    "items": [
+                        {
+                            "text": "Collect up to 1,600 Max Particles",
+                            "image": "https://cdn.leekduck.com/assets/img/events/bonuses/maxparticles.png",
+                            "schedule": []
+                        },
+                        {
+                            "text": "All Power Spots will host Gigantamax Battles",
+                            "image": "https://cdn.leekduck.com/assets/img/events/bonuses/powerspot.png",
+                            "schedule": []
+                        },
+                        {
+                            "text": "Power Spots will refresh more frequently",
+                            "image": "https://cdn.leekduck.com/assets/img/events/bonuses/powerspot.png",
+                            "schedule": []
+                        },
+                        {
+                            "text": "More Power Spots will be active",
+                            "image": "https://cdn.leekduck.com/assets/img/events/bonuses/powerspot.png",
+                            "schedule": []
+                        },
+                        {
+                            "text": "8× Max Particles from Power Spots",
+                            "image": "https://cdn.leekduck.com/assets/img/events/bonuses/maxparticle.png",
+                            "schedule": []
+                        },
+                        {
+                            "text": "Up to three Special Trades for the day",
+                            "image": "https://cdn.leekduck.com/assets/img/events/bonuses/trade.png",
+                            "schedule": []
+                        }
+                    ],
+                    "notes": []
+                },
+                {
+                    "title": "Max Particles from exploring",
+                    "description": "From midnight to 5:00 p.m. local time on January 17, collect all available Max Particles in the Nearby menu to activate these bonuses.",
+                    "startTime": null,
+                    "endTime": null,
+                    "items": [
+                        {
+                            "text": "2× Max Particles from exploring",
+                            "image": "https://cdn.leekduck.com/assets/img/events/bonuses/maxparticle.png",
+                            "schedule": []
+                        },
+                        {
+                            "text": "1/4 the usual walking distance to earn Max Particles",
+                            "image": "https://cdn.leekduck.com/assets/img/events/bonuses/maxparticle.png",
+                            "schedule": []
+                        }
+                    ],
+                    "notes": []
+                }
+            ],
+            "spawns": []
         }
     },
     {
@@ -3095,15 +1749,15 @@
         }
     },
     {
-        "eventID": "max-battle-day-january-2027",
-        "name": "Max Battle Day",
+        "eventID": "gigantamax-toxtricity-max-battle-day-2027",
+        "name": "Gigantamax Toxtricity Max Battle Day",
         "eventType": "max-battles",
         "eventTypes": [
             "max-battles"
         ],
         "heading": "Max Battles",
-        "link": "https://leekduck.com/events/max-battle-day-january-2027/",
-        "image": "https://cdn.leekduck.com/assets/img/events/events-default-img.jpg",
+        "link": "https://leekduck.com/events/gigantamax-toxtricity-max-battle-day-2027/",
+        "image": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-01-23-gigantamax-toxtricity-max-battle-day-2027/gigantamax-toxtricity-max-battle-day.jpg",
         "start": "2027-01-23T14:00:00.000",
         "end": "2027-01-23T17:00:00.000",
         "extraData": {
@@ -3117,7 +1771,101 @@
                 "hasSpawns": false,
                 "hasFieldResearchTasks": false
             },
-            "bonuses": [],
+            "bonuses": [
+                {
+                    "title": null,
+                    "description": "The following bonuses will be active during the event.",
+                    "startTime": null,
+                    "endTime": null,
+                    "items": [
+                        {
+                            "text": "Max Particle collection limit increased to 1,600",
+                            "image": "https://cdn.leekduck.com/assets/img/events/bonuses/maxparticles.png",
+                            "schedule": []
+                        },
+                        {
+                            "text": "All Power Spots will host Gigantamax Battles",
+                            "image": "https://cdn.leekduck.com/assets/img/events/bonuses/powerspot.png",
+                            "schedule": []
+                        },
+                        {
+                            "text": "Power Spots will refresh more frequently",
+                            "image": "https://cdn.leekduck.com/assets/img/events/bonuses/powerspot.png",
+                            "schedule": []
+                        },
+                        {
+                            "text": "Additional Power Spots will be active",
+                            "image": "https://cdn.leekduck.com/assets/img/events/bonuses/powerspot.png",
+                            "schedule": []
+                        },
+                        {
+                            "text": "8× Max Particles from Power Spots",
+                            "image": "https://cdn.leekduck.com/assets/img/events/bonuses/maxparticle.png",
+                            "schedule": []
+                        },
+                        {
+                            "text": "Up to three Special Trades for the day",
+                            "image": "https://cdn.leekduck.com/assets/img/events/bonuses/trade.png",
+                            "schedule": []
+                        },
+                        {
+                            "text": "From January 22 at 4:00 p.m. to January 23 at 8:00 p.m. PST (GMT −8), the daily Remote Raid limit will increase from 10 to 20",
+                            "image": "https://cdn.leekduck.com/assets/img/events/bonuses/remoteraidpass.png",
+                            "schedule": [
+                                {
+                                    "startDate": "January 22",
+                                    "startTime": "4:00 p.m.",
+                                    "endDate": "January 23",
+                                    "endTime": "8:00 p.m.",
+                                    "allDay": false,
+                                    "everyDay": false
+                                }
+                            ]
+                        }
+                    ],
+                    "notes": []
+                },
+                {
+                    "title": null,
+                    "description": "The following bonuses will be active on January 23, 2027, from 12:00 a.m. to 5:00 p.m. local time.",
+                    "startTime": "12:00 a.m.",
+                    "endTime": "5:00 p.m.",
+                    "items": [
+                        {
+                            "text": "2× Max Particles from exploring*",
+                            "image": "https://cdn.leekduck.com/assets/img/events/bonuses/maxparticle.png",
+                            "schedule": []
+                        },
+                        {
+                            "text": "1/4 Adventuring distance to receive Max Particles**",
+                            "image": "https://cdn.leekduck.com/assets/img/events/bonuses/maxparticle.png",
+                            "schedule": []
+                        }
+                    ],
+                    "notes": [
+                        "*Trainers can collect Max Particles via the Nearby menu each day by exploring. Adventure Sync can help make sure your distance counts! Keep an eye on the Nearby menu for the icon that shows when Max Particles are ready to collect.",
+                        "**For these bonuses to apply, Trainers must first collect all Max Particles available in the Nearby menu."
+                    ]
+                },
+                {
+                    "title": "Event Ticket",
+                    "description": "For US$4.99 (or the equivalent pricing tier in your local currency), you’ll be able to access event-exclusive Timed Research.\nTimed Research rewards include the following.\nYou’ll also receive the following bonus.",
+                    "startTime": "2:00 p.m.",
+                    "endTime": "5:00 p.m.",
+                    "items": [
+                        {
+                            "text": "2× XP from Max Battles",
+                            "image": "https://cdn.leekduck.com/assets/img/events/bonuses/xp.png",
+                            "schedule": []
+                        }
+                    ],
+                    "notes": [
+                        "This Timed Research will be effective on Saturday, January 23, 2027, from 2:00 p.m. to 5:00 p.m. local time.",
+                        "Trainers will be able to purchase and gift tickets to any of their Pokémon GO friends that they have achieved a Friendship level of Great Friends or higher with. Please note that purchases—including those made for other Trainers—are non-refundable (subject to applicable law and the exceptions set forth in the Terms of Service). Tickets cannot be purchased with PokéCoins.",
+                        "Please note that this ticket will only be available in the in-game shop until Saturday, January 23, 2027, at 5:00 p.m. local time."
+                    ]
+                }
+            ],
             "spawns": []
         }
     },
@@ -3130,22 +1878,236 @@
         ],
         "heading": "Event",
         "link": "https://leekduck.com/events/gone-fishing-2027/",
-        "image": "https://cdn.leekduck.com/assets/img/events/events-default-img.jpg",
+        "image": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-01-19-gone-fishing-2027/gone-fishing-2027.jpg",
         "start": "2027-01-19T10:00:00.000",
         "end": "2027-01-25T20:00:00.000",
         "extraData": {
             "raidSchedule": [],
             "raidbattles": {
-                "bosses": [],
+                "bosses": [
+                    {
+                        "name": "Tatsugiri (Curly)",
+                        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm978.fCURLY.icon.png",
+                        "canBeShiny": true,
+                        "raidType": "Raid",
+                        "tier": 1
+                    },
+                    {
+                        "name": "Tatsugiri (Droopy)",
+                        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm978.fDROOPY.icon.png",
+                        "canBeShiny": true,
+                        "raidType": "Raid",
+                        "tier": 1
+                    },
+                    {
+                        "name": "Tatsugiri (Stretchy)",
+                        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm978.fSTRETCHY.icon.png",
+                        "canBeShiny": true,
+                        "raidType": "Raid",
+                        "tier": 1
+                    },
+                    {
+                        "name": "Pyukumuku",
+                        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm771.icon.png",
+                        "canBeShiny": true,
+                        "raidType": "Raid",
+                        "tier": 3
+                    },
+                    {
+                        "name": "Dondozo",
+                        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm977.icon.png",
+                        "canBeShiny": true,
+                        "raidType": "Raid",
+                        "tier": 3
+                    }
+                ],
                 "shinies": []
             },
             "spotlightSchedule": [],
             "generic": {
-                "hasSpawns": false,
+                "hasSpawns": true,
                 "hasFieldResearchTasks": false
             },
-            "bonuses": [],
-            "spawns": []
+            "bonuses": [
+                {
+                    "title": "Tier 1 – Starting at Rank 1",
+                    "description": "Reach Major Milestones on GO Pass: Gone Fishing to unlock these bonuses.",
+                    "startTime": null,
+                    "endTime": null,
+                    "items": [
+                        {
+                            "text": "Rainy Lure Modules activated during the event will last twice as long",
+                            "image": "https://cdn.leekduck.com/assets/img/events/bonuses/rainylure.png",
+                            "schedule": []
+                        }
+                    ],
+                    "notes": []
+                },
+                {
+                    "title": "Tier 1 – Starting at Rank 1",
+                    "description": null,
+                    "startTime": null,
+                    "endTime": null,
+                    "items": [
+                        {
+                            "text": "GO Pass Deluxe: 2× XP for winning Raid Battles",
+                            "image": "https://cdn.leekduck.com/assets/img/events/bonuses/xp.png",
+                            "schedule": []
+                        }
+                    ],
+                    "notes": []
+                },
+                {
+                    "title": "Tier 2 – Starting at Rank 20",
+                    "description": null,
+                    "startTime": null,
+                    "endTime": null,
+                    "items": [
+                        {
+                            "text": "2× XP for Nice Throws or better",
+                            "image": "https://cdn.leekduck.com/assets/img/events/bonuses/xp.png",
+                            "schedule": []
+                        }
+                    ],
+                    "notes": [
+                        "Keep an eye out for additional bonus tasks for this GO Pass during the event."
+                    ]
+                }
+            ],
+            "spawns": [
+                {
+                    "title": "Wild Encounters",
+                    "subtitle": null,
+                    "description": "Look for these Pokémon and other event-themed encounters in the wild.",
+                    "schedule": [],
+                    "pokemon": [
+                        {
+                            "name": "Goldeen",
+                            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_118_00.png",
+                            "canBeShiny": true
+                        },
+                        {
+                            "name": "Magikarp",
+                            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_129_00.png",
+                            "canBeShiny": true
+                        },
+                        {
+                            "name": "Remoraid",
+                            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_223_00.png",
+                            "canBeShiny": true
+                        },
+                        {
+                            "name": "Finneon",
+                            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_456_00.png",
+                            "canBeShiny": true
+                        }
+                    ],
+                    "notes": []
+                },
+                {
+                    "title": "Rainy Lure Modules",
+                    "subtitle": null,
+                    "description": "Rainy Lure Modules will attract only these event-themed Pokémon during the event. If you’re very lucky, you may encounter a Shiny Gyarados or Shiny Wailord!",
+                    "schedule": [],
+                    "pokemon": [
+                        {
+                            "name": "Slowpoke",
+                            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_079_00.png",
+                            "canBeShiny": true
+                        },
+                        {
+                            "name": "Shellder",
+                            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_090_00.png",
+                            "canBeShiny": true
+                        },
+                        {
+                            "name": "Staryu",
+                            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_120_00.png",
+                            "canBeShiny": true
+                        },
+                        {
+                            "name": "Magikarp",
+                            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_129_00.png",
+                            "canBeShiny": true
+                        },
+                        {
+                            "name": "Gyarados",
+                            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_130_00.png",
+                            "canBeShiny": true
+                        },
+                        {
+                            "name": "Lapras",
+                            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_131_00.png",
+                            "canBeShiny": true
+                        },
+                        {
+                            "name": "Feraligatr",
+                            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_160_00.png",
+                            "canBeShiny": true
+                        },
+                        {
+                            "name": "Sharpedo",
+                            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_319_00.png",
+                            "canBeShiny": true
+                        },
+                        {
+                            "name": "Wailmer",
+                            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_320_00.png",
+                            "canBeShiny": true
+                        },
+                        {
+                            "name": "Dewpider",
+                            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm751.icon.png",
+                            "canBeShiny": true
+                        },
+                        {
+                            "name": "Arrokuda",
+                            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/poke_capture_0846_000_mf_n_00000000_f_n.png",
+                            "canBeShiny": false
+                        }
+                    ],
+                    "notes": []
+                },
+                {
+                    "title": "Rainy Lure Modules",
+                    "subtitle": "January 22 at 10 am to January 25 at 8 pm local time",
+                    "description": "Rainy Lure Modules can also attract these Pokémon:",
+                    "schedule": [],
+                    "pokemon": [
+                        {
+                            "name": "Starmie",
+                            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_121_00.png",
+                            "canBeShiny": true
+                        },
+                        {
+                            "name": "Mantine",
+                            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_226_00.png",
+                            "canBeShiny": true
+                        },
+                        {
+                            "name": "Wailord",
+                            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_321_00.png",
+                            "canBeShiny": true
+                        },
+                        {
+                            "name": "Frillish",
+                            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_592_00.png",
+                            "canBeShiny": true
+                        },
+                        {
+                            "name": "Frillish",
+                            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_592_01.png",
+                            "canBeShiny": true
+                        },
+                        {
+                            "name": "Mareanie",
+                            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm747.icon.png",
+                            "canBeShiny": true
+                        }
+                    ],
+                    "notes": []
+                }
+            ]
         }
     },
     {
@@ -3393,6 +2355,27 @@
         "image": "https://cdn.leekduck.com/assets/img/events/choose-your-path-daydream-destinations-2026.jpg",
         "start": "2027-01-26T10:00:00.000",
         "end": "2027-02-01T20:00:00.000",
+        "extraData": {
+            "generic": {
+                "hasSpawns": false,
+                "hasFieldResearchTasks": false
+            },
+            "bonuses": [],
+            "spawns": []
+        }
+    },
+    {
+        "eventID": "go-pass-january-2027",
+        "name": "GO Pass: January",
+        "eventType": "go-pass",
+        "eventTypes": [
+            "go-pass"
+        ],
+        "heading": "GO Pass",
+        "link": "https://leekduck.com/events/go-pass-january-2027/",
+        "image": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-01-05-go-pass-january-2027/go-pass-january-2027.jpg",
+        "start": "2027-01-05T10:00:00.000",
+        "end": "2027-02-02T10:00:00.000",
         "extraData": {
             "generic": {
                 "hasSpawns": false,
